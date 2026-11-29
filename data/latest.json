@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T04:05:25+00:00",
-  "market_date": "2026-11-28",
+  "generated_at": "2026-11-29T03:09:29+00:00",
+  "market_date": "2026-11-29",
   "trigger": "schedule",
   "status": {
     "ok": true,
@@ -9,7 +9,7 @@
     "collector_errors": []
   },
   "history_status": {
-    "days_collected": 94,
+    "days_collected": 95,
     "per_band_ready_in_days": 0
   },
   "focus": [
@@ -32,21 +32,21 @@
           "symbol": "AAPL",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 39.9배 — 자체 밴드 상단 이탈 (평균 37.7배)"
+          "message": "PER 39.6배 — 자체 밴드 상단 이탈 (평균 37.7배)"
         }
       ],
       "news": [
         {
-          "title": "Apple gains smartphone share as memory crunch squeezes budget Android phones",
-          "url": "https://finance.yahoo.com/technology/article/apple-gains-smartphone-share-as-memory-crunch-squeezes-budget-android-phones-134124966.html"
+          "title": "Apple (AAPL) Faces Trade Secret And Supplier Interference Countersuit",
+          "url": "https://finance.yahoo.com/technology/ai/articles/apple-aapl-faces-trade-secret-220807321.html"
         },
         {
-          "title": "Apple Is Beating the Rest of the \"Magnificent Seven\" in 2026. Can It Do It Again in 2027?",
-          "url": "https://www.fool.com/investing/2026/11/27/apple-is-beating-the-rest-of-the-magnificent-seven-in-2026-can-it-do-it-again-in-2027/"
+          "title": "The Big Long? Michael Burry Closes Nasdaq-100 Short, Says His Portfolio Is Now Almost Entirely Long",
+          "url": "https://247wallst.com/investing/2026/11/28/the-big-long-michael-burry-closes-nasdaq-100-short-says-his-portfolio-is-now-almost-entirely-long/"
         },
         {
-          "title": "Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off.",
-          "url": "https://www.fool.com/investing/2026/11/27/vanguard-s-growth-etf-has-3-stocks-making-up-more-than-a-third-of-it-only-1-has-held-up-in-the-tech-sell-off/"
+          "title": "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points",
+          "url": "https://www.investors.com/news/apple-stock-amgen-dow-jones-stocks-buy-points-bullish-traits/?src=A00220&yptr=yahoo"
         }
       ],
       "rank": 1
@@ -70,88 +70,24 @@
           "symbol": "TSLA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 439.6배 — 자체 밴드 상단 이탈 (평균 350.0배)"
+          "message": "PER 439.6배 — 자체 밴드 상단 이탈 (평균 351.0배)"
         }
       ],
       "news": [
         {
-          "title": "SpaceX, Tesla have had a bumpy 2026 thus far: What to know",
-          "url": "https://finance.yahoo.com/video/spacex-tesla-have-had-a-bumpy-2026-thus-far-what-to-know-145849441.html"
+          "title": "Billionaire Izzy Englander’s Millennium Cut Its SpaceX Shares 89% to 1.9 Million",
+          "url": "https://247wallst.com/investing/2026/11/28/billionaire-izzy-englanders-millennium-cut-its-spacex-shares-89-to-1-9-million/"
         },
         {
-          "title": "Zero To Sixty: Tesla Cybercab Fleet Tops 1,000 In Texas, Lucid Starts Fully Driverless Tests And Chinese EV Maker Posts Stronger Margins",
-          "url": "https://stocktwits.com/news-articles/markets/equity/zero-to-sixty-tesla-cybercab-fleet-tops-1-000-in-texas-lucid-starts-fully-driverless-tests-and-chinese-ev-maker-posts-stronger-margins/cNRRKv9R9Vl"
+          "title": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?",
+          "url": "https://247wallst.com/investing/2026/11/28/tesla-stock-price-prediction-is-a-30-rally-possible-in-2027/"
         },
         {
-          "title": "Texas Is Racing to Approve SpaceX’s $24 Billion Starbase Data Center Before Its New Governor Can Halt It",
-          "url": "https://www.tikr.com/blog/texas-is-racing-to-approve-spacexs-24-billion-starbase-data-center-before-its-new-governor-can-halt-it?ref=yahoofinance&tlnk=yf-261127-5cjgmqwx"
+          "title": "Elon Musk’s SpaceX Could Fall Below $100 on Tesla Merger, Former Goldman Sachs CIO Warn",
+          "url": "https://247wallst.com/investing/2026/11/28/elon-musks-spacex-could-fall-below-100-on-tesla-merger-former-goldman-sachs-cio-warn/"
         }
       ],
       "rank": 2
-    },
-    {
-      "symbol": "NVDA",
-      "score": 2.5,
-      "score_breakdown": {
-        "severity": 1.0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [
-        {
-          "symbol": "NVDA",
-          "severity": "yellow",
-          "type": "valuation_band",
-          "message": "PER 16.2배 — 자체 밴드 하단 이탈 (평균 27.4배)"
-        }
-      ],
-      "news": [
-        {
-          "title": "Stocks snap from a $6 trillion washout to a $3.5 trillion surge as Nvidia, Micron, and SpaceX bounce back",
-          "url": "https://finance.yahoo.com/markets/article/stocks-snap-from-a-6-trillion-washout-to-a-3-trillion-surge-as-nvidia-micron-and-spacex-bounce-back-151218930.html"
-        },
-        {
-          "title": "Why this portfolio manager says investors should 'avoid the neoclouds'",
-          "url": "https://finance.yahoo.com/video/why-this-portfolio-manager-says-investors-should-avoid-the-neoclouds-160003179.html"
-        },
-        {
-          "title": "PacSun CEO talks brand resurgence, holiday shopping season boom",
-          "url": "https://finance.yahoo.com/video/pacsun-ceo-talks-brand-resurgence-holiday-shopping-season-boom-154316985.html"
-        }
-      ],
-      "rank": 3
-    },
-    {
-      "symbol": "005930.KS",
-      "score": 2.5,
-      "score_breakdown": {
-        "severity": 1.0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [
-        {
-          "symbol": "005930.KS",
-          "severity": "yellow",
-          "type": "target_price_change",
-          "message": "애널리스트 목표주가 7일간 하향 3.5%"
-        }
-      ],
-      "news": [
-        {
-          "title": "Samsung Electronics Stocks Jump 4.55% as Seoul Rallies on Stabilization Hopes",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-stocks-jump-4-192812989.html"
-        },
-        {
-          "title": "Micron Faces New AI Memory Threat as Huawei Develops HBM Chip",
-          "url": "https://finance.yahoo.com/technology/ai/articles/micron-faces-ai-memory-threat-171328560.html"
-        },
-        {
-          "title": "Micron Technology Has a New Threat -- Huawei Is Coming for the AI Memory Market",
-          "url": "https://finance.yahoo.com/technology/ai/articles/micron-technology-threat-huawei-coming-111412741.html"
-        }
-      ],
-      "rank": 4
     },
     {
       "symbol": "000660.KS",
@@ -171,16 +107,80 @@
       ],
       "news": [
         {
-          "title": "SK hynix Stocks Jump 5.41% as 100 Trillion Won Payout Plan Sinks In",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-jump-5-194459285.html"
+          "title": "Binance to reinvest dividends on SK hynix, Goldman Sachs and Zoom bStocks",
+          "url": "https://www.coinspeaker.com/binance-bstocks-dividends-reinvestment/"
         },
         {
-          "title": "Samsung Electronics Stocks Jump 4.55% as Seoul Rallies on Stabilization Hopes",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-stocks-jump-4-192812989.html"
+          "title": "Huawei is coming for the chip that made three giants rich",
+          "url": "https://www.thestreet.com/technology/huawei-coming-for-hbm-memory-giants"
         },
         {
-          "title": "Micron Faces New AI Memory Threat as Huawei Develops HBM Chip",
-          "url": "https://finance.yahoo.com/technology/ai/articles/micron-faces-ai-memory-threat-171328560.html"
+          "title": "Taiwan, South Korea share chip whiplash but not the factory boom",
+          "url": "http://www.intellinews.com/taiwan-south-korea-share-chip-whiplash-but-not-the-factory-boom-488384/"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "symbol": "NVDA",
+      "score": 2.5,
+      "score_breakdown": {
+        "severity": 1.0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [
+        {
+          "symbol": "NVDA",
+          "severity": "yellow",
+          "type": "valuation_band",
+          "message": "PER 16.0배 — 자체 밴드 하단 이탈 (평균 27.3배)"
+        }
+      ],
+      "news": [
+        {
+          "title": "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now.",
+          "url": "https://www.fool.com/investing/2026/11/28/the-s-and-p-500-index-recently-fell-to-its-lowest-level-since-the-2022-bear-market-here-s-what-history-says-about-whether-you-should-buy-stocks-right-now/"
+        },
+        {
+          "title": "Huge Market Rebound Shows Why It Pays to Stay Invested",
+          "url": "https://www.fool.com/investing/2026/11/28/huge-market-rebound-shows-why-it-pays-to-stay-invested/"
+        },
+        {
+          "title": "Nvidia faces a troubling new threat in four countries",
+          "url": "https://www.thestreet.com/investing/nvidia-faces-a-troubling-new-threat-in-four-countries"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "symbol": "005930.KS",
+      "score": 2.5,
+      "score_breakdown": {
+        "severity": 1.0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [
+        {
+          "symbol": "005930.KS",
+          "severity": "yellow",
+          "type": "target_price_change",
+          "message": "애널리스트 목표주가 7일간 하향 3.5%"
+        }
+      ],
+      "news": [
+        {
+          "title": "Huawei is coming for the chip that made three giants rich",
+          "url": "https://www.thestreet.com/technology/huawei-coming-for-hbm-memory-giants"
+        },
+        {
+          "title": "Samsung Electronics (KOSE:A005930) Extends Watch Health Features, Is The Stock Still Cheap?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-kose-a005930-extends-150859709.html"
+        },
+        {
+          "title": "What Is Samsung Electronics (KOSE:A005930) Signaling With Its AI Leadership Reshuffle?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/samsung-electronics-kose-a005930-signaling-131332437.html"
         }
       ],
       "rank": 5
@@ -191,7 +191,7 @@
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
       "profile": "watching",
-      "trailing_pe": 16.16434,
+      "trailing_pe": 16.04371,
       "next_earnings_date": "2026-11-17",
       "shares": null,
       "avg_price": null,
@@ -211,7 +211,7 @@
       "symbol": "AAPL",
       "name": "Apple Inc.",
       "profile": "watching",
-      "trailing_pe": 39.926506,
+      "trailing_pe": 39.61768,
       "next_earnings_date": "2027-01-28",
       "shares": null,
       "avg_price": null,
