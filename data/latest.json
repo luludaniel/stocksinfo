@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T03:09:29+00:00",
-  "market_date": "2026-11-29",
+  "generated_at": "2026-11-30T03:37:34+00:00",
+  "market_date": "2026-11-30",
   "trigger": "schedule",
   "status": {
     "ok": true,
@@ -9,7 +9,7 @@
     "collector_errors": []
   },
   "history_status": {
-    "days_collected": 95,
+    "days_collected": 96,
     "per_band_ready_in_days": 0
   },
   "focus": [
@@ -37,16 +37,16 @@
       ],
       "news": [
         {
-          "title": "Apple (AAPL) Faces Trade Secret And Supplier Interference Countersuit",
-          "url": "https://finance.yahoo.com/technology/ai/articles/apple-aapl-faces-trade-secret-220807321.html"
+          "title": "SPCX, AAPL, NVDA, VZ, PLTR: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+          "url": "https://stocktwits.com/news-articles/markets/equity/spcx-aapl-nvda-vz-pltr-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cNREUoaR9nF"
         },
         {
-          "title": "The Big Long? Michael Burry Closes Nasdaq-100 Short, Says His Portfolio Is Now Almost Entirely Long",
-          "url": "https://247wallst.com/investing/2026/11/28/the-big-long-michael-burry-closes-nasdaq-100-short-says-his-portfolio-is-now-almost-entirely-long/"
+          "title": "OpenAI just fired back at Apple with a serious claim",
+          "url": "https://www.thestreet.com/investing/stocks/openai-just-fired-back-at-apple-with-a-serious-claim"
         },
         {
-          "title": "Apple, Amgen Lead 5 Dow Jones Stocks Near Buy Points",
-          "url": "https://www.investors.com/news/apple-stock-amgen-dow-jones-stocks-buy-points-bullish-traits/?src=A00220&yptr=yahoo"
+          "title": "Apple, Microsoft, and Google share their best Cyber Monday deals",
+          "url": "https://www.thestreet.com/retail/apple-microsoft-and-google-share-their-best-cyber-monday-deals"
         }
       ],
       "rank": 1
@@ -70,88 +70,56 @@
           "symbol": "TSLA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 439.6배 — 자체 밴드 상단 이탈 (평균 351.0배)"
+          "message": "PER 439.6배 — 자체 밴드 상단 이탈 (평균 351.9배)"
         }
       ],
       "news": [
         {
-          "title": "Billionaire Izzy Englander’s Millennium Cut Its SpaceX Shares 89% to 1.9 Million",
-          "url": "https://247wallst.com/investing/2026/11/28/billionaire-izzy-englanders-millennium-cut-its-spacex-shares-89-to-1-9-million/"
+          "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-bullish-move-tesla-new-buys-nvidia-ceo-jensen-huang-congress/?src=A00220&yptr=yahoo"
         },
         {
-          "title": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?",
-          "url": "https://247wallst.com/investing/2026/11/28/tesla-stock-price-prediction-is-a-30-rally-possible-in-2027/"
+          "title": "If SpaceX Buys Tesla at a 30% Premium, a $10,000 Tesla Stake Would Turn Into This Many SpaceX Shares",
+          "url": "https://www.fool.com/investing/2026/11/29/if-spacex-buys-tesla-at-a-30-premium-a-10000-tesla-stake-would-turn-into-this-many-spacex-shares/"
         },
         {
-          "title": "Elon Musk’s SpaceX Could Fall Below $100 on Tesla Merger, Former Goldman Sachs CIO Warn",
-          "url": "https://247wallst.com/investing/2026/11/28/elon-musks-spacex-could-fall-below-100-on-tesla-merger-former-goldman-sachs-cio-warn/"
+          "title": "Tesla (TSLA) Plans 2027 Satellite Connected FSD Rollout Outside China",
+          "url": "https://finance.yahoo.com/technology/ai/articles/tesla-tsla-plans-2027-satellite-020701374.html"
         }
       ],
       "rank": 2
     },
     {
-      "symbol": "000660.KS",
-      "score": 2.5,
-      "score_breakdown": {
-        "severity": 1.0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [
-        {
-          "symbol": "000660.KS",
-          "severity": "yellow",
-          "type": "target_price_change",
-          "message": "애널리스트 목표주가 7일간 하향 3.2%"
-        }
-      ],
-      "news": [
-        {
-          "title": "Binance to reinvest dividends on SK hynix, Goldman Sachs and Zoom bStocks",
-          "url": "https://www.coinspeaker.com/binance-bstocks-dividends-reinvestment/"
-        },
-        {
-          "title": "Huawei is coming for the chip that made three giants rich",
-          "url": "https://www.thestreet.com/technology/huawei-coming-for-hbm-memory-giants"
-        },
-        {
-          "title": "Taiwan, South Korea share chip whiplash but not the factory boom",
-          "url": "http://www.intellinews.com/taiwan-south-korea-share-chip-whiplash-but-not-the-factory-boom-488384/"
-        }
-      ],
-      "rank": 3
-    },
-    {
       "symbol": "NVDA",
-      "score": 2.5,
+      "score": 3.5,
       "score_breakdown": {
         "severity": 1.0,
         "news": 1.5,
-        "event": 0.0
+        "event": 1.0
       },
       "signals": [
         {
           "symbol": "NVDA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 16.0배 — 자체 밴드 하단 이탈 (평균 27.3배)"
+          "message": "PER 16.0배 — 자체 밴드 하단 이탈 (평균 27.2배)"
         }
       ],
       "news": [
         {
-          "title": "The S&P 500 Index Recently Fell to Its Lowest Level Since the 2022 Bear Market. Here's What History Says About Whether You Should Buy Stocks Right Now.",
-          "url": "https://www.fool.com/investing/2026/11/28/the-s-and-p-500-index-recently-fell-to-its-lowest-level-since-the-2022-bear-market-here-s-what-history-says-about-whether-you-should-buy-stocks-right-now/"
+          "title": "Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-the-openai-crystal-ball-and-a-curiously-strong-us-consumer-what-to-watch-this-week-175846096.html"
         },
         {
-          "title": "Huge Market Rebound Shows Why It Pays to Stay Invested",
-          "url": "https://www.fool.com/investing/2026/11/28/huge-market-rebound-shows-why-it-pays-to-stay-invested/"
+          "title": "Dow Jones Futures Rise After Big Market Rally. SpaceX-Tesla Merger Seen Close.",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-bullish-move-tesla-new-buys-nvidia-ceo-jensen-huang-congress/?src=A00220&yptr=yahoo"
         },
         {
-          "title": "Nvidia faces a troubling new threat in four countries",
-          "url": "https://www.thestreet.com/investing/nvidia-faces-a-troubling-new-threat-in-four-countries"
+          "title": "If You Invested $1,000 in Anthropic at Its IPO Price, Here's What You'd Have Today",
+          "url": "https://www.fool.com/investing/2026/11/29/if-you-invested-usd1-000-in-anthropic-at-its-ipo-price-here-s-what-you-d-have-today/"
         }
       ],
-      "rank": 4
+      "rank": 3
     },
     {
       "symbol": "005930.KS",
@@ -171,16 +139,48 @@
       ],
       "news": [
         {
-          "title": "Huawei is coming for the chip that made three giants rich",
-          "url": "https://www.thestreet.com/technology/huawei-coming-for-hbm-memory-giants"
+          "title": "Samsung Turned Down Musk’s Offer to Finance New Memory Fabs. That’s Good News for Micron",
+          "url": "https://www.tikr.com/blog/samsung-turned-down-musks-offer-to-finance-new-memory-fabs-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261129-mfxx4jh2"
         },
         {
-          "title": "Samsung Electronics (KOSE:A005930) Extends Watch Health Features, Is The Stock Still Cheap?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-kose-a005930-extends-150859709.html"
+          "title": "Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028. That’s Good News for Micron",
+          "url": "https://www.tikr.com/blog/goldman-sees-memory-taking-nearly-40-of-hyperscaler-capex-in-2028-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261129-qj5hmjf3"
         },
         {
-          "title": "What Is Samsung Electronics (KOSE:A005930) Signaling With Its AI Leadership Reshuffle?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/samsung-electronics-kose-a005930-signaling-131332437.html"
+          "title": "South Korean stocks face uncertain 2027 as AI-driven rally unravels",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/south-korean-stocks-face-uncertain-041821257.html"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "symbol": "000660.KS",
+      "score": 2.5,
+      "score_breakdown": {
+        "severity": 1.0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [
+        {
+          "symbol": "000660.KS",
+          "severity": "yellow",
+          "type": "target_price_change",
+          "message": "애널리스트 목표주가 7일간 하향 3.2%"
+        }
+      ],
+      "news": [
+        {
+          "title": "Samsung Turned Down Musk’s Offer to Finance New Memory Fabs. That’s Good News for Micron",
+          "url": "https://www.tikr.com/blog/samsung-turned-down-musks-offer-to-finance-new-memory-fabs-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261129-mfxx4jh2"
+        },
+        {
+          "title": "Micron and SK Hynix Post the Same 80% Margins. Why Is One So Much Cheaper?",
+          "url": "https://www.fool.com/investing/2026/11/29/micron-and-sk-hynix-post-the-same-80-margins-why-is-one-so-much-cheaper/"
+        },
+        {
+          "title": "Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028. That’s Good News for Micron",
+          "url": "https://www.tikr.com/blog/goldman-sees-memory-taking-nearly-40-of-hyperscaler-capex-in-2028-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261129-qj5hmjf3"
         }
       ],
       "rank": 5
@@ -257,15 +257,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 179100.0,
-      "change_pct": 4.55,
-      "week52_pct": 32.9,
-      "pct_vs_ma200": -24.92,
-      "drawdown_from_high_pct": -49.68,
-      "return_3m_pct": -30.32,
-      "return_6m_pct": -38.99,
-      "return_12m_pct": 82.58,
-      "relative_strength_6m_pct": -0.07
+      "last_close": 187100.0,
+      "change_pct": 4.47,
+      "week52_pct": 35.9,
+      "pct_vs_ma200": -21.61,
+      "drawdown_from_high_pct": -47.43,
+      "return_3m_pct": -28.44,
+      "return_6m_pct": -37.93,
+      "return_12m_pct": 96.19,
+      "relative_strength_6m_pct": -0.3
     },
     {
       "symbol": "000660.KS",
@@ -277,18 +277,34 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 1110000.0,
-      "change_pct": 7.45,
-      "week52_pct": 25.6,
-      "pct_vs_ma200": -26.27,
-      "drawdown_from_high_pct": -61.23,
-      "return_3m_pct": -32.95,
-      "return_6m_pct": -44.84,
-      "return_12m_pct": 87.27,
-      "relative_strength_6m_pct": -5.92
+      "last_close": 1203500.0,
+      "change_pct": 8.42,
+      "week52_pct": 29.5,
+      "pct_vs_ma200": -20.14,
+      "drawdown_from_high_pct": -57.96,
+      "return_3m_pct": -29.07,
+      "return_6m_pct": -45.28,
+      "return_12m_pct": 115.86,
+      "relative_strength_6m_pct": -7.65
     }
   ],
-  "discovery": [],
+  "discovery": [
+    {
+      "symbol": "MU",
+      "name": "Micron Technology, Inc.",
+      "why": "당일 기사 2건 언급",
+      "headlines": [
+        {
+          "title": "Samsung Turned Down Musk’s Offer to Finance New Memory Fabs. That’s Good News for Micron"
+        }
+      ],
+      "basic": {
+        "trailing_pe": 8.088897,
+        "week52_pct": 42.7,
+        "market_cap_usd": 734245748736
+      }
+    }
+  ],
   "calendar": [
     {
       "date": "2026-12-02",
