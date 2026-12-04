@@ -1,18 +1,84 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T21:41:07+00:00",
-  "market_date": "2026-12-03",
+  "generated_at": "2026-12-04T11:10:44+00:00",
+  "market_date": "2026-12-04",
   "trigger": "schedule",
   "status": {
-    "ok": true,
+    "ok": false,
     "failed_symbols": [],
-    "collector_errors": []
+    "collector_errors": [
+      "Google News - US Markets: <unknown>:2:252: not well-formed (invalid token)"
+    ]
   },
   "history_status": {
-    "days_collected": 99,
+    "days_collected": 100,
     "per_band_ready_in_days": 0
   },
   "focus": [
+    {
+      "symbol": "TSLA",
+      "score": 2.5,
+      "score_breakdown": {
+        "severity": 1.0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [
+        {
+          "symbol": "TSLA",
+          "severity": "yellow",
+          "type": "valuation_band",
+          "message": "PER 466.8배 — 자체 밴드 상단 이탈 (평균 356.3배)"
+        }
+      ],
+      "news": [
+        {
+          "title": "Tesla leaves shareholders in the dark on potential SpaceX merger",
+          "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html"
+        },
+        {
+          "title": "Elon Musk: Personal ‘C-3PO or R2-D2’ Optimus robots are coming in a year",
+          "url": "https://finance.yahoo.com/video/elon-musk-personal-c-3po-or-r2-d2-optimus-robots-are-coming-in-a-year-230221865.html"
+        },
+        {
+          "title": "Elon Musk: Tesla FSD will soon let you ‘fall asleep and wake up’ at your destination",
+          "url": "https://finance.yahoo.com/video/elon-musk-tesla-fsd-will-soon-let-you-fall-asleep-and-wake-up-at-your-destination-221334623.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "symbol": "NVDA",
+      "score": 2.5,
+      "score_breakdown": {
+        "severity": 1.0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [
+        {
+          "symbol": "NVDA",
+          "severity": "yellow",
+          "type": "valuation_band",
+          "message": "PER 16.3배 — 자체 밴드 하단 이탈 (평균 26.7배)"
+        }
+      ],
+      "news": [
+        {
+          "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony",
+          "url": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-095357227.html"
+        },
+        {
+          "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html"
+        },
+        {
+          "title": "Nvidia admits its chips reach China: What that costs shareholders",
+          "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html"
+        }
+      ],
+      "rank": 2
+    },
     {
       "symbol": "000660.KS",
       "score": 2.5,
@@ -31,108 +97,19 @@
       ],
       "news": [
         {
-          "title": "Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%",
-          "url": "https://247wallst.com/investing/2026/12/03/jim-cramer-picks-micron-over-sk-hynix-as-both-rise-5-sandisk-surges-11/"
+          "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
+          "url": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS"
         },
         {
-          "title": "Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-ahead-of-jensen-huangs-testimony-before-congress-143542251.html"
+          "title": "Asian Markets Turn Lower as Crypto Crash Revives AI Fears",
+          "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?siteid=yhoof2&yptr=yahoo"
         },
         {
-          "title": "Samsung Electronics Stocks Rise 2.81% as KOSPI Reclaims 5,500",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-stocks-rise-2-165048247.html"
-        }
-      ],
-      "rank": 1
-    },
-    {
-      "symbol": "TSLA",
-      "score": 2.5,
-      "score_breakdown": {
-        "severity": 1.0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [
-        {
-          "symbol": "TSLA",
-          "severity": "yellow",
-          "type": "valuation_band",
-          "message": "PER 466.8배 — 자체 밴드 상단 이탈 (평균 355.2배)"
-        }
-      ],
-      "news": [
-        {
-          "title": "Tesla Chair on SpaceX merger talks: ‘We have not yet reached agreement’",
-          "url": "https://finance.yahoo.com/video/tesla-chair-on-spacex-merger-talks-we-have-not-yet-reached-agreement-212350338.html"
-        },
-        {
-          "title": "Tesla and SpaceX could merge by Christmas: Report",
-          "url": "https://finance.yahoo.com/technology/article/tesla-and-spacex-could-merge-by-christmas-report-163813606.html"
-        },
-        {
-          "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-          "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html"
-        }
-      ],
-      "rank": 2
-    },
-    {
-      "symbol": "NVDA",
-      "score": 2.5,
-      "score_breakdown": {
-        "severity": 1.0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [
-        {
-          "symbol": "NVDA",
-          "severity": "yellow",
-          "type": "valuation_band",
-          "message": "PER 16.2배 — 자체 밴드 하단 이탈 (평균 26.9배)"
-        }
-      ],
-      "news": [
-        {
-          "title": "What to make of Jensen Huang's admission on Chinese smuggling",
-          "url": "https://finance.yahoo.com/video/what-to-make-of-jensen-huangs-admission-on-chinese-smuggling-212531744.html"
-        },
-        {
-          "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html"
-        },
-        {
-          "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today",
-          "url": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html"
+          "title": "SK hynix (SKHY): Is This AI Memory Giant Still Trading at a Bargain?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-skhy-ai-memory-230550773.html"
         }
       ],
       "rank": 3
-    },
-    {
-      "symbol": "005930.KS",
-      "score": 1.5,
-      "score_breakdown": {
-        "severity": 0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [],
-      "news": [
-        {
-          "title": "Is Samsung Electronics (KOSE:A005930) Trading At A Discount After Export Curbs?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-kose-a005930-trading-171457827.html"
-        },
-        {
-          "title": "Samsung Electronics Stocks Rise 2.81% as KOSPI Reclaims 5,500",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-stocks-rise-2-165048247.html"
-        },
-        {
-          "title": "Apple's new iPhone Duo is already showing cracking signs",
-          "url": "https://finance.yahoo.com/video/apples-new-iphone-duo-is-already-showing-cracking-signs-150705968.html"
-        }
-      ],
-      "rank": 4
     },
     {
       "symbol": "AAPL",
@@ -145,16 +122,41 @@
       "signals": [],
       "news": [
         {
-          "title": "Meta considers smartphone and 'constellation' of other AI devices",
-          "url": "https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html"
+          "title": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls",
+          "url": "https://finance.yahoo.com/markets/crypto/article/mark-cuban-still-owns-millions-in-crypto-his-brutal-warning-should-worry-bitcoin-bulls-105228158.html"
         },
         {
-          "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-          "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html"
+          "title": "1 Stat That Makes Apple Hard to Ignore This December",
+          "url": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/"
         },
         {
-          "title": "Apple's new iPhone Duo is already showing cracking signs",
-          "url": "https://finance.yahoo.com/video/apples-new-iphone-duo-is-already-showing-cracking-signs-150705968.html"
+          "title": "George Soros, Berkshire Hathaway and Another Famous Investor Own Apple. Here’s Who Sold Recently",
+          "url": "https://www.tikr.com/blog/george-soros-berkshire-hathaway-and-another-famous-investor-own-apple-heres-who-sold-recently?ref=yahoofinance&tlnk=yf-261204-v66v5f22"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "symbol": "005930.KS",
+      "score": 1.5,
+      "score_breakdown": {
+        "severity": 0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [],
+      "news": [
+        {
+          "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
+          "url": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS"
+        },
+        {
+          "title": "Asian Markets Turn Lower as Crypto Crash Revives AI Fears",
+          "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "title": "Is Samsung Electronics (KOSE:A005930) Trading At A Discount After Export Curbs?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-kose-a005930-trading-171457827.html"
         }
       ],
       "rank": 5
@@ -165,7 +167,7 @@
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
       "profile": "watching",
-      "trailing_pe": 16.172932,
+      "trailing_pe": 16.295456,
       "next_earnings_date": "2027-02-24",
       "shares": null,
       "avg_price": null,
@@ -185,7 +187,7 @@
       "symbol": "AAPL",
       "name": "Apple Inc.",
       "profile": "watching",
-      "trailing_pe": 38.624725,
+      "trailing_pe": 39.059685,
       "next_earnings_date": "2027-01-28",
       "shares": null,
       "avg_price": null,
@@ -231,15 +233,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 201000.0,
-      "change_pct": 2.81,
-      "week52_pct": 40.8,
-      "pct_vs_ma200": -15.99,
-      "drawdown_from_high_pct": -43.53,
-      "return_3m_pct": -21.65,
-      "return_6m_pct": -41.34,
-      "return_12m_pct": 117.44,
-      "relative_strength_6m_pct": -4.44
+      "last_close": 188800.0,
+      "change_pct": -6.07,
+      "week52_pct": 35.5,
+      "pct_vs_ma200": -21.13,
+      "drawdown_from_high_pct": -46.96,
+      "return_3m_pct": -23.32,
+      "return_6m_pct": -46.66,
+      "return_12m_pct": 100.23,
+      "relative_strength_6m_pct": -6.21
     },
     {
       "symbol": "000660.KS",
@@ -251,15 +253,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 1337000.0,
-      "change_pct": 3.56,
-      "week52_pct": 35.2,
-      "pct_vs_ma200": -11.69,
-      "drawdown_from_high_pct": -53.3,
-      "return_3m_pct": -19.5,
-      "return_6m_pct": -42.31,
-      "return_12m_pct": 162.36,
-      "relative_strength_6m_pct": -5.41
+      "last_close": 1253000.0,
+      "change_pct": -6.28,
+      "week52_pct": 31.6,
+      "pct_vs_ma200": -17.35,
+      "drawdown_from_high_pct": -56.23,
+      "return_3m_pct": -20.81,
+      "return_6m_pct": -45.87,
+      "return_12m_pct": 146.35,
+      "relative_strength_6m_pct": -5.42
     }
   ],
   "discovery": [],
