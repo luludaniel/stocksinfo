@@ -1,52 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T11:10:44+00:00",
-  "market_date": "2026-12-04",
+  "generated_at": "2026-12-05T03:43:49+00:00",
+  "market_date": "2026-12-05",
   "trigger": "schedule",
   "status": {
-    "ok": false,
+    "ok": true,
     "failed_symbols": [],
-    "collector_errors": [
-      "Google News - US Markets: <unknown>:2:252: not well-formed (invalid token)"
-    ]
+    "collector_errors": []
   },
   "history_status": {
-    "days_collected": 100,
+    "days_collected": 101,
     "per_band_ready_in_days": 0
   },
   "focus": [
-    {
-      "symbol": "TSLA",
-      "score": 2.5,
-      "score_breakdown": {
-        "severity": 1.0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [
-        {
-          "symbol": "TSLA",
-          "severity": "yellow",
-          "type": "valuation_band",
-          "message": "PER 466.8배 — 자체 밴드 상단 이탈 (평균 356.3배)"
-        }
-      ],
-      "news": [
-        {
-          "title": "Tesla leaves shareholders in the dark on potential SpaceX merger",
-          "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html"
-        },
-        {
-          "title": "Elon Musk: Personal ‘C-3PO or R2-D2’ Optimus robots are coming in a year",
-          "url": "https://finance.yahoo.com/video/elon-musk-personal-c-3po-or-r2-d2-optimus-robots-are-coming-in-a-year-230221865.html"
-        },
-        {
-          "title": "Elon Musk: Tesla FSD will soon let you ‘fall asleep and wake up’ at your destination",
-          "url": "https://finance.yahoo.com/video/elon-musk-tesla-fsd-will-soon-let-you-fall-asleep-and-wake-up-at-your-destination-221334623.html"
-        }
-      ],
-      "rank": 1
-    },
     {
       "symbol": "NVDA",
       "score": 2.5,
@@ -60,24 +26,24 @@
           "symbol": "NVDA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 16.3배 — 자체 밴드 하단 이탈 (평균 26.7배)"
+          "message": "PER 14.9배 — 자체 밴드 하단 이탈 (평균 26.6배)"
         }
       ],
       "news": [
         {
-          "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony",
-          "url": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-095357227.html"
+          "title": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
+          "url": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html"
         },
         {
-          "title": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html"
+          "title": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-delays-10-q-report-after-revealing-a-breakdown-in-internal-safeguards-what-else-dont-investors-know-232919684.html"
         },
         {
-          "title": "Nvidia admits its chips reach China: What that costs shareholders",
-          "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html"
+          "title": "Nvidia delays quarterly filing, citing CEO Jensen Huang's affairs with employees",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html"
         }
       ],
-      "rank": 2
+      "rank": 1
     },
     {
       "symbol": "000660.KS",
@@ -92,49 +58,56 @@
           "symbol": "000660.KS",
           "severity": "yellow",
           "type": "target_price_change",
-          "message": "애널리스트 목표주가 7일간 하향 4.2%"
+          "message": "애널리스트 목표주가 7일간 하향 3.6%"
         }
       ],
       "news": [
         {
-          "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
-          "url": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS"
+          "title": "SK Hynix drops plans for $45 billion chip factory in New York",
+          "url": "https://finance.yahoo.com/technology/articles/sk-hynix-drops-plans-45-231830288.html"
         },
         {
-          "title": "Asian Markets Turn Lower as Crypto Crash Revives AI Fears",
-          "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?siteid=yhoof2&yptr=yahoo"
+          "title": "China tech spat sinks SK Hynix’s planned $45B chip plant in New York: sources",
+          "url": "https://nypost.com/2026/12/04/business/china-tech-spat-sinks-sk-hynixs-planned-45b-chip-plant-in-new-york-sources/"
         },
         {
-          "title": "SK hynix (SKHY): Is This AI Memory Giant Still Trading at a Bargain?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-skhy-ai-memory-230550773.html"
+          "title": "Trump’s Team “Could Not Clear a Path” for SK Hynix’s $45 Billion New York Plant. Micron’s U.S. Expansion Stands Alone",
+          "url": "https://www.tikr.com/blog/trumps-team-could-not-clear-a-path-for-sk-hynixs-45-billion-new-york-plant-microns-u-s-expansion-stands-alone?ref=yahoofinance&tlnk=yf-261204-98xfjpg7"
         }
       ],
-      "rank": 3
+      "rank": 2
     },
     {
-      "symbol": "AAPL",
-      "score": 1.5,
+      "symbol": "TSLA",
+      "score": 2.5,
       "score_breakdown": {
-        "severity": 0,
+        "severity": 1.0,
         "news": 1.5,
         "event": 0.0
       },
-      "signals": [],
-      "news": [
+      "signals": [
         {
-          "title": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls",
-          "url": "https://finance.yahoo.com/markets/crypto/article/mark-cuban-still-owns-millions-in-crypto-his-brutal-warning-should-worry-bitcoin-bulls-105228158.html"
-        },
-        {
-          "title": "1 Stat That Makes Apple Hard to Ignore This December",
-          "url": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/"
-        },
-        {
-          "title": "George Soros, Berkshire Hathaway and Another Famous Investor Own Apple. Here’s Who Sold Recently",
-          "url": "https://www.tikr.com/blog/george-soros-berkshire-hathaway-and-another-famous-investor-own-apple-heres-who-sold-recently?ref=yahoofinance&tlnk=yf-261204-v66v5f22"
+          "symbol": "TSLA",
+          "severity": "yellow",
+          "type": "valuation_band",
+          "message": "PER 451.3배 — 자체 밴드 상단 이탈 (평균 357.3배)"
         }
       ],
-      "rank": 4
+      "news": [
+        {
+          "title": "Tesla's Optimus V3 robot is 8 months late, and Musk still isn't saying when we'll see it",
+          "url": "https://finance.yahoo.com/markets/stocks/article/teslas-optimus-v3-robot-is-8-months-late-and-musk-still-isnt-saying-when-well-see-it-170918981.html"
+        },
+        {
+          "title": "What a combined Tesla and SpaceX would look like in one chart",
+          "url": "https://finance.yahoo.com/technology/article/what-a-combined-tesla-and-spacex-would-look-like-in-one-chart-162156624.html"
+        },
+        {
+          "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
+          "url": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html"
+        }
+      ],
+      "rank": 3
     },
     {
       "symbol": "005930.KS",
@@ -147,16 +120,41 @@
       "signals": [],
       "news": [
         {
-          "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 — Analyst Sees TSMC Moment In Memory’s Next Downturn",
-          "url": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS"
+          "title": "MOD Stock Soars After-Hours On $15B Samsung Buyout Report",
+          "url": "https://stocktwits.com/news-articles/markets/equity/mod-stock-soars-after-hours-on-15-b-samsung-buyout-report/cN5IOIqR9sZ"
         },
         {
-          "title": "Asian Markets Turn Lower as Crypto Crash Revives AI Fears",
-          "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?siteid=yhoof2&yptr=yahoo"
+          "title": "Samsung Weighs Buying AI Cooling Firm Modexus for $15 Billion, Report Says",
+          "url": "https://www.barrons.com/articles/samsung-modexus-ai-cooling-5a50ca8c?siteid=yhoof2&yptr=yahoo"
         },
         {
-          "title": "Is Samsung Electronics (KOSE:A005930) Trading At A Discount After Export Curbs?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-kose-a005930-trading-171457827.html"
+          "title": "Modexus shares surge on rumored $15b takeover by Samsung",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-surge-rumored-15b-215158770.html"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "symbol": "AAPL",
+      "score": 1.5,
+      "score_breakdown": {
+        "severity": 0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [],
+      "news": [
+        {
+          "title": "Three money managers who won't touch crypto, and one who will",
+          "url": "https://finance.yahoo.com/video/three-money-managers-who-wont-touch-crypto-and-one-who-will-185205292.html"
+        },
+        {
+          "title": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time.",
+          "url": "https://www.fool.com/investing/2026/12/04/warren-buffett-said-he-didn-t-understand-tech-here-s-how-apple-became-berkshire-hathaway-s-biggest-winner-of-all-time/"
+        },
+        {
+          "title": "Standard Chartered revises Bitcoin price targets on AI threats",
+          "url": "https://www.thestreet.com/crypto/markets/standard-chartered-revises-bitcoin-price-targets-on-ai-threats"
         }
       ],
       "rank": 5
@@ -167,61 +165,61 @@
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
       "profile": "watching",
-      "trailing_pe": 16.295456,
+      "trailing_pe": 14.909774,
       "next_earnings_date": "2027-02-24",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 150.57,
-      "change_pct": -0.76,
-      "week52_pct": 22.2,
-      "pct_vs_ma200": -25.26,
-      "drawdown_from_high_pct": -36.96,
-      "return_3m_pct": -33.91,
-      "return_6m_pct": -30.95,
-      "return_12m_pct": -16.69,
-      "relative_strength_6m_pct": -28.6
+      "last_close": 138.81,
+      "change_pct": -7.81,
+      "week52_pct": 11.9,
+      "pct_vs_ma200": -31.01,
+      "drawdown_from_high_pct": -41.89,
+      "return_3m_pct": -39.58,
+      "return_6m_pct": -32.14,
+      "return_12m_pct": -22.4,
+      "relative_strength_6m_pct": -30.97
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
       "profile": "watching",
-      "trailing_pe": 39.059685,
+      "trailing_pe": 38.51559,
       "next_earnings_date": "2027-01-28",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 346.85,
-      "change_pct": -1.17,
-      "week52_pct": 89.6,
-      "pct_vs_ma200": 13.28,
-      "drawdown_from_high_pct": -3.26,
-      "return_3m_pct": 5.76,
-      "return_6m_pct": 11.63,
-      "return_12m_pct": 21.62,
-      "relative_strength_6m_pct": 13.98
+      "last_close": 345.87,
+      "change_pct": -0.28,
+      "week52_pct": 88.8,
+      "pct_vs_ma200": 12.81,
+      "drawdown_from_high_pct": -3.53,
+      "return_3m_pct": 8.18,
+      "return_6m_pct": 12.72,
+      "return_12m_pct": 22.14,
+      "relative_strength_6m_pct": 13.89
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
       "profile": "watching",
-      "trailing_pe": 466.76923,
+      "trailing_pe": 451.2637,
       "next_earnings_date": "2027-01-27",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 424.76,
-      "change_pct": 0.04,
-      "week52_pct": 66.0,
-      "pct_vs_ma200": 11.44,
-      "drawdown_from_high_pct": -13.29,
-      "return_3m_pct": 12.86,
-      "return_6m_pct": 1.51,
-      "return_12m_pct": -1.04,
-      "relative_strength_6m_pct": 3.86
+      "last_close": 410.65,
+      "change_pct": -3.32,
+      "week52_pct": 58.6,
+      "pct_vs_ma200": 7.74,
+      "drawdown_from_high_pct": -16.17,
+      "return_3m_pct": 15.98,
+      "return_6m_pct": 5.03,
+      "return_12m_pct": -8.08,
+      "relative_strength_6m_pct": 6.2
     },
     {
       "symbol": "005930.KS",
