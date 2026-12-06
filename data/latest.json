@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T03:43:49+00:00",
-  "market_date": "2026-12-05",
+  "generated_at": "2026-12-06T03:22:49+00:00",
+  "market_date": "2026-12-06",
   "trigger": "schedule",
   "status": {
     "ok": true,
@@ -9,7 +9,7 @@
     "collector_errors": []
   },
   "history_status": {
-    "days_collected": 101,
+    "days_collected": 102,
     "per_band_ready_in_days": 0
   },
   "focus": [
@@ -26,24 +26,56 @@
           "symbol": "NVDA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 14.9배 — 자체 밴드 하단 이탈 (평균 26.6배)"
+          "message": "PER 14.9배 — 자체 밴드 하단 이탈 (평균 26.5배)"
         }
       ],
       "news": [
         {
+          "title": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day",
+          "url": "https://finance.yahoo.com/markets/article/a-us-government-stake-in-nvidia-would-cost-more-than-300-billion-chart-of-the-day-162754505.html"
+        },
+        {
+          "title": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40%",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-erases-most-of-jensen-huang-return-gains-as-polymarket-exit-odds-hit-40-122745137.html"
+        },
+        {
           "title": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
           "url": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html"
-        },
-        {
-          "title": "Nvidia delays 10-Q report after revealing a breakdown in internal safeguards. What else don't investors know?",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-delays-10-q-report-after-revealing-a-breakdown-in-internal-safeguards-what-else-dont-investors-know-232919684.html"
-        },
-        {
-          "title": "Nvidia delays quarterly filing, citing CEO Jensen Huang's affairs with employees",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html"
         }
       ],
       "rank": 1
+    },
+    {
+      "symbol": "TSLA",
+      "score": 2.5,
+      "score_breakdown": {
+        "severity": 1.0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [
+        {
+          "symbol": "TSLA",
+          "severity": "yellow",
+          "type": "valuation_band",
+          "message": "PER 451.3배 — 자체 밴드 상단 이탈 (평균 358.2배)"
+        }
+      ],
+      "news": [
+        {
+          "title": "Elon Musk has Tesla and SpaceX investors facing a big decision",
+          "url": "https://www.thestreet.com/investing/stocks/elon-musk-has-tesla-and-spacex-investors-facing-a-big-decision"
+        },
+        {
+          "title": "Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says",
+          "url": "https://finance.yahoo.com/technology/articles/tesla-said-little-spacex-merger-013006591.html"
+        },
+        {
+          "title": "Does Elon Musk Have the Votes for a Tesla-SpaceX Merger?",
+          "url": "https://www.fool.com/investing/2026/12/05/does-elon-musk-have-the-votes-for-a-tesla-spacex-merger/"
+        }
+      ],
+      "rank": 2
     },
     {
       "symbol": "000660.KS",
@@ -63,48 +95,16 @@
       ],
       "news": [
         {
-          "title": "SK Hynix drops plans for $45 billion chip factory in New York",
-          "url": "https://finance.yahoo.com/technology/articles/sk-hynix-drops-plans-45-231830288.html"
+          "title": "5 Best All-Time Low Stocks to Buy for 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-time-low-stocks-005928036.html"
         },
         {
-          "title": "China tech spat sinks SK Hynix’s planned $45B chip plant in New York: sources",
-          "url": "https://nypost.com/2026/12/04/business/china-tech-spat-sinks-sk-hynixs-planned-45b-chip-plant-in-new-york-sources/"
+          "title": "Micron’s President Says It Had “Between 10 and 15” DRAM Rivals in 2000. Now It Has 2",
+          "url": "https://www.tikr.com/blog/microns-president-says-it-had-between-10-and-15-dram-rivals-in-2000-now-it-has-2?ref=yahoofinance&tlnk=yf-261205-rxhfvw4v"
         },
         {
-          "title": "Trump’s Team “Could Not Clear a Path” for SK Hynix’s $45 Billion New York Plant. Micron’s U.S. Expansion Stands Alone",
-          "url": "https://www.tikr.com/blog/trumps-team-could-not-clear-a-path-for-sk-hynixs-45-billion-new-york-plant-microns-u-s-expansion-stands-alone?ref=yahoofinance&tlnk=yf-261204-98xfjpg7"
-        }
-      ],
-      "rank": 2
-    },
-    {
-      "symbol": "TSLA",
-      "score": 2.5,
-      "score_breakdown": {
-        "severity": 1.0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [
-        {
-          "symbol": "TSLA",
-          "severity": "yellow",
-          "type": "valuation_band",
-          "message": "PER 451.3배 — 자체 밴드 상단 이탈 (평균 357.3배)"
-        }
-      ],
-      "news": [
-        {
-          "title": "Tesla's Optimus V3 robot is 8 months late, and Musk still isn't saying when we'll see it",
-          "url": "https://finance.yahoo.com/markets/stocks/article/teslas-optimus-v3-robot-is-8-months-late-and-musk-still-isnt-saying-when-well-see-it-170918981.html"
-        },
-        {
-          "title": "What a combined Tesla and SpaceX would look like in one chart",
-          "url": "https://finance.yahoo.com/technology/article/what-a-combined-tesla-and-spacex-would-look-like-in-one-chart-162156624.html"
-        },
-        {
-          "title": "The US lost 6,000 jobs in November: The Fed will hike anyway",
-          "url": "https://finance.yahoo.com/video/the-us-lost-6000-jobs-in-november-the-fed-will-hike-anyway-151728182.html"
+          "title": "3 AI Memory Stocks to Watch After the Solidigm NAND Project Cancellation",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-ai-memory-stocks-watch-131124302.html"
         }
       ],
       "rank": 3
@@ -120,16 +120,16 @@
       "signals": [],
       "news": [
         {
-          "title": "MOD Stock Soars After-Hours On $15B Samsung Buyout Report",
-          "url": "https://stocktwits.com/news-articles/markets/equity/mod-stock-soars-after-hours-on-15-b-samsung-buyout-report/cN5IOIqR9sZ"
+          "title": "Musk Says US Chip Fabs Are “Optimistically 10 Percent” of Asia’s. That’s Intel’s Pitch",
+          "url": "https://www.tikr.com/blog/musk-says-us-chip-fabs-are-optimistically-10-percent-of-asias-thats-intels-pitch?ref=yahoofinance&tlnk=yf-261205-45q3r2vp"
         },
         {
-          "title": "Samsung Weighs Buying AI Cooling Firm Modexus for $15 Billion, Report Says",
-          "url": "https://www.barrons.com/articles/samsung-modexus-ai-cooling-5a50ca8c?siteid=yhoof2&yptr=yahoo"
+          "title": "Is Samsung Electronics (KOSE:A005930) Weighing A $15 Billion AI Infrastructure Deal?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/samsung-electronics-kose-a005930-weighing-161237176.html"
         },
         {
-          "title": "Modexus shares surge on rumored $15b takeover by Samsung",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-surge-rumored-15b-215158770.html"
+          "title": "Micron’s President Says It Had “Between 10 and 15” DRAM Rivals in 2000. Now It Has 2",
+          "url": "https://www.tikr.com/blog/microns-president-says-it-had-between-10-and-15-dram-rivals-in-2000-now-it-has-2?ref=yahoofinance&tlnk=yf-261205-rxhfvw4v"
         }
       ],
       "rank": 4
@@ -145,16 +145,16 @@
       "signals": [],
       "news": [
         {
-          "title": "Three money managers who won't touch crypto, and one who will",
-          "url": "https://finance.yahoo.com/video/three-money-managers-who-wont-touch-crypto-and-one-who-will-185205292.html"
+          "title": "Apple, Google and Microsoft issue a rare warning on encryption",
+          "url": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption"
         },
         {
-          "title": "Warren Buffett Said He Didn't Understand Tech. Here's How Apple Became Berkshire Hathaway's Biggest Winner of All Time.",
-          "url": "https://www.fool.com/investing/2026/12/04/warren-buffett-said-he-didn-t-understand-tech-here-s-how-apple-became-berkshire-hathaway-s-biggest-winner-of-all-time/"
+          "title": "Jim Cramer Says Put Half Your Savings in Index Funds as a Hedge Against Your Own Mistakes",
+          "url": "https://247wallst.com/investing/2026/12/05/jim-cramer-says-put-half-your-savings-in-index-funds-as-a-hedge-against-your-own-mistakes/"
         },
         {
-          "title": "Standard Chartered revises Bitcoin price targets on AI threats",
-          "url": "https://www.thestreet.com/crypto/markets/standard-chartered-revises-bitcoin-price-targets-on-ai-threats"
+          "title": "VTI Owns About 3,500 Stocks. This S&P Fund Owns About 1,500 for the Same 0.03% Fee",
+          "url": "https://247wallst.com/investing/etf/2026/12/05/vti-owns-about-3500-stocks-this-sp-fund-owns-about-1500-for-the-same-0-03-fee/"
         }
       ],
       "rank": 5
