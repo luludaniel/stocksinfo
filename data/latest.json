@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T03:42:06+00:00",
-  "market_date": "2026-12-07",
+  "generated_at": "2026-12-08T07:49:26+00:00",
+  "market_date": "2026-12-08",
   "trigger": "schedule",
   "status": {
     "ok": true,
@@ -9,10 +9,48 @@
     "collector_errors": []
   },
   "history_status": {
-    "days_collected": 103,
+    "days_collected": 104,
     "per_band_ready_in_days": 0
   },
   "focus": [
+    {
+      "symbol": "TSLA",
+      "score": 5.5,
+      "score_breakdown": {
+        "severity": 4.0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [
+        {
+          "symbol": "TSLA",
+          "severity": "red",
+          "type": "ma200_cross",
+          "message": "200일선 하향 이탈 (0.3개월 만)"
+        },
+        {
+          "symbol": "TSLA",
+          "severity": "yellow",
+          "type": "volume_spike",
+          "message": "거래량 20일 평균 대비 2.29배"
+        }
+      ],
+      "news": [
+        {
+          "title": "Tesla's record $168 billion wipeout erases its entire SpaceX merger run",
+          "url": "https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html"
+        },
+        {
+          "title": "Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified holding company hits reality",
+          "url": "https://finance.yahoo.com/markets/stocks/article/musk-misfire-tesla-spacex-merger-called-off-as-ceos-dream-of-unified-holding-company-hits-reality-191042227.html"
+        },
+        {
+          "title": "23 hours a day trading, Musk merger off the table, Nvidia's long and rocky road ahead",
+          "url": "https://finance.yahoo.com/video/23-hours-a-day-trading-musk-merger-off-the-table-nvidias-long-and-rocky-road-ahead-183745761.html"
+        }
+      ],
+      "rank": 1
+    },
     {
       "symbol": "NVDA",
       "score": 2.5,
@@ -26,24 +64,56 @@
           "symbol": "NVDA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 14.9배 — 자체 밴드 하단 이탈 (평균 26.4배)"
+          "message": "PER 14.1배 — 자체 밴드 하단 이탈 (평균 26.3배)"
         }
       ],
       "news": [
         {
-          "title": "Jensen Huang's Washington disaster could become Nvidia investors' nightmare",
-          "url": "https://finance.yahoo.com/technology/article/jensen-huangs-washington-disaster-could-become-nvidia-investors-nightmare-130000605.html"
+          "title": "Wall Street is sorting the AI trade by who can pay for it",
+          "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html"
         },
         {
-          "title": "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo"
+          "title": "What Vance's call for stronger export controls could mean for open source AI",
+          "url": "https://finance.yahoo.com/video/what-vances-call-for-stronger-export-controls-could-mean-for-open-source-ai-214054553.html"
         },
         {
-          "title": "INFQ, IONQ Stocks Rise Overnight: Two Quantum Computing Companies Won $34M In UK Government Contracts",
-          "url": "https://stocktwits.com/news-articles/markets/equity/infq-ionq-stocks-quantum-computing-infleqtion-ionq-uk-government-contracts/cN5W2QyR9tW"
+          "title": "Wall Street is getting pickier about the AI build-out. Here's how.",
+          "url": "https://finance.yahoo.com/video/wall-street-is-getting-pickier-about-the-ai-build-out-heres-how-213821210.html"
         }
       ],
-      "rank": 1
+      "rank": 2
+    },
+    {
+      "symbol": "005930.KS",
+      "score": 2.5,
+      "score_breakdown": {
+        "severity": 1.0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [
+        {
+          "symbol": "005930.KS",
+          "severity": "yellow",
+          "type": "target_price_change",
+          "message": "애널리스트 목표주가 7일간 하향 4.2%"
+        }
+      ],
+      "news": [
+        {
+          "title": "Modexus stock soars on report that Samsung is nearing a $15B purchase of the HVAC company",
+          "url": "https://finance.yahoo.com/markets/stocks/article/modexus-stock-soars-on-report-that-samsung-is-nearing-a-15b-purchase-of-the-hvac-company-164418279.html"
+        },
+        {
+          "title": "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html"
+        },
+        {
+          "title": "Shenzhen Camsense shares surge on securing sensor orders from Samsung",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/shenzhen-camsense-shares-surge-securing-045128816.html"
+        }
+      ],
+      "rank": 3
     },
     {
       "symbol": "000660.KS",
@@ -58,78 +128,21 @@
           "symbol": "000660.KS",
           "severity": "yellow",
           "type": "target_price_change",
-          "message": "애널리스트 목표주가 7일간 하향 3.6%"
+          "message": "애널리스트 목표주가 7일간 하향 3.7%"
         }
       ],
       "news": [
         {
-          "title": "George Soros and 4 Other Big Funds Bought Fervo Energy Last Quarter, While 6 Sold. Who’s Right?",
-          "url": "https://www.tikr.com/blog/george-soros-and-4-other-big-funds-bought-fervo-energy-last-quarter-while-6-sold-whos-right?ref=yahoofinance&tlnk=yf-261206-h8h4c65w"
+          "title": "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html"
         },
         {
-          "title": "Anthropic Just Overtook Meta in Market Value. One Posted an Operating Loss. Time to Buy Meta?",
-          "url": "https://www.tikr.com/blog/anthropic-just-overtook-meta-in-market-value-one-posted-an-operating-loss-time-to-buy-meta?ref=yahoofinance&tlnk=yf-261206-3jjx9q64"
+          "title": "Ross Gerber Says Micron Should ‘Buy Back the Whole Company’ as Repurchase Window Opens Wednesday: ‘Let the Profits Do the Talking’",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ross-gerber-says-micron-buy-035336197.html"
         },
         {
-          "title": "Micron Is “Pretty Much Out of Mobile NAND,” Says CEO Sanjay Mehrotra. That’s Good News for Sandisk",
-          "url": "https://www.tikr.com/blog/micron-is-pretty-much-out-of-mobile-nand-says-ceo-sanjay-mehrotra-thats-good-news-for-sandisk?ref=yahoofinance&tlnk=yf-261206-gw24c8rv"
-        }
-      ],
-      "rank": 2
-    },
-    {
-      "symbol": "TSLA",
-      "score": 2.5,
-      "score_breakdown": {
-        "severity": 1.0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [
-        {
-          "symbol": "TSLA",
-          "severity": "yellow",
-          "type": "valuation_band",
-          "message": "PER 451.3배 — 자체 밴드 상단 이탈 (평균 359.1배)"
-        }
-      ],
-      "news": [
-        {
-          "title": "Cathie Wood Believes Bitcoin Could Resume Its Rally, But This Tesla Critic Warns Againts Buying The Dip",
-          "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/cathie-wood-bitcoin-btc-rebound-gary-black-no-intrinsic-value/cN5WT4oR9tQ"
-        },
-        {
-          "title": "‘90% safety company’: Flying car CEO touts $1B in pre-orders and weighs in on Tesla’s Roadster",
-          "url": "https://www.foxbusiness.com/technology/90-safety-company-flying-car-ceo-touts-1b-pre-orders-weighs-teslas-roadster"
-        },
-        {
-          "title": "Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI",
-          "url": "https://www.tikr.com/blog/musk-says-anthropics-founders-left-openai-because-they-didnt-trust-sam-altman-for-good-reason-microsoft-backs-openai?ref=yahoofinance&tlnk=yf-261206-7vgq9qm8"
-        }
-      ],
-      "rank": 3
-    },
-    {
-      "symbol": "005930.KS",
-      "score": 1.5,
-      "score_breakdown": {
-        "severity": 0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [],
-      "news": [
-        {
-          "title": "Prediction: This Is What Will Happen to Micron's Stock Price in 2027",
-          "url": "https://www.fool.com/investing/2026/12/06/prediction-this-is-what-will-happen-to-microns-stock-price-in-2027/"
-        },
-        {
-          "title": "Musk Says US Chip Fabs Are “Optimistically 10 Percent” of Asia’s. That’s Intel’s Pitch",
-          "url": "https://www.tikr.com/blog/musk-says-us-chip-fabs-are-optimistically-10-percent-of-asias-thats-intels-pitch?ref=yahoofinance&tlnk=yf-261205-45q3r2vp"
-        },
-        {
-          "title": "Is Samsung Electronics (KOSE:A005930) Weighing A $15 Billion AI Infrastructure Deal?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/samsung-electronics-kose-a005930-weighing-161237176.html"
+          "title": "Is Bernstein Wrong to Give Up on Micron? Wall Street Still Sees $1,500",
+          "url": "https://www.tikr.com/blog/is-bernstein-wrong-to-give-up-on-micron-wall-street-still-sees-1500?ref=yahoofinance&tlnk=yf-261207-hrrmgm4r"
         }
       ],
       "rank": 4
@@ -145,16 +158,16 @@
       "signals": [],
       "news": [
         {
-          "title": "The Best 3 ETFs to Buy for 2027 That Don't Lean on AI Stocks",
-          "url": "https://www.fool.com/investing/2026/12/06/the-best-3-etfs-to-buy-for-2027-that-don-t-lean-on-ai-stocks/"
+          "title": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains",
+          "url": "https://beincrypto.com/tom-lee-ethereum-bitcoin-quantum-fears/"
         },
         {
-          "title": "‘I Learned Some Bad Lessons From Him,’ Bill Ackman Says of Warren Buffett. Keeping Tech Stocks Out of a $500,000 Portfolio Has Cost About $556,000 Since 2015",
-          "url": "https://247wallst.com/investing/2026/12/06/i-learned-some-bad-lessons-from-him-bill-ackman-says-of-warren-buffett-keeping-tech-stocks-out-of-a-500000-portfolio-has-cost-about-556000-since-2015/"
+          "title": "‘Big Short’ Investor Steve Eisman Won’t Sell ‘Very Expensive’ Apple Stock — Weighs Musk’s ‘Telepocalypse’ And Meta’s Soaring Costs",
+          "url": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-wont-sell-apple-musk-telepocalypse-meta--costs/cN509DWR9ug"
         },
         {
-          "title": "Bitcoin rises to $46.5k after encryption fears spark crypto crash",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html"
+          "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas",
+          "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-is-the-king-of-comebacks-after-7-major-crashes-aapl-amzn-also-make-the-list-says-eric-balchunas/cN50JB4R9uB"
         }
       ],
       "rank": 5
@@ -165,61 +178,61 @@
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
       "profile": "watching",
-      "trailing_pe": 14.909774,
+      "trailing_pe": 14.056927,
       "next_earnings_date": "2027-02-24",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 138.81,
-      "change_pct": -7.81,
-      "week52_pct": 11.9,
-      "pct_vs_ma200": -31.01,
-      "drawdown_from_high_pct": -41.89,
-      "return_3m_pct": -39.58,
-      "return_6m_pct": -32.14,
-      "return_12m_pct": -22.4,
-      "relative_strength_6m_pct": -30.97
+      "last_close": 130.87,
+      "change_pct": -5.72,
+      "week52_pct": 4.9,
+      "pct_vs_ma200": -34.87,
+      "drawdown_from_high_pct": -45.21,
+      "return_3m_pct": -41.87,
+      "return_6m_pct": -37.1,
+      "return_12m_pct": -28.35,
+      "relative_strength_6m_pct": -34.63
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
       "profile": "watching",
-      "trailing_pe": 38.51559,
+      "trailing_pe": 38.915367,
       "next_earnings_date": "2027-01-28",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 345.87,
-      "change_pct": -0.28,
-      "week52_pct": 88.8,
-      "pct_vs_ma200": 12.81,
-      "drawdown_from_high_pct": -3.53,
-      "return_3m_pct": 8.18,
-      "return_6m_pct": 12.72,
-      "return_12m_pct": 22.14,
-      "relative_strength_6m_pct": 13.89
+      "last_close": 349.46,
+      "change_pct": 1.04,
+      "week52_pct": 91.9,
+      "pct_vs_ma200": 13.82,
+      "drawdown_from_high_pct": -2.53,
+      "return_3m_pct": 10.6,
+      "return_6m_pct": 16.08,
+      "return_12m_pct": 24.93,
+      "relative_strength_6m_pct": 18.55
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
       "profile": "watching",
-      "trailing_pe": 451.2637,
+      "trailing_pe": 404.52747,
       "next_earnings_date": "2027-01-27",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 410.65,
-      "change_pct": -3.32,
-      "week52_pct": 58.6,
-      "pct_vs_ma200": 7.74,
-      "drawdown_from_high_pct": -16.17,
-      "return_3m_pct": 15.98,
-      "return_6m_pct": 5.03,
-      "return_12m_pct": -8.08,
-      "relative_strength_6m_pct": 6.2
+      "last_close": 368.12,
+      "change_pct": -10.36,
+      "week52_pct": 36.4,
+      "pct_vs_ma200": -3.36,
+      "drawdown_from_high_pct": -24.86,
+      "return_3m_pct": -0.01,
+      "return_6m_pct": -9.98,
+      "return_12m_pct": -19.01,
+      "relative_strength_6m_pct": -7.51
     },
     {
       "symbol": "005930.KS",
@@ -231,15 +244,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 189000.0,
-      "change_pct": 0.11,
-      "week52_pct": 35.3,
-      "pct_vs_ma200": -21.09,
-      "drawdown_from_high_pct": -46.9,
-      "return_3m_pct": -23.09,
-      "return_6m_pct": -45.24,
-      "return_12m_pct": 95.19,
-      "relative_strength_6m_pct": -6.53
+      "last_close": 187000.0,
+      "change_pct": 0.81,
+      "week52_pct": 34.5,
+      "pct_vs_ma200": -21.96,
+      "drawdown_from_high_pct": -47.46,
+      "return_3m_pct": -25.54,
+      "return_6m_pct": -42.11,
+      "return_12m_pct": 86.55,
+      "relative_strength_6m_pct": -7.4
     },
     {
       "symbol": "000660.KS",
@@ -251,15 +264,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 1253000.0,
-      "change_pct": 0.0,
-      "week52_pct": 31.5,
-      "pct_vs_ma200": -17.46,
-      "drawdown_from_high_pct": -56.23,
-      "return_3m_pct": -19.97,
-      "return_6m_pct": -44.41,
-      "return_12m_pct": 146.83,
-      "relative_strength_6m_pct": -5.7
+      "last_close": 1270000.0,
+      "change_pct": 2.92,
+      "week52_pct": 32.0,
+      "pct_vs_ma200": -16.45,
+      "drawdown_from_high_pct": -55.64,
+      "return_3m_pct": -21.4,
+      "return_6m_pct": -37.45,
+      "return_12m_pct": 147.79,
+      "relative_strength_6m_pct": -2.74
     }
   ],
   "discovery": [],
