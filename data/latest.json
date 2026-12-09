@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T07:49:26+00:00",
-  "market_date": "2026-12-08",
+  "generated_at": "2026-12-09T06:56:17+00:00",
+  "market_date": "2026-12-09",
   "trigger": "schedule",
   "status": {
     "ok": true,
@@ -9,44 +9,38 @@
     "collector_errors": []
   },
   "history_status": {
-    "days_collected": 104,
+    "days_collected": 105,
     "per_band_ready_in_days": 0
   },
   "focus": [
     {
-      "symbol": "TSLA",
-      "score": 5.5,
+      "symbol": "005930.KS",
+      "score": 2.5,
       "score_breakdown": {
-        "severity": 4.0,
+        "severity": 1.0,
         "news": 1.5,
         "event": 0.0
       },
       "signals": [
         {
-          "symbol": "TSLA",
-          "severity": "red",
-          "type": "ma200_cross",
-          "message": "200일선 하향 이탈 (0.3개월 만)"
-        },
-        {
-          "symbol": "TSLA",
+          "symbol": "005930.KS",
           "severity": "yellow",
-          "type": "volume_spike",
-          "message": "거래량 20일 평균 대비 2.29배"
+          "type": "target_price_change",
+          "message": "애널리스트 목표주가 7일간 하향 3.3%"
         }
       ],
       "news": [
         {
-          "title": "Tesla's record $168 billion wipeout erases its entire SpaceX merger run",
-          "url": "https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html"
+          "title": "Modexus Solutions (MOD) Locks In $14.2 Billion Takeover Agreement",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-solutions-mod-locks-14-053934248.html"
         },
         {
-          "title": "Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified holding company hits reality",
-          "url": "https://finance.yahoo.com/markets/stocks/article/musk-misfire-tesla-spacex-merger-called-off-as-ceos-dream-of-unified-holding-company-hits-reality-191042227.html"
+          "title": "Modexus Solutions (MOD) Climbs 9% on Possible Multi-Billion-Dollar Deal",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-solutions-mod-climbs-9-053836549.html"
         },
         {
-          "title": "23 hours a day trading, Musk merger off the table, Nvidia's long and rocky road ahead",
-          "url": "https://finance.yahoo.com/video/23-hours-a-day-trading-musk-merger-off-the-table-nvidias-long-and-rocky-road-ahead-183745761.html"
+          "title": "Modexus Stock Rockets After Samsung’s $14.5B Buyout",
+          "url": "https://stocktwits.com/news-articles/markets/equity/modexus-stock-rockets-after-samsung-s-14-5-b-buyout/cN5jlFxR9vW"
         }
       ],
       "rank": 1
@@ -64,88 +58,49 @@
           "symbol": "NVDA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 14.1배 — 자체 밴드 하단 이탈 (평균 26.3배)"
+          "message": "PER 14.1배 — 자체 밴드 하단 이탈 (평균 26.2배)"
         }
       ],
       "news": [
         {
-          "title": "Wall Street is sorting the AI trade by who can pay for it",
-          "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html"
+          "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
+          "url": "https://finance.yahoo.com/technology/article/justice-department-indicts-chinese-executive-in-nvidia-chip-smuggling-case-174533464.html"
         },
         {
-          "title": "What Vance's call for stronger export controls could mean for open source AI",
-          "url": "https://finance.yahoo.com/video/what-vances-call-for-stronger-export-controls-could-mean-for-open-source-ai-214054553.html"
+          "title": "The next big trade may have nothing to do with AI",
+          "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html"
         },
         {
-          "title": "Wall Street is getting pickier about the AI build-out. Here's how.",
-          "url": "https://finance.yahoo.com/video/wall-street-is-getting-pickier-about-the-ai-build-out-heres-how-213821210.html"
+          "title": "Nvidia's legal headache may only be beginning: Expert",
+          "url": "https://finance.yahoo.com/markets/article/nvidias-legal-headache-may-only-be-beginning-expert-193726679.html"
         }
       ],
       "rank": 2
     },
     {
-      "symbol": "005930.KS",
-      "score": 2.5,
+      "symbol": "TSLA",
+      "score": 1.5,
       "score_breakdown": {
-        "severity": 1.0,
+        "severity": 0,
         "news": 1.5,
         "event": 0.0
       },
-      "signals": [
-        {
-          "symbol": "005930.KS",
-          "severity": "yellow",
-          "type": "target_price_change",
-          "message": "애널리스트 목표주가 7일간 하향 4.2%"
-        }
-      ],
+      "signals": [],
       "news": [
         {
-          "title": "Modexus stock soars on report that Samsung is nearing a $15B purchase of the HVAC company",
-          "url": "https://finance.yahoo.com/markets/stocks/article/modexus-stock-soars-on-report-that-samsung-is-nearing-a-15b-purchase-of-the-hvac-company-164418279.html"
+          "title": "Why Tesla was so hard to value in the SpaceX merger talks",
+          "url": "https://finance.yahoo.com/technology/article/why-tesla-was-so-hard-to-value-in-the-spacex-merger-talks-195819140.html"
         },
         {
-          "title": "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html"
+          "title": "Why Tesla's valuation may have been too hard to price for a SpaceX merger",
+          "url": "https://finance.yahoo.com/video/why-teslas-valuation-may-have-been-too-hard-to-price-for-a-spacex-merger-150640710.html"
         },
         {
-          "title": "Shenzhen Camsense shares surge on securing sensor orders from Samsung",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/shenzhen-camsense-shares-surge-securing-045128816.html"
+          "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-stocks-bounce-fed-rate-hike-nvidia-10-q/?src=A00220&yptr=yahoo"
         }
       ],
       "rank": 3
-    },
-    {
-      "symbol": "000660.KS",
-      "score": 2.5,
-      "score_breakdown": {
-        "severity": 1.0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [
-        {
-          "symbol": "000660.KS",
-          "severity": "yellow",
-          "type": "target_price_change",
-          "message": "애널리스트 목표주가 7일간 하향 3.7%"
-        }
-      ],
-      "news": [
-        {
-          "title": "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html"
-        },
-        {
-          "title": "Ross Gerber Says Micron Should ‘Buy Back the Whole Company’ as Repurchase Window Opens Wednesday: ‘Let the Profits Do the Talking’",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ross-gerber-says-micron-buy-035336197.html"
-        },
-        {
-          "title": "Is Bernstein Wrong to Give Up on Micron? Wall Street Still Sees $1,500",
-          "url": "https://www.tikr.com/blog/is-bernstein-wrong-to-give-up-on-micron-wall-street-still-sees-1500?ref=yahoofinance&tlnk=yf-261207-hrrmgm4r"
-        }
-      ],
-      "rank": 4
     },
     {
       "symbol": "AAPL",
@@ -158,16 +113,41 @@
       "signals": [],
       "news": [
         {
-          "title": "Why Did Bitcoin Fall Harder Than Ethereum on Quantum Fears? Tom Lee Explains",
-          "url": "https://beincrypto.com/tom-lee-ethereum-bitcoin-quantum-fears/"
+          "title": "The chip shortage is also putting a squeeze on autos, not just tech",
+          "url": "https://finance.yahoo.com/video/the-chip-shortage-is-also-putting-a-squeeze-on-autos-not-just-tech-181447702.html"
         },
         {
-          "title": "‘Big Short’ Investor Steve Eisman Won’t Sell ‘Very Expensive’ Apple Stock — Weighs Musk’s ‘Telepocalypse’ And Meta’s Soaring Costs",
-          "url": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-wont-sell-apple-musk-telepocalypse-meta--costs/cN509DWR9ug"
+          "title": "Zacks Value Investor Highlights: Berkshire Hathaway, and Apple",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-value-investor-highlights-berkshire-045400578.html"
         },
         {
-          "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes – AAPL, AMZN Also Make The List, Says Eric Balchunas",
-          "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-is-the-king-of-comebacks-after-7-major-crashes-aapl-amzn-also-make-the-list-says-eric-balchunas/cN50JB4R9uB"
+          "title": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
+          "url": "https://finance.yahoo.com/markets/article/president-trumps-stocks-are-up-in-2026-but-crypto-and-truth-social-cost-him-3-billion-200051457.html"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "symbol": "000660.KS",
+      "score": 1.5,
+      "score_breakdown": {
+        "severity": 0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [],
+      "news": [
+        {
+          "title": "Has SK Hynix (NasdaqGS:SKHY) Fallen Far Enough on Earnings?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-nasdaqgs-skhy-fallen-061430104.html"
+        },
+        {
+          "title": "Asian stocks fall despite a rebound in technology shares on Wall Street",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-despite-rebound-043417214.html"
+        },
+        {
+          "title": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-dip-tech-losses-022918521.html"
         }
       ],
       "rank": 5
@@ -178,61 +158,61 @@
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
       "profile": "watching",
-      "trailing_pe": 14.056927,
+      "trailing_pe": 14.054113,
       "next_earnings_date": "2027-02-24",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 130.87,
-      "change_pct": -5.72,
-      "week52_pct": 4.9,
-      "pct_vs_ma200": -34.87,
-      "drawdown_from_high_pct": -45.21,
-      "return_3m_pct": -41.87,
-      "return_6m_pct": -37.1,
-      "return_12m_pct": -28.35,
-      "relative_strength_6m_pct": -34.63
+      "last_close": 129.86,
+      "change_pct": -0.77,
+      "week52_pct": 4.0,
+      "pct_vs_ma200": -35.27,
+      "drawdown_from_high_pct": -45.63,
+      "return_3m_pct": -41.78,
+      "return_6m_pct": -37.45,
+      "return_12m_pct": -28.53,
+      "relative_strength_6m_pct": -35.7
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
       "profile": "watching",
-      "trailing_pe": 38.915367,
+      "trailing_pe": 38.90659,
       "next_earnings_date": "2027-01-28",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 349.46,
-      "change_pct": 1.04,
-      "week52_pct": 91.9,
-      "pct_vs_ma200": 13.82,
-      "drawdown_from_high_pct": -2.53,
-      "return_3m_pct": 10.6,
-      "return_6m_pct": 16.08,
-      "return_12m_pct": 24.93,
-      "relative_strength_6m_pct": 18.55
+      "last_close": 354.05,
+      "change_pct": 1.31,
+      "week52_pct": 96.0,
+      "pct_vs_ma200": 15.15,
+      "drawdown_from_high_pct": -1.25,
+      "return_3m_pct": 12.36,
+      "return_6m_pct": 22.05,
+      "return_12m_pct": 27.44,
+      "relative_strength_6m_pct": 23.8
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
       "profile": "watching",
-      "trailing_pe": 404.52747,
+      "trailing_pe": 400.76923,
       "next_earnings_date": "2027-01-27",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 368.12,
-      "change_pct": -10.36,
-      "week52_pct": 36.4,
-      "pct_vs_ma200": -3.36,
-      "drawdown_from_high_pct": -24.86,
-      "return_3m_pct": -0.01,
-      "return_6m_pct": -9.98,
-      "return_12m_pct": -19.01,
-      "relative_strength_6m_pct": -7.51
+      "last_close": 364.7,
+      "change_pct": -0.93,
+      "week52_pct": 34.7,
+      "pct_vs_ma200": -4.22,
+      "drawdown_from_high_pct": -25.55,
+      "return_3m_pct": -0.85,
+      "return_6m_pct": -8.06,
+      "return_12m_pct": -19.85,
+      "relative_strength_6m_pct": -6.31
     },
     {
       "symbol": "005930.KS",
@@ -244,15 +224,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 187000.0,
-      "change_pct": 0.81,
-      "week52_pct": 34.5,
-      "pct_vs_ma200": -21.96,
-      "drawdown_from_high_pct": -47.46,
-      "return_3m_pct": -25.54,
-      "return_6m_pct": -42.11,
-      "return_12m_pct": 86.55,
-      "relative_strength_6m_pct": -7.4
+      "last_close": 182400.0,
+      "change_pct": -2.46,
+      "week52_pct": 32.7,
+      "pct_vs_ma200": -23.89,
+      "drawdown_from_high_pct": -48.75,
+      "return_3m_pct": -31.27,
+      "return_6m_pct": -37.13,
+      "return_12m_pct": 80.73,
+      "relative_strength_6m_pct": -7.42
     },
     {
       "symbol": "000660.KS",
@@ -264,15 +244,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 1270000.0,
-      "change_pct": 2.92,
-      "week52_pct": 32.0,
-      "pct_vs_ma200": -16.45,
-      "drawdown_from_high_pct": -55.64,
-      "return_3m_pct": -21.4,
-      "return_6m_pct": -37.45,
-      "return_12m_pct": 147.79,
-      "relative_strength_6m_pct": -2.74
+      "last_close": 1229000.0,
+      "change_pct": -3.23,
+      "week52_pct": 30.3,
+      "pct_vs_ma200": -19.24,
+      "drawdown_from_high_pct": -57.07,
+      "return_3m_pct": -29.74,
+      "return_6m_pct": -34.43,
+      "return_12m_pct": 130.81,
+      "relative_strength_6m_pct": -4.72
     }
   ],
   "discovery": [],
