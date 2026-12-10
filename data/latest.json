@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T06:56:17+00:00",
-  "market_date": "2026-12-09",
+  "generated_at": "2026-12-10T10:36:22+00:00",
+  "market_date": "2026-12-10",
   "trigger": "schedule",
   "status": {
     "ok": true,
@@ -9,15 +9,15 @@
     "collector_errors": []
   },
   "history_status": {
-    "days_collected": 105,
+    "days_collected": 106,
     "per_band_ready_in_days": 0
   },
   "focus": [
     {
       "symbol": "005930.KS",
-      "score": 2.5,
+      "score": 3.5,
       "score_breakdown": {
-        "severity": 1.0,
+        "severity": 2.0,
         "news": 1.5,
         "event": 0.0
       },
@@ -25,22 +25,28 @@
         {
           "symbol": "005930.KS",
           "severity": "yellow",
+          "type": "volume_spike",
+          "message": "거래량 20일 평균 대비 2.12배"
+        },
+        {
+          "symbol": "005930.KS",
+          "severity": "yellow",
           "type": "target_price_change",
-          "message": "애널리스트 목표주가 7일간 하향 3.3%"
+          "message": "애널리스트 목표주가 7일간 하향 3.2%"
         }
       ],
       "news": [
         {
-          "title": "Modexus Solutions (MOD) Locks In $14.2 Billion Takeover Agreement",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-solutions-mod-locks-14-053934248.html"
+          "title": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-samsung-shares-jump-050554902.html"
         },
         {
-          "title": "Modexus Solutions (MOD) Climbs 9% on Possible Multi-Billion-Dollar Deal",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-solutions-mod-climbs-9-053836549.html"
+          "title": "US futures sink and global stocks are mixed after the Fed hikes rates",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-climb-us-futures-042905456.html"
         },
         {
-          "title": "Modexus Stock Rockets After Samsung’s $14.5B Buyout",
-          "url": "https://stocktwits.com/news-articles/markets/equity/modexus-stock-rockets-after-samsung-s-14-5-b-buyout/cN5jlFxR9vW"
+          "title": "Samsung bets $14.5 billion on the next big AI opportunity",
+          "url": "https://www.thestreet.com/investing/stocks/samsung-bets-14-5-billion-on-the-next-big-ai-opportunity"
         }
       ],
       "rank": 1
@@ -58,49 +64,24 @@
           "symbol": "NVDA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 14.1배 — 자체 밴드 하단 이탈 (평균 26.2배)"
+          "message": "PER 14.0배 — 자체 밴드 하단 이탈 (평균 26.0배)"
         }
       ],
       "news": [
         {
-          "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case",
-          "url": "https://finance.yahoo.com/technology/article/justice-department-indicts-chinese-executive-in-nvidia-chip-smuggling-case-174533464.html"
+          "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html"
         },
         {
-          "title": "The next big trade may have nothing to do with AI",
-          "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html"
+          "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing",
+          "url": "https://finance.yahoo.com/technology/article/nvidia-lists-losing-jensen-huang-investigations-as-new-risk-factors-in-delayed-10-q-filing-224819578.html"
         },
         {
-          "title": "Nvidia's legal headache may only be beginning: Expert",
-          "url": "https://finance.yahoo.com/markets/article/nvidias-legal-headache-may-only-be-beginning-expert-193726679.html"
+          "title": "Nvidia board cuts CEO Jensen Huang's salary to $1 amid investigations",
+          "url": "https://finance.yahoo.com/video/nvidia-board-cuts-ceo-jensen-huangs-salary-to-1-amid-investigations-221408494.html"
         }
       ],
       "rank": 2
-    },
-    {
-      "symbol": "TSLA",
-      "score": 1.5,
-      "score_breakdown": {
-        "severity": 0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [],
-      "news": [
-        {
-          "title": "Why Tesla was so hard to value in the SpaceX merger talks",
-          "url": "https://finance.yahoo.com/technology/article/why-tesla-was-so-hard-to-value-in-the-spacex-merger-talks-195819140.html"
-        },
-        {
-          "title": "Why Tesla's valuation may have been too hard to price for a SpaceX merger",
-          "url": "https://finance.yahoo.com/video/why-teslas-valuation-may-have-been-too-hard-to-price-for-a-spacex-merger-150640710.html"
-        },
-        {
-          "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-stocks-bounce-fed-rate-hike-nvidia-10-q/?src=A00220&yptr=yahoo"
-        }
-      ],
-      "rank": 3
     },
     {
       "symbol": "AAPL",
@@ -113,19 +94,19 @@
       "signals": [],
       "news": [
         {
-          "title": "The chip shortage is also putting a squeeze on autos, not just tech",
-          "url": "https://finance.yahoo.com/video/the-chip-shortage-is-also-putting-a-squeeze-on-autos-not-just-tech-181447702.html"
+          "title": "Apple and Amazon Are by Far the Best-Performing “Magnificent Seven” Stocks This Year. Here’s the Better Buy for 2027.",
+          "url": "https://www.fool.com/investing/2026/12/10/apple-and-amazon-are-by-far-the-best-performing-magnificent-seven-stocks-this-year-heres-the-better-buy-for-2027/"
         },
         {
-          "title": "Zacks Value Investor Highlights: Berkshire Hathaway, and Apple",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-value-investor-highlights-berkshire-045400578.html"
+          "title": "Apple And GTA 6 Maker Take-Two Are Among This Analyst’s December Stocks To Sell — Here’s Why",
+          "url": "https://stocktwits.com/news-articles/markets/equity/apple-and-gta-6-maker-take-two-analyst-december-stocks-to-sell/cN5ZD4YR9xb"
         },
         {
-          "title": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
-          "url": "https://finance.yahoo.com/markets/article/president-trumps-stocks-are-up-in-2026-but-crypto-and-truth-social-cost-him-3-billion-200051457.html"
+          "title": "TSMC November Sales Jumps 64%, But Stock Keeps Sliding",
+          "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-november-sales-jumps-64-but-stock-keeps-sliding/cN5ZH3OR9Du"
         }
       ],
-      "rank": 4
+      "rank": 3
     },
     {
       "symbol": "000660.KS",
@@ -138,16 +119,41 @@
       "signals": [],
       "news": [
         {
-          "title": "Has SK Hynix (NasdaqGS:SKHY) Fallen Far Enough on Earnings?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-nasdaqgs-skhy-fallen-061430104.html"
+          "title": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-samsung-shares-jump-050554902.html"
         },
         {
-          "title": "Asian stocks fall despite a rebound in technology shares on Wall Street",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-despite-rebound-043417214.html"
+          "title": "US futures sink and global stocks are mixed after the Fed hikes rates",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-climb-us-futures-042905456.html"
         },
         {
-          "title": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-dip-tech-losses-022918521.html"
+          "title": "Asian Stocks Climb While US Futures Slide After Fed Hike: Will Chip Rally Hold?",
+          "url": "https://beincrypto.com/asian-stocks-rise-us-futures-fall/"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "symbol": "TSLA",
+      "score": 1.5,
+      "score_breakdown": {
+        "severity": 0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [],
+      "news": [
+        {
+          "title": "Are Tesla, Rivian, and Lucid Chasing an Opportunity Detroit Was Smart to Abandon?",
+          "url": "https://www.fool.com/investing/2026/12/10/are-tesla-rivian-and-lucid-chasing-an-opportunity-detroit-was-smart-to-abandon/"
+        },
+        {
+          "title": "Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks — Gary Black Sees ‘No Chance’ Musk Gives Up Shares",
+          "url": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-spacex-lead-tesla-merger-talks-gary-black-no-chance-musk-shares/cN5ZHt1R9DU"
+        },
+        {
+          "title": "Deutsche Bank sees a SpaceX stock win in the dead Tesla deal",
+          "url": "https://www.thestreet.com/investing/stocks/deutsche-bank-sees-a-spacex-stock-win-in-the-dead-tesla-deal"
         }
       ],
       "rank": 5
@@ -158,61 +164,61 @@
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
       "profile": "watching",
-      "trailing_pe": 14.054113,
+      "trailing_pe": 13.951681,
       "next_earnings_date": "2027-02-24",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 129.86,
-      "change_pct": -0.77,
-      "week52_pct": 4.0,
-      "pct_vs_ma200": -35.27,
-      "drawdown_from_high_pct": -45.63,
-      "return_3m_pct": -41.78,
-      "return_6m_pct": -37.45,
-      "return_12m_pct": -28.53,
-      "relative_strength_6m_pct": -35.7
+      "last_close": 132.82,
+      "change_pct": 2.28,
+      "week52_pct": 6.6,
+      "pct_vs_ma200": -33.7,
+      "drawdown_from_high_pct": -44.39,
+      "return_3m_pct": -39.08,
+      "return_6m_pct": -33.55,
+      "return_12m_pct": -28.14,
+      "relative_strength_6m_pct": -33.43
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
       "profile": "watching",
-      "trailing_pe": 38.90659,
+      "trailing_pe": 38.92486,
       "next_earnings_date": "2027-01-28",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 354.05,
-      "change_pct": 1.31,
-      "week52_pct": 96.0,
-      "pct_vs_ma200": 15.15,
-      "drawdown_from_high_pct": -1.25,
-      "return_3m_pct": 12.36,
-      "return_6m_pct": 22.05,
-      "return_12m_pct": 27.44,
-      "relative_strength_6m_pct": 23.8
+      "last_close": 352.27,
+      "change_pct": -0.5,
+      "week52_pct": 94.4,
+      "pct_vs_ma200": 14.42,
+      "drawdown_from_high_pct": -1.75,
+      "return_3m_pct": 7.95,
+      "return_6m_pct": 21.01,
+      "return_12m_pct": 27.21,
+      "relative_strength_6m_pct": 21.13
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
       "profile": "watching",
-      "trailing_pe": 400.76923,
+      "trailing_pe": 387.8,
       "next_earnings_date": "2027-01-27",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 364.7,
-      "change_pct": -0.93,
-      "week52_pct": 34.7,
-      "pct_vs_ma200": -4.22,
-      "drawdown_from_high_pct": -25.55,
-      "return_3m_pct": -0.85,
-      "return_6m_pct": -8.06,
-      "return_12m_pct": -19.85,
-      "relative_strength_6m_pct": -6.31
+      "last_close": 349.02,
+      "change_pct": -4.3,
+      "week52_pct": 26.5,
+      "pct_vs_ma200": -8.26,
+      "drawdown_from_high_pct": -28.75,
+      "return_3m_pct": -4.0,
+      "return_6m_pct": -8.54,
+      "return_12m_pct": -20.6,
+      "relative_strength_6m_pct": -8.42
     },
     {
       "symbol": "005930.KS",
@@ -224,15 +230,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 182400.0,
-      "change_pct": -2.46,
-      "week52_pct": 32.7,
-      "pct_vs_ma200": -23.89,
-      "drawdown_from_high_pct": -48.75,
-      "return_3m_pct": -31.27,
-      "return_6m_pct": -37.13,
-      "return_12m_pct": 80.73,
-      "relative_strength_6m_pct": -7.42
+      "last_close": 186900.0,
+      "change_pct": 2.47,
+      "week52_pct": 34.4,
+      "pct_vs_ma200": -22.03,
+      "drawdown_from_high_pct": -47.49,
+      "return_3m_pct": -29.45,
+      "return_6m_pct": -40.89,
+      "return_12m_pct": 90.72,
+      "relative_strength_6m_pct": -6.98
     },
     {
       "symbol": "000660.KS",
@@ -244,15 +250,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 1229000.0,
-      "change_pct": -3.23,
-      "week52_pct": 30.3,
-      "pct_vs_ma200": -19.24,
-      "drawdown_from_high_pct": -57.07,
-      "return_3m_pct": -29.74,
-      "return_6m_pct": -34.43,
-      "return_12m_pct": 130.81,
-      "relative_strength_6m_pct": -4.72
+      "last_close": 1268000.0,
+      "change_pct": 3.17,
+      "week52_pct": 32.0,
+      "pct_vs_ma200": -16.79,
+      "drawdown_from_high_pct": -55.71,
+      "return_3m_pct": -27.91,
+      "return_6m_pct": -41.63,
+      "return_12m_pct": 144.42,
+      "relative_strength_6m_pct": -7.72
     }
   ],
   "discovery": [],
