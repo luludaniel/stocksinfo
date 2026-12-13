@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T11:55:34+00:00",
-  "market_date": "2026-12-12",
+  "generated_at": "2026-12-13T09:44:16+00:00",
+  "market_date": "2026-12-13",
   "trigger": "schedule",
   "status": {
     "ok": true,
@@ -9,74 +9,10 @@
     "collector_errors": []
   },
   "history_status": {
-    "days_collected": 108,
+    "days_collected": 109,
     "per_band_ready_in_days": 0
   },
   "focus": [
-    {
-      "symbol": "NVDA",
-      "score": 2.5,
-      "score_breakdown": {
-        "severity": 1.0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [
-        {
-          "symbol": "NVDA",
-          "severity": "yellow",
-          "type": "valuation_band",
-          "message": "PER 13.7배 — 자체 밴드 하단 이탈 (평균 25.8배)"
-        }
-      ],
-      "news": [
-        {
-          "title": "Anthropic is winning as cracks emerge in the AI boom",
-          "url": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html"
-        },
-        {
-          "title": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027",
-          "url": "https://www.fool.com/investing/2026/12/12/2-vanguard-index-funds-to-buy-now-to-beat-the-sp-500-in-2027/"
-        },
-        {
-          "title": "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.",
-          "url": "https://www.fool.com/investing/2026/12/12/not-bitcoin-not-ethereum-this-will-be-the-top-cryptocurrency-of-2027/"
-        }
-      ],
-      "rank": 1
-    },
-    {
-      "symbol": "000660.KS",
-      "score": 2.5,
-      "score_breakdown": {
-        "severity": 1.0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [
-        {
-          "symbol": "000660.KS",
-          "severity": "yellow",
-          "type": "target_price_change",
-          "message": "애널리스트 목표주가 7일간 하향 4.1%"
-        }
-      ],
-      "news": [
-        {
-          "title": "SK Hynix (NasdaqGS:SKHY) Says DRAM And HBM Are Booked Through 2029",
-          "url": "https://finance.yahoo.com/technology/articles/sk-hynix-nasdaqgs-skhy-says-211643436.html"
-        },
-        {
-          "title": "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets",
-          "url": "https://www.cnn.com/2026/12/11/markets/stocks-selloff-asia-ai-fears"
-        },
-        {
-          "title": "Custom HBM Brings “Higher Value, Higher Margins”, Says Micron’s CEO. Bernstein’s Downgrade Judges Today’s Mix",
-          "url": "https://www.tikr.com/blog/custom-hbm-brings-higher-value-higher-margins-says-microns-ceo-bernsteins-downgrade-judges-todays-mix?ref=yahoofinance&tlnk=yf-261211-gmwvx72p"
-        }
-      ],
-      "rank": 2
-    },
     {
       "symbol": "TSLA",
       "score": 2.5,
@@ -90,24 +26,24 @@
           "symbol": "TSLA",
           "severity": "yellow",
           "type": "target_price_change",
-          "message": "애널리스트 목표주가 7일간 하향 3.1%"
+          "message": "애널리스트 목표주가 7일간 하향 3.4%"
         }
       ],
       "news": [
         {
-          "title": "Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That",
-          "url": "https://www.tikr.com/blog/tesla-has-relatively-flat-revenues-declining-free-cash-flow-per-a-top-vc-optimus-and-cybercab-have-to-fix-that?ref=yahoofinance&tlnk=yf-261212-478f8pg2"
+          "title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
+          "url": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093002603.html"
         },
         {
-          "title": "Ross Gerber Praises Rivian’s Anthropic Claude Integration, Takes a Swipe at Tesla: ‘Love the Direction’",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ross-gerber-praises-rivian-anthropic-043005349.html"
+          "title": "Dan Ives Says Tesla Investors Now Have to Judge the Stock on Its Own. Here's How to Do It.",
+          "url": "https://www.fool.com/investing/2026/12/13/dan-ives-says-tesla-investors-now-have-to-judge-the-stock-on-its-own-here-s-how-to-do-it/"
         },
         {
-          "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
-          "url": "https://www.fool.com/investing/2026/12/11/elon-musk-broke-his-silence-on-the-failed-tesla-spacex-merger-with-a-9-word-joke-shareholders-of-both-stocks-shouldn-t-laugh-it-off/"
+          "title": "TSLA Stock Has Tumbled Over 22% This Year — Gary Black Sees It Falling Further: Here's Why",
+          "url": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-fall-over-22-ytd-2026-gary-black-sees-tesla-shares-falling-further/cN5tXBFR9zF"
         }
       ],
-      "rank": 3
+      "rank": 1
     },
     {
       "symbol": "005930.KS",
@@ -127,16 +63,80 @@
       ],
       "news": [
         {
-          "title": "Google’s AI Glasses Start at $395. Snap’s $2,195 Specs Have a Big Problem",
-          "url": "https://www.tikr.com/blog/googles-ai-glasses-start-at-395-snaps-2195-specs-have-a-big-problem?ref=yahoofinance&tlnk=yf-261212-76m9jf25"
+          "title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
+          "url": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093002603.html"
         },
         {
-          "title": "Eaton (ETN) Draws Fresh Focus In Ukraine Grid Rebuild And AI Cooling",
-          "url": "https://finance.yahoo.com/energy/articles/eaton-etn-draws-fresh-focus-051718028.html"
+          "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
+          "url": "https://stocktwits.com/news-articles/markets/equity/nvda-amd-avgo-stocks-in-focus-us-closes-3-china-ai-chip-loopholes/cN5tKjAR9zM"
         },
         {
-          "title": "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets",
-          "url": "https://www.cnn.com/2026/12/11/markets/stocks-selloff-asia-ai-fears"
+          "title": "Samsung Electronics (KOSE:A005930) Is Facing Fresh Patent And Import Curbs",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-kose-a005930-facing-191811655.html"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "symbol": "000660.KS",
+      "score": 2.5,
+      "score_breakdown": {
+        "severity": 1.0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [
+        {
+          "symbol": "000660.KS",
+          "severity": "yellow",
+          "type": "target_price_change",
+          "message": "애널리스트 목표주가 7일간 하향 4.1%"
+        }
+      ],
+      "news": [
+        {
+          "title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
+          "url": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093002603.html"
+        },
+        {
+          "title": "3 AI Stocks With Revenue Growth Up To 40% To Watch",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-061011028.html"
+        },
+        {
+          "title": "SK Hynix leveraged ETF crash triggers regulatory crackdown across Asia",
+          "url": "https://finance.yahoo.com/markets/options/articles/sk-hynix-leveraged-etf-crash-012657866.html"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "symbol": "NVDA",
+      "score": 2.5,
+      "score_breakdown": {
+        "severity": 1.0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [
+        {
+          "symbol": "NVDA",
+          "severity": "yellow",
+          "type": "valuation_band",
+          "message": "PER 13.7배 — 자체 밴드 하단 이탈 (평균 25.7배)"
+        }
+      ],
+      "news": [
+        {
+          "title": "AI Capex Is “Running Into a Lot of Its Own Frications,” per a CNBC Guest. Nvidia Sells Into It",
+          "url": "https://www.tikr.com/blog/ai-capex-is-running-into-a-lot-of-its-own-frications-per-a-cnbc-guest-nvidia-sells-into-it?ref=yahoofinance&tlnk=yf-261213-f77rrh8m"
+        },
+        {
+          "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
+          "url": "https://stocktwits.com/news-articles/markets/equity/nvda-amd-avgo-stocks-in-focus-us-closes-3-china-ai-chip-loopholes/cN5tKjAR9zM"
+        },
+        {
+          "title": "“For Every Nvidia, You Have a Broadcom,” per Stephanie Link. Broadcom Holders Get the Steadier Half of AI",
+          "url": "https://www.tikr.com/blog/for-every-nvidia-you-have-a-broadcom-per-stephanie-link-broadcom-holders-get-the-steadier-half-of-ai?ref=yahoofinance&tlnk=yf-261213-xqmxwv6m"
         }
       ],
       "rank": 4
@@ -152,16 +152,16 @@
       "signals": [],
       "news": [
         {
-          "title": "Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027?",
-          "url": "https://www.fool.com/investing/2026/12/12/apple-is-up-29-this-year-is-it-a-buy-heading-into-2027/"
+          "title": "An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
+          "url": "https://www.fool.com/investing/2026/12/13/an-nsa-warning-just-rattled-crypto-2-cybersecurity-stocks-poised-to-profit-from-the-fear-heading-into-2027/"
         },
         {
-          "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
-          "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI"
+          "title": "Billionaire Abigail Johnson’s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It",
+          "url": "https://247wallst.com/investing/2026/12/12/billionaire-abigail-johnsons-fidelity-reported-a-2-3-trillion-13f-portfolio-and-nvidia-alone-is-9-2-of-it/"
         },
         {
-          "title": "Bad News: Memory Prices Are “Up About 350% in a Year,” per CNBC. Apple’s CFO Pins Most of Its Margin Pressure on It",
-          "url": "https://www.tikr.com/blog/bad-news-memory-prices-are-up-about-350-in-a-year-per-cnbc-apples-cfo-pins-most-of-its-margin-pressure-on-it?ref=yahoofinance&tlnk=yf-261212-r3cmxr5q"
+          "title": "Warren Buffett Called Apple ‘a Better Business Than Any We Own,’ Then Sold 75% of It. Here’s What That Sale Cost Berkshire as AAPL Stock Hits $5 Trillion.",
+          "url": "https://www.barchart.com/story/news/9258716/warren-buffett-called-apple-a-better-business-than-any-we-own-then-sold-75-of-it-heres-what-that-sale-cost-berkshire-as-aapl-stock-hits-5-trillion"
         }
       ],
       "rank": 5
@@ -269,6 +269,51 @@
       "relative_strength_6m_pct": -7.51
     }
   ],
-  "discovery": [],
+  "discovery": [
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom Inc.",
+      "why": "당일 기사 2건 언급",
+      "headlines": [
+        {
+          "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks"
+        },
+        {
+          "title": "“For Every Nvidia, You Have a Broadcom,” per Stephanie Link. Broadcom Holders Get the Steadier Half of AI"
+        }
+      ],
+      "basic": {
+        "trailing_pe": 37.679913,
+        "week52_pct": 31.5,
+        "market_cap_usd": 1674589372416
+      }
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology, Inc.",
+      "why": "당일 기사 4건 언급",
+      "headlines": [
+        {
+          "title": "Elon Musk’s Tesla Nears Major Europe Breakthrough as EU Prepares Crucial FSD Vote Next Week: German Transport Minister Reportedly Expects Decision in Coming Days"
+        }
+      ],
+      "basic": {
+        "trailing_pe": 10.180949,
+        "week52_pct": 53.8,
+        "market_cap_usd": 858861535232
+      }
+    },
+    {
+      "symbol": "ORCL",
+      "name": "Oracle Corporation",
+      "why": "당일 기사 4건 언급",
+      "headlines": [],
+      "basic": {
+        "trailing_pe": 15.231975,
+        "week52_pct": 1.6,
+        "market_cap_usd": 302978859008
+      }
+    }
+  ],
   "calendar": []
 }
