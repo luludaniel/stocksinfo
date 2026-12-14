@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T09:44:16+00:00",
-  "market_date": "2026-12-13",
+  "generated_at": "2026-12-14T10:06:33+00:00",
+  "market_date": "2026-12-14",
   "trigger": "schedule",
   "status": {
     "ok": true,
@@ -9,10 +9,42 @@
     "collector_errors": []
   },
   "history_status": {
-    "days_collected": 109,
+    "days_collected": 110,
     "per_band_ready_in_days": 0
   },
   "focus": [
+    {
+      "symbol": "000660.KS",
+      "score": 2.5,
+      "score_breakdown": {
+        "severity": 1.0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [
+        {
+          "symbol": "000660.KS",
+          "severity": "yellow",
+          "type": "target_price_change",
+          "message": "애널리스트 목표주가 7일간 하향 4.1%"
+        }
+      ],
+      "news": [
+        {
+          "title": "5 Cheap Tech Stocks to Buy Before the New Year",
+          "url": "https://www.fool.com/investing/2026/12/14/5-cheap-tech-stocks-to-buy-before-the-new-year/"
+        },
+        {
+          "title": "SK Hynix Sinks Nearly 60% From Peak — South Korea’s President Touts ‘Cheapest Time to Buy’ Local Stocks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-sinks-nearly-60-061940686.html"
+        },
+        {
+          "title": "Asia stocks rise as chipmakers rebound; AI concerns remain",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-rise-chipmakers-rebound-040815164.html"
+        }
+      ],
+      "rank": 1
+    },
     {
       "symbol": "TSLA",
       "score": 2.5,
@@ -26,24 +58,56 @@
           "symbol": "TSLA",
           "severity": "yellow",
           "type": "target_price_change",
-          "message": "애널리스트 목표주가 7일간 하향 3.4%"
+          "message": "애널리스트 목표주가 7일간 하향 3.8%"
         }
       ],
       "news": [
         {
-          "title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
-          "url": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093002603.html"
+          "title": "Michael Burry Hails Tesla Rival BYD As World’s ‘Most Advantaged’ Carmaker — Sees ‘Tremendous Upside’ In His Top HK Bet",
+          "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-tesla-rival-byd-advantaged-carmaker-tremendous-upside-top-hk-bet/cN5vnBuR9CF"
         },
         {
-          "title": "Dan Ives Says Tesla Investors Now Have to Judge the Stock on Its Own. Here's How to Do It.",
-          "url": "https://www.fool.com/investing/2026/12/13/dan-ives-says-tesla-investors-now-have-to-judge-the-stock-on-its-own-here-s-how-to-do-it/"
+          "title": "Elon Musk Agrees ‘Universal Epic Income’ Means Everyone Lives Better Than John D. Rockefeller as the Cost of a Great Life Drops Close to Zero",
+          "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-agrees-universal-epic-023005691.html"
         },
         {
-          "title": "TSLA Stock Has Tumbled Over 22% This Year — Gary Black Sees It Falling Further: Here's Why",
-          "url": "https://stocktwits.com/news-articles/markets/equity/tsla-stock-fall-over-22-ytd-2026-gary-black-sees-tesla-shares-falling-further/cN5tXBFR9zF"
+          "title": "Did Jensen Huang's Bombshell Testimony in Front of Congress Lead SpaceX and Tesla to Call Off Their Merger?",
+          "url": "https://www.fool.com/investing/2026/12/13/did-jensen-huang-s-bombshell-testimony-in-front-of-congress-lead-spacex-and-tesla-to-call-off-their-merger/"
         }
       ],
-      "rank": 1
+      "rank": 2
+    },
+    {
+      "symbol": "NVDA",
+      "score": 2.5,
+      "score_breakdown": {
+        "severity": 1.0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [
+        {
+          "symbol": "NVDA",
+          "severity": "yellow",
+          "type": "valuation_band",
+          "message": "PER 13.7배 — 자체 밴드 하단 이탈 (평균 25.6배)"
+        }
+      ],
+      "news": [
+        {
+          "title": "Nvidia investors may be walking into a dangerous trap",
+          "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html"
+        },
+        {
+          "title": "Oracle, Micron earnings put AI spending and memory chip demand in focus",
+          "url": "https://finance.yahoo.com/markets/article/oracle-micron-earnings-put-ai-spending-and-chip-demand-in-focus-025739272.html"
+        },
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq futures waver with AI trade in focus",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html"
+        }
+      ],
+      "rank": 3
     },
     {
       "symbol": "005930.KS",
@@ -63,80 +127,16 @@
       ],
       "news": [
         {
-          "title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
-          "url": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093002603.html"
+          "title": "South Korea to tender 1.3GW of LNG cogeneration capacity",
+          "url": "http://www.intellinews.com/south-korea-to-tender-1-3gw-of-lng-cogeneration-capacity/"
         },
         {
-          "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
-          "url": "https://stocktwits.com/news-articles/markets/equity/nvda-amd-avgo-stocks-in-focus-us-closes-3-china-ai-chip-loopholes/cN5tKjAR9zM"
+          "title": "JPMorgan Is Bullish on Memory Stocks but Starts Pricing in the Downturn",
+          "url": "https://beincrypto.com/jpmorgan-memory-stocks-price-peak/?utm_source=yahoo&utm_medium=syndication"
         },
         {
-          "title": "Samsung Electronics (KOSE:A005930) Is Facing Fresh Patent And Import Curbs",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-kose-a005930-facing-191811655.html"
-        }
-      ],
-      "rank": 2
-    },
-    {
-      "symbol": "000660.KS",
-      "score": 2.5,
-      "score_breakdown": {
-        "severity": 1.0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [
-        {
-          "symbol": "000660.KS",
-          "severity": "yellow",
-          "type": "target_price_change",
-          "message": "애널리스트 목표주가 7일간 하향 4.1%"
-        }
-      ],
-      "news": [
-        {
-          "title": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
-          "url": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093002603.html"
-        },
-        {
-          "title": "3 AI Stocks With Revenue Growth Up To 40% To Watch",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-061011028.html"
-        },
-        {
-          "title": "SK Hynix leveraged ETF crash triggers regulatory crackdown across Asia",
-          "url": "https://finance.yahoo.com/markets/options/articles/sk-hynix-leveraged-etf-crash-012657866.html"
-        }
-      ],
-      "rank": 3
-    },
-    {
-      "symbol": "NVDA",
-      "score": 2.5,
-      "score_breakdown": {
-        "severity": 1.0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [
-        {
-          "symbol": "NVDA",
-          "severity": "yellow",
-          "type": "valuation_band",
-          "message": "PER 13.7배 — 자체 밴드 하단 이탈 (평균 25.7배)"
-        }
-      ],
-      "news": [
-        {
-          "title": "AI Capex Is “Running Into a Lot of Its Own Frications,” per a CNBC Guest. Nvidia Sells Into It",
-          "url": "https://www.tikr.com/blog/ai-capex-is-running-into-a-lot-of-its-own-frications-per-a-cnbc-guest-nvidia-sells-into-it?ref=yahoofinance&tlnk=yf-261213-f77rrh8m"
-        },
-        {
-          "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
-          "url": "https://stocktwits.com/news-articles/markets/equity/nvda-amd-avgo-stocks-in-focus-us-closes-3-china-ai-chip-loopholes/cN5tKjAR9zM"
-        },
-        {
-          "title": "“For Every Nvidia, You Have a Broadcom,” per Stephanie Link. Broadcom Holders Get the Steadier Half of AI",
-          "url": "https://www.tikr.com/blog/for-every-nvidia-you-have-a-broadcom-per-stephanie-link-broadcom-holders-get-the-steadier-half-of-ai?ref=yahoofinance&tlnk=yf-261213-xqmxwv6m"
+          "title": "Tesla’s Semiconductor Ambitions Could Undermine Samsung’s $16.5 Billion Chip Deal",
+          "url": "https://247wallst.com/investing/2026/12/13/teslas-semiconductor-ambitions-could-undermine-samsungs-16-5-billion-chip-deal/"
         }
       ],
       "rank": 4
@@ -152,16 +152,16 @@
       "signals": [],
       "news": [
         {
-          "title": "An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
-          "url": "https://www.fool.com/investing/2026/12/13/an-nsa-warning-just-rattled-crypto-2-cybersecurity-stocks-poised-to-profit-from-the-fear-heading-into-2027/"
+          "title": "Beth Kindig Flags A ‘Buying Spree’ At NVDA’s 13-Year Valuation Low — Nomura Sees 52% AI Chip Supply Surge In 2027",
+          "url": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-buying-spree-nvda-13-year-valuation-low-nomura-ai-chip-supply-surge-2027/cN5vZXZR9C0"
         },
         {
-          "title": "Billionaire Abigail Johnson’s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It",
-          "url": "https://247wallst.com/investing/2026/12/12/billionaire-abigail-johnsons-fidelity-reported-a-2-3-trillion-13f-portfolio-and-nvidia-alone-is-9-2-of-it/"
+          "title": "Apple Isn’t Taking a ‘Passive Role’ in AI, Says John Ternus, but Is Siri Really ‘Uniquely’ Capable?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/apple-isn-t-taking-passive-052733055.html"
         },
         {
-          "title": "Warren Buffett Called Apple ‘a Better Business Than Any We Own,’ Then Sold 75% of It. Here’s What That Sale Cost Berkshire as AAPL Stock Hits $5 Trillion.",
-          "url": "https://www.barchart.com/story/news/9258716/warren-buffett-called-apple-a-better-business-than-any-we-own-then-sold-75-of-it-heres-what-that-sale-cost-berkshire-as-aapl-stock-hits-5-trillion"
+          "title": "This Technology Stock Has Been A Big Winner In 2026 Even As The Sector Struggles To Keep Up",
+          "url": "https://stocktwits.com/news-articles/markets/equity/this-technology-stock-has-been-a-big-winner-in-2026-even-as-the-sector-struggles-to-keep-up/cN5vSdQR9Cf"
         }
       ],
       "rank": 5
@@ -238,15 +238,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 175900.0,
-      "change_pct": -5.89,
-      "week52_pct": 29.6,
-      "pct_vs_ma200": -26.6,
-      "drawdown_from_high_pct": -50.58,
-      "return_3m_pct": -33.6,
-      "return_6m_pct": -40.78,
-      "return_12m_pct": 78.96,
-      "relative_strength_6m_pct": -6.29
+      "last_close": 175500.0,
+      "change_pct": -0.23,
+      "week52_pct": 29.4,
+      "pct_vs_ma200": -26.75,
+      "drawdown_from_high_pct": -50.69,
+      "return_3m_pct": -33.63,
+      "return_6m_pct": -40.22,
+      "return_12m_pct": 74.06,
+      "relative_strength_6m_pct": -6.31
     },
     {
       "symbol": "000660.KS",
@@ -258,62 +258,17 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 1165000.0,
-      "change_pct": -8.12,
-      "week52_pct": 27.6,
-      "pct_vs_ma200": -23.62,
-      "drawdown_from_high_pct": -59.31,
-      "return_3m_pct": -36.02,
-      "return_6m_pct": -42.0,
-      "return_12m_pct": 121.23,
-      "relative_strength_6m_pct": -7.51
+      "last_close": 1191000.0,
+      "change_pct": 2.23,
+      "week52_pct": 28.7,
+      "pct_vs_ma200": -21.98,
+      "drawdown_from_high_pct": -58.4,
+      "return_3m_pct": -34.48,
+      "return_6m_pct": -42.2,
+      "return_12m_pct": 118.06,
+      "relative_strength_6m_pct": -8.29
     }
   ],
-  "discovery": [
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom Inc.",
-      "why": "당일 기사 2건 언급",
-      "headlines": [
-        {
-          "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks"
-        },
-        {
-          "title": "“For Every Nvidia, You Have a Broadcom,” per Stephanie Link. Broadcom Holders Get the Steadier Half of AI"
-        }
-      ],
-      "basic": {
-        "trailing_pe": 37.679913,
-        "week52_pct": 31.5,
-        "market_cap_usd": 1674589372416
-      }
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology, Inc.",
-      "why": "당일 기사 4건 언급",
-      "headlines": [
-        {
-          "title": "Elon Musk’s Tesla Nears Major Europe Breakthrough as EU Prepares Crucial FSD Vote Next Week: German Transport Minister Reportedly Expects Decision in Coming Days"
-        }
-      ],
-      "basic": {
-        "trailing_pe": 10.180949,
-        "week52_pct": 53.8,
-        "market_cap_usd": 858861535232
-      }
-    },
-    {
-      "symbol": "ORCL",
-      "name": "Oracle Corporation",
-      "why": "당일 기사 4건 언급",
-      "headlines": [],
-      "basic": {
-        "trailing_pe": 15.231975,
-        "week52_pct": 1.6,
-        "market_cap_usd": 302978859008
-      }
-    }
-  ],
+  "discovery": [],
   "calendar": []
 }
