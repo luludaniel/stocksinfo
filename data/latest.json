@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T02:39:35+00:00",
-  "market_date": "2026-12-17",
+  "generated_at": "2026-12-18T01:38:55+00:00",
+  "market_date": "2026-12-18",
   "trigger": "schedule",
   "status": {
     "ok": true,
@@ -9,7 +9,7 @@
     "collector_errors": []
   },
   "history_status": {
-    "days_collected": 113,
+    "days_collected": 114,
     "per_band_ready_in_days": 0
   },
   "focus": [
@@ -26,74 +26,56 @@
           "symbol": "NVDA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 13.7배 — 자체 밴드 하단 이탈 (평균 25.3배)"
+          "message": "PER 14.8배 — 자체 밴드 하단 이탈 (평균 25.2배)"
         }
       ],
       "news": [
         {
-          "title": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
-          "url": "https://finance.yahoo.com/markets/stocks/article/history-favors-nvidia-bulls-the-stocks-past-50-drops-all-ended-in-recovery-232154950.html"
+          "title": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
+          "url": "https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html"
         },
         {
-          "title": "AI and cybersecurity are on a collision course, Anthropic investor talks cyber risks",
-          "url": "https://finance.yahoo.com/video/ai-and-cybersecurity-are-on-a-collision-course-anthropic-investor-talks-cyber-risks-221308193.html"
+          "title": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
+          "url": "https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html"
         },
         {
-          "title": "What's being misread about Nvidia's chip financing as GPU prices rise",
-          "url": "https://finance.yahoo.com/video/whats-being-misread-about-nvidias-chip-financing-as-gpu-prices-rise-220011592.html"
+          "title": "The AI trade is back as funding fears ease",
+          "url": "https://finance.yahoo.com/video/the-ai-trade-is-back-as-funding-fears-ease-212640520.html"
         }
       ],
       "rank": 1
     },
     {
       "symbol": "TSLA",
-      "score": 1.5,
+      "score": 2.5,
       "score_breakdown": {
-        "severity": 0,
+        "severity": 1.0,
         "news": 1.5,
         "event": 0.0
       },
-      "signals": [],
+      "signals": [
+        {
+          "symbol": "TSLA",
+          "severity": "yellow",
+          "type": "valuation_band",
+          "message": "PER 417.8배 — 자체 밴드 상단 이탈 (평균 362.9배)"
+        }
+      ],
       "news": [
         {
-          "title": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo"
+          "title": "Tesla faces Robotaxi setback with crash in Round Rock, Texas",
+          "url": "https://finance.yahoo.com/markets/stocks/article/tesla-faces-robotaxi-setback-with-crash-in-round-rock-texas-151419262.html"
         },
         {
-          "title": "Jim Cramer Is ‘Delighted’ for SpaceX Holders That the Tesla Deal Died",
-          "url": "https://247wallst.com/investing/2026/12/16/jim-cramer-is-delighted-for-spacex-holders-that-the-tesla-deal-died/"
+          "title": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.",
+          "url": "https://www.fool.com/investing/2026/12/17/tesla-stock-is-down-18-in-2026-europe-could-help-in-2027/"
         },
         {
-          "title": "Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs",
-          "url": "https://stocktwits.com/news-articles/markets/equity/meta-reportedly-plans-to-set-monthly-ai-limits-to-curb-compute-costs/cNdTxZIRac2"
+          "title": "Elon Musk says owning a Tesla, or any car, will soon be optional",
+          "url": "https://www.thestreet.com/investing/stocks/elon-musk-says-owning-a-tesla-or-any-car-will-soon-be-optional"
         }
       ],
       "rank": 2
-    },
-    {
-      "symbol": "005930.KS",
-      "score": 1.5,
-      "score_breakdown": {
-        "severity": 0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [],
-      "news": [
-        {
-          "title": "Micron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring.",
-          "url": "https://www.fool.com/investing/2026/12/16/micron-reports-earnings-thursday-afternoon-3-things-that-could-send-the-stock-soaring/"
-        },
-        {
-          "title": "Why Warby Parker’s Lack of A-List Celebrities Is a Problem for Its AI Glasses",
-          "url": "https://www.barrons.com/articles/warby-parker-lack-a-list-celebrity-ai-glasses-d377be79?siteid=yhoof2&yptr=yahoo"
-        },
-        {
-          "title": "Elon Musk Said He’d Buy ‘All of Their Chips.’ Now Samsung and TSMC Are Planning $156 Billion in Texas Investments",
-          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64231210/samsung-tsmc-texas-chip-investment?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral"
-        }
-      ],
-      "rank": 3
     },
     {
       "symbol": "AAPL",
@@ -106,19 +88,19 @@
       "signals": [],
       "news": [
         {
-          "title": "This might be your last chance to buy a Vision Pro — one of Apple's biggest flops",
-          "url": "https://finance.yahoo.com/technology/article/this-might-be-your-last-chance-to-buy-a-vision-pro--one-of-apples-biggest-flops-194554208.html"
+          "title": "Apple stock could be in serious trouble in 2027 as these risks loom",
+          "url": "https://finance.yahoo.com/markets/article/apple-stock-could-be-in-serious-trouble-in-2027-as-these-risks-loom-115726156.html"
         },
         {
-          "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
-          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-surges-on-expanded-deal-with-apple-ahead-of-highly-anticipated-earnings-180652688.html"
+          "title": "What Micron Technology (MU) Said on Its Q1 Earnings Call",
+          "url": "https://www.marketbeat.com/instant-alerts/transcript-what-micron-technology-mu-said-on-its-q1-earnings-call-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance"
         },
         {
-          "title": "3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock",
-          "url": "https://finance.yahoo.com/markets/article/3-reasons-apples-85-billion-micron-deal-is-great-news-for-apple-stock-172636622.html"
+          "title": "Micron Technology Q1 Earnings Call Highlights",
+          "url": "https://www.marketbeat.com/instant-alerts/transcript-micron-technology-q1-earnings-call-highlights-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance"
         }
       ],
-      "rank": 4
+      "rank": 3
     },
     {
       "symbol": "000660.KS",
@@ -131,16 +113,41 @@
       "signals": [],
       "news": [
         {
-          "title": "Micron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring.",
-          "url": "https://www.fool.com/investing/2026/12/16/micron-reports-earnings-thursday-afternoon-3-things-that-could-send-the-stock-soaring/"
+          "title": "Micron Sinks 6% After Record Quarter as CEO Cites “Factors Impacting Our Demand Outlook”",
+          "url": "https://www.tikr.com/blog/micron-sinks-6-after-record-quarter-as-ceo-cites-factors-impacting-our-demand-outlook?ref=yahoofinance&tlnk=yf-261217-m6qmh9q6"
         },
         {
-          "title": "Omdia Still Sees DRAM Prices Up 30% in 2027 After 322% This Year. Micron’s Bears Are a Year Early",
-          "url": "https://www.tikr.com/blog/omdia-still-sees-dram-prices-up-30-in-2027-after-322-this-year-microns-bears-are-a-year-early?ref=yahoofinance&tlnk=yf-261216-mc5fw57m"
+          "title": "Even Big Buybacks Can’t Convince Investors Micron’s Stock Hasn’t Peaked",
+          "url": "https://www.barrons.com/articles/micron-technology-earnings-stock-price-6d6b6ed0?siteid=yhoof2&yptr=yahoo"
         },
         {
-          "title": "Micron and SK Hynix Stocks Are “Absurdly Cheap” Now. Time to Buy?",
-          "url": "https://www.tikr.com/blog/micron-and-sk-hynix-stocks-are-absurdly-cheap-now-time-to-buy?ref=yahoofinance&tlnk=yf-261216-qp9f9fmx"
+          "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "symbol": "005930.KS",
+      "score": 1.5,
+      "score_breakdown": {
+        "severity": 0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [],
+      "news": [
+        {
+          "title": "Even Big Buybacks Can’t Convince Investors Micron’s Stock Hasn’t Peaked",
+          "url": "https://www.barrons.com/articles/micron-technology-earnings-stock-price-6d6b6ed0?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "title": "Applied Materials Soars 6%, Lam Research Up 7% as Chip Rally Extends on Easing China Trade Fears",
+          "url": "https://www.tikr.com/blog/applied-materials-soars-6-lam-research-up-7-as-chip-rally-extends-on-easing-china-trade-fears?ref=yahoofinance&tlnk=yf-261217-chv5r4pj"
+        },
+        {
+          "title": "Lam Research Stocks Climb 5.48% as Texas Mega-Fabs Lift Equipment Outlook",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-stocks-climb-5-185903905.html"
         }
       ],
       "rank": 5
@@ -151,61 +158,61 @@
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
       "profile": "watching",
-      "trailing_pe": 13.728286,
+      "trailing_pe": 14.798066,
       "next_earnings_date": "2027-02-24",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 123.28,
-      "change_pct": 3.41,
-      "week52_pct": 3.4,
-      "pct_vs_ma200": -38.0,
-      "drawdown_from_high_pct": -48.39,
-      "return_3m_pct": -43.71,
-      "return_6m_pct": -39.6,
-      "return_12m_pct": -29.79,
-      "relative_strength_6m_pct": -33.59
+      "last_close": NaN,
+      "change_pct": NaN,
+      "week52_pct": NaN,
+      "pct_vs_ma200": NaN,
+      "drawdown_from_high_pct": NaN,
+      "return_3m_pct": NaN,
+      "return_6m_pct": NaN,
+      "return_12m_pct": NaN,
+      "relative_strength_6m_pct": NaN
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
       "profile": "watching",
-      "trailing_pe": 36.900566,
+      "trailing_pe": 36.606907,
       "next_earnings_date": "2027-01-28",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 326.57,
-      "change_pct": -0.34,
-      "week52_pct": 71.6,
-      "pct_vs_ma200": 5.5,
-      "drawdown_from_high_pct": -8.92,
-      "return_3m_pct": -3.02,
-      "return_6m_pct": 10.53,
-      "return_12m_pct": 19.55,
-      "relative_strength_6m_pct": 16.54
+      "last_close": NaN,
+      "change_pct": NaN,
+      "week52_pct": NaN,
+      "pct_vs_ma200": NaN,
+      "drawdown_from_high_pct": NaN,
+      "return_3m_pct": NaN,
+      "return_6m_pct": NaN,
+      "return_12m_pct": NaN,
+      "relative_strength_6m_pct": NaN
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
       "profile": "watching",
-      "trailing_pe": 403.95557,
+      "trailing_pe": 417.81113,
       "next_earnings_date": "2027-01-27",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 363.56,
-      "change_pct": -0.72,
-      "week52_pct": 34.1,
-      "pct_vs_ma200": -4.15,
-      "drawdown_from_high_pct": -25.79,
-      "return_3m_pct": -0.72,
-      "return_6m_pct": -8.28,
-      "return_12m_pct": -23.51,
-      "relative_strength_6m_pct": -2.27
+      "last_close": NaN,
+      "change_pct": NaN,
+      "week52_pct": NaN,
+      "pct_vs_ma200": NaN,
+      "drawdown_from_high_pct": NaN,
+      "return_3m_pct": NaN,
+      "return_6m_pct": NaN,
+      "return_12m_pct": NaN,
+      "relative_strength_6m_pct": NaN
     },
     {
       "symbol": "005930.KS",
@@ -217,15 +224,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 178150.0,
-      "change_pct": 2.39,
-      "week52_pct": 30.5,
-      "pct_vs_ma200": -25.55,
-      "drawdown_from_high_pct": -49.95,
-      "return_3m_pct": -27.07,
-      "return_6m_pct": -47.1,
-      "return_12m_pct": 68.54,
-      "relative_strength_6m_pct": -6.08
+      "last_close": 179100.0,
+      "change_pct": 0.06,
+      "week52_pct": 30.8,
+      "pct_vs_ma200": -25.1,
+      "drawdown_from_high_pct": -49.68,
+      "return_3m_pct": -28.12,
+      "return_6m_pct": -47.36,
+      "return_12m_pct": 67.74,
+      "relative_strength_6m_pct": -6.83
     },
     {
       "symbol": "000660.KS",
@@ -237,17 +244,39 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 1223000.0,
-      "change_pct": 4.0,
-      "week52_pct": 30.0,
-      "pct_vs_ma200": -20.06,
-      "drawdown_from_high_pct": -57.28,
-      "return_3m_pct": -26.23,
-      "return_6m_pct": -47.65,
-      "return_12m_pct": 129.68,
-      "relative_strength_6m_pct": -6.63
+      "last_close": 1245000.0,
+      "change_pct": 1.72,
+      "week52_pct": 31.0,
+      "pct_vs_ma200": -18.66,
+      "drawdown_from_high_pct": -56.51,
+      "return_3m_pct": -27.85,
+      "return_6m_pct": -49.65,
+      "return_12m_pct": 120.44,
+      "relative_strength_6m_pct": -9.12
     }
   ],
-  "discovery": [],
+  "discovery": [
+    {
+      "symbol": "MU",
+      "name": "Micron Technology, Inc.",
+      "why": "당일 기사 3건 언급",
+      "headlines": [
+        {
+          "title": "What Micron Technology (MU) Said on Its Q1 Earnings Call"
+        },
+        {
+          "title": "Micron Technology Q1 Earnings Call Highlights"
+        },
+        {
+          "title": "Elon Musk says owning a Tesla, or any car, will soon be optional"
+        }
+      ],
+      "basic": {
+        "trailing_pe": 11.567469,
+        "week52_pct": NaN,
+        "market_cap_usd": 975827828736
+      }
+    }
+  ],
   "calendar": []
 }
