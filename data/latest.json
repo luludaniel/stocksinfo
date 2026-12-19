@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T01:38:55+00:00",
-  "market_date": "2026-12-18",
+  "generated_at": "2026-12-19T01:30:02+00:00",
+  "market_date": "2026-12-19",
   "trigger": "schedule",
   "status": {
     "ok": true,
@@ -9,7 +9,7 @@
     "collector_errors": []
   },
   "history_status": {
-    "days_collected": 114,
+    "days_collected": 115,
     "per_band_ready_in_days": 0
   },
   "focus": [
@@ -26,21 +26,21 @@
           "symbol": "NVDA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 14.8배 — 자체 밴드 하단 이탈 (평균 25.2배)"
+          "message": "PER 15.2배 — 자체 밴드 하단 이탈 (평균 25.1배)"
         }
       ],
       "news": [
         {
-          "title": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
-          "url": "https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html"
+          "title": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO",
+          "url": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-215251935.html"
         },
         {
-          "title": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
-          "url": "https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html"
+          "title": "Nvidia board talked to administration on Huang return day after removal: NYT",
+          "url": "https://finance.yahoo.com/video/nvidia-board-talked-to-administration-on-huang-return-day-after-removal-nyt-213710445.html"
         },
         {
-          "title": "The AI trade is back as funding fears ease",
-          "url": "https://finance.yahoo.com/video/the-ai-trade-is-back-as-funding-fears-ease-212640520.html"
+          "title": "Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues",
+          "url": "https://finance.yahoo.com/video/wall-street-isnt-buying-microns-earnings-anthropic-setting-pace-for-ai-model-revenues-183832070.html"
         }
       ],
       "rank": 1
@@ -58,46 +58,53 @@
           "symbol": "TSLA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 417.8배 — 자체 밴드 상단 이탈 (평균 362.9배)"
+          "message": "PER 437.0배 — 자체 밴드 상단 이탈 (평균 363.6배)"
         }
       ],
       "news": [
         {
-          "title": "Tesla faces Robotaxi setback with crash in Round Rock, Texas",
-          "url": "https://finance.yahoo.com/markets/stocks/article/tesla-faces-robotaxi-setback-with-crash-in-round-rock-texas-151419262.html"
+          "title": "Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-no-longer-trillionaire-233008016.html"
         },
         {
-          "title": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.",
-          "url": "https://www.fool.com/investing/2026/12/17/tesla-stock-is-down-18-in-2026-europe-could-help-in-2027/"
+          "title": "TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
+          "url": "https://stocktwits.com/news-articles/markets/equity/tsla-recovers-bulk-of-losses-from-space-x-merger-talk-collapse-this-week-seaport-still-sees-near-23-upside/cNd3RroRa5s"
         },
         {
-          "title": "Elon Musk says owning a Tesla, or any car, will soon be optional",
-          "url": "https://www.thestreet.com/investing/stocks/elon-musk-says-owning-a-tesla-or-any-car-will-soon-be-optional"
+          "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+          "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo"
         }
       ],
       "rank": 2
     },
     {
       "symbol": "AAPL",
-      "score": 1.5,
+      "score": 2.5,
       "score_breakdown": {
-        "severity": 0,
+        "severity": 1.0,
         "news": 1.5,
         "event": 0.0
       },
-      "signals": [],
+      "signals": [
+        {
+          "symbol": "AAPL",
+          "severity": "yellow",
+          "type": "volume_spike",
+          "message": "거래량 20일 평균 대비 3.29배"
+        }
+      ],
       "news": [
         {
-          "title": "Apple stock could be in serious trouble in 2027 as these risks loom",
-          "url": "https://finance.yahoo.com/markets/article/apple-stock-could-be-in-serious-trouble-in-2027-as-these-risks-loom-115726156.html"
+          "title": "Tim Cook Calls It ‘A Proud Milestone’ as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment",
+          "url": "https://247wallst.com/investing/2026/12/18/tim-cook-calls-it-a-proud-milestone-as-apple-starts-assembling-mac-minis-in-houston-under-its-600-billion-u-s-commitment/"
         },
         {
-          "title": "What Micron Technology (MU) Said on Its Q1 Earnings Call",
-          "url": "https://www.marketbeat.com/instant-alerts/transcript-what-micron-technology-mu-said-on-its-q1-earnings-call-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance"
+          "title": "Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027?",
+          "url": "https://www.fool.com/investing/2026/12/18/apples-newest-iphone-could-kick-off-a-big-upgrade-cycle-is-the-stock-a-buy-before-2027/"
         },
         {
-          "title": "Micron Technology Q1 Earnings Call Highlights",
-          "url": "https://www.marketbeat.com/instant-alerts/transcript-micron-technology-q1-earnings-call-highlights-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance"
+          "title": "Apple and 4 More Stocks Get Analyst Attention",
+          "url": "https://www.barrons.com/articles/apple-and-4-more-stocks-get-analyst-attention-c47b1426?siteid=yhoof2&yptr=yahoo"
         }
       ],
       "rank": 3
@@ -113,16 +120,16 @@
       "signals": [],
       "news": [
         {
-          "title": "Micron Sinks 6% After Record Quarter as CEO Cites “Factors Impacting Our Demand Outlook”",
-          "url": "https://www.tikr.com/blog/micron-sinks-6-after-record-quarter-as-ceo-cites-factors-impacting-our-demand-outlook?ref=yahoofinance&tlnk=yf-261217-m6qmh9q6"
+          "title": "Not Good: China’s Cloud Giants Reportedly Want to Cut Memory Orders. SK Hynix’s Long-Term Deals Face Their First Test",
+          "url": "https://www.tikr.com/blog/not-good-chinas-cloud-giants-reportedly-want-to-cut-memory-orders-sk-hynixs-long-term-deals-face-their-first-test?ref=yahoofinance&tlnk=yf-261218-8h6v2jvw"
         },
         {
-          "title": "Even Big Buybacks Can’t Convince Investors Micron’s Stock Hasn’t Peaked",
-          "url": "https://www.barrons.com/articles/micron-technology-earnings-stock-price-6d6b6ed0?siteid=yhoof2&yptr=yahoo"
+          "title": "Micron Investors Take Profits After Fiscal Q1 Beat, Raise",
+          "url": "https://www.investors.com/news/technology/micron-stock-mu-investors-take-profits-fiscal-q1-2027-report/?src=A00220&yptr=yahoo"
         },
         {
-          "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html"
+          "title": "Opinion: Memory Has Gotten “Pretty Cheap,” per BlackRock’s Rick Rieder. Is Micron’s Post-Earnings Drop the Opening?",
+          "url": "https://www.tikr.com/blog/opinion-memory-has-gotten-pretty-cheap-per-blackrocks-rick-rieder-is-microns-post-earnings-drop-the-opening?ref=yahoofinance&tlnk=yf-261218-6g23fjh4"
         }
       ],
       "rank": 4
@@ -138,16 +145,16 @@
       "signals": [],
       "news": [
         {
-          "title": "Even Big Buybacks Can’t Convince Investors Micron’s Stock Hasn’t Peaked",
-          "url": "https://www.barrons.com/articles/micron-technology-earnings-stock-price-6d6b6ed0?siteid=yhoof2&yptr=yahoo"
+          "title": "Not Good: China’s Cloud Giants Reportedly Want to Cut Memory Orders. SK Hynix’s Long-Term Deals Face Their First Test",
+          "url": "https://www.tikr.com/blog/not-good-chinas-cloud-giants-reportedly-want-to-cut-memory-orders-sk-hynixs-long-term-deals-face-their-first-test?ref=yahoofinance&tlnk=yf-261218-8h6v2jvw"
         },
         {
-          "title": "Applied Materials Soars 6%, Lam Research Up 7% as Chip Rally Extends on Easing China Trade Fears",
-          "url": "https://www.tikr.com/blog/applied-materials-soars-6-lam-research-up-7-as-chip-rally-extends-on-easing-china-trade-fears?ref=yahoofinance&tlnk=yf-261217-chv5r4pj"
+          "title": "Sam Altman Says AI Could Make “Lots of Cheap RAM.” Micron Owners Should Hope He’s Not Early",
+          "url": "https://www.tikr.com/blog/sam-altman-says-ai-could-make-lots-of-cheap-ram-micron-owners-should-hope-hes-not-early?ref=yahoofinance&tlnk=yf-261218-hcx4fx58"
         },
         {
-          "title": "Lam Research Stocks Climb 5.48% as Texas Mega-Fabs Lift Equipment Outlook",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-stocks-climb-5-185903905.html"
+          "title": "Samsung Will Spend Up to $133 Billion on US Chip Plants. That’s Great News for Applied Materials and Lam Research",
+          "url": "https://www.tikr.com/blog/samsung-will-spend-up-to-133-billion-on-us-chip-plants-thats-great-news-for-applied-materials-and-lam-research?ref=yahoofinance&tlnk=yf-261218-cv3fc8rw"
         }
       ],
       "rank": 5
@@ -158,7 +165,7 @@
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
       "profile": "watching",
-      "trailing_pe": 14.798066,
+      "trailing_pe": 15.168635,
       "next_earnings_date": "2027-02-24",
       "shares": null,
       "avg_price": null,
@@ -178,7 +185,7 @@
       "symbol": "AAPL",
       "name": "Apple Inc.",
       "profile": "watching",
-      "trailing_pe": 36.606907,
+      "trailing_pe": 37.612476,
       "next_earnings_date": "2027-01-28",
       "shares": null,
       "avg_price": null,
@@ -198,7 +205,7 @@
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
       "profile": "watching",
-      "trailing_pe": 417.81113,
+      "trailing_pe": 437.03333,
       "next_earnings_date": "2027-01-27",
       "shares": null,
       "avg_price": null,
@@ -224,15 +231,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 179100.0,
-      "change_pct": 0.06,
-      "week52_pct": 30.8,
-      "pct_vs_ma200": -25.1,
-      "drawdown_from_high_pct": -49.68,
-      "return_3m_pct": -28.12,
-      "return_6m_pct": -47.36,
-      "return_12m_pct": 67.74,
-      "relative_strength_6m_pct": -6.83
+      "last_close": 178100.0,
+      "change_pct": -0.5,
+      "week52_pct": 30.5,
+      "pct_vs_ma200": -25.52,
+      "drawdown_from_high_pct": -49.96,
+      "return_3m_pct": -28.53,
+      "return_6m_pct": -47.65,
+      "return_12m_pct": 66.8,
+      "relative_strength_6m_pct": NaN
     },
     {
       "symbol": "000660.KS",
@@ -244,37 +251,70 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 1245000.0,
-      "change_pct": 1.72,
-      "week52_pct": 31.0,
-      "pct_vs_ma200": -18.66,
-      "drawdown_from_high_pct": -56.51,
-      "return_3m_pct": -27.85,
-      "return_6m_pct": -49.65,
-      "return_12m_pct": 120.44,
-      "relative_strength_6m_pct": -9.12
+      "last_close": 1225000.0,
+      "change_pct": 0.08,
+      "week52_pct": 30.1,
+      "pct_vs_ma200": -19.96,
+      "drawdown_from_high_pct": -57.21,
+      "return_3m_pct": -29.01,
+      "return_6m_pct": -50.46,
+      "return_12m_pct": 116.9,
+      "relative_strength_6m_pct": NaN
     }
   ],
   "discovery": [
     {
       "symbol": "MU",
       "name": "Micron Technology, Inc.",
-      "why": "당일 기사 3건 언급",
+      "why": "당일 기사 2건 언급",
       "headlines": [
         {
-          "title": "What Micron Technology (MU) Said on Its Q1 Earnings Call"
+          "title": "Nvidia reportedly upping chip compliance controls amid smuggling scandal"
         },
         {
-          "title": "Micron Technology Q1 Earnings Call Highlights"
-        },
-        {
-          "title": "Elon Musk says owning a Tesla, or any car, will soon be optional"
+          "title": "Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined"
         }
       ],
       "basic": {
-        "trailing_pe": 11.567469,
+        "trailing_pe": 7.2737684,
         "week52_pct": NaN,
-        "market_cap_usd": 975827828736
+        "market_cap_usd": 915176947712
+      }
+    },
+    {
+      "symbol": "CRWD",
+      "name": "CrowdStrike Holdings, Inc.",
+      "why": "당일 기사 2건 언급",
+      "headlines": [
+        {
+          "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market"
+        },
+        {
+          "title": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys"
+        }
+      ],
+      "basic": {
+        "trailing_pe": 2126.1667,
+        "week52_pct": NaN,
+        "market_cap_usd": 262946406400
+      }
+    },
+    {
+      "symbol": "NAVN",
+      "name": "Navan, Inc.",
+      "why": "당일 기사 2건 언급",
+      "headlines": [
+        {
+          "title": "Lightspeed 계열 펀드, Navan 주식 1,180만 달러어치 매각"
+        },
+        {
+          "title": "Lightspeed, Navan 주식 1,180만 달러어치 매각"
+        }
+      ],
+      "basic": {
+        "trailing_pe": null,
+        "week52_pct": NaN,
+        "market_cap_usd": 8992459776
       }
     }
   ],
