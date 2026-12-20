@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T01:30:02+00:00",
-  "market_date": "2026-12-19",
+  "generated_at": "2026-12-20T01:16:20+00:00",
+  "market_date": "2026-12-20",
   "trigger": "schedule",
   "status": {
     "ok": true,
@@ -9,10 +9,48 @@
     "collector_errors": []
   },
   "history_status": {
-    "days_collected": 115,
+    "days_collected": 116,
     "per_band_ready_in_days": 0
   },
   "focus": [
+    {
+      "symbol": "TSLA",
+      "score": 3.5,
+      "score_breakdown": {
+        "severity": 2.0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [
+        {
+          "symbol": "TSLA",
+          "severity": "yellow",
+          "type": "ma200_cross",
+          "message": "200일선 상향 돌파 (0.4개월 만)"
+        },
+        {
+          "symbol": "TSLA",
+          "severity": "yellow",
+          "type": "valuation_band",
+          "message": "PER 414.0배 — 자체 밴드 상단 이탈 (평균 364.0배)"
+        }
+      ],
+      "news": [
+        {
+          "title": "Micron Says One Humanoid Could Need Over 100GB of DRAM. Robot Fleets Would Compete With AI Servers for Its Wafers",
+          "url": "https://www.tikr.com/blog/micron-says-one-humanoid-could-need-over-100gb-of-dram-robot-fleets-would-compete-with-ai-servers-for-its-wafers?ref=yahoofinance&tlnk=yf-261219-mvjxj69c"
+        },
+        {
+          "title": "Bought Tesla Stock for the SpaceX Merger? Here Are Your 3 Options Now.",
+          "url": "https://www.fool.com/investing/2026/12/19/bought-tesla-stock-for-the-spacex-merger-here-are-your-3-options-now/"
+        },
+        {
+          "title": "Tesla (TSLA) Stock Looks Fully Priced Despite Big Sales Ambitions",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-looks-fully-230708888.html"
+        }
+      ],
+      "rank": 1
+    },
     {
       "symbol": "NVDA",
       "score": 2.5,
@@ -26,53 +64,21 @@
           "symbol": "NVDA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 15.2배 — 자체 밴드 하단 이탈 (평균 25.1배)"
+          "message": "PER 14.8배 — 자체 밴드 하단 이탈 (평균 25.0배)"
         }
       ],
       "news": [
         {
-          "title": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO",
-          "url": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-215251935.html"
+          "title": "QQQ Is the Growth Fund Everyone Knows. Fidelity’s Blue Chip Growth ETF Has Averaged About 17.4% a Year Since 2020",
+          "url": "https://247wallst.com/investing/etf/2026/12/19/qqq-is-the-growth-fund-everyone-knows-fidelitys-blue-chip-growth-etf-has-averaged-about-17-4-a-year-since-2020/"
         },
         {
-          "title": "Nvidia board talked to administration on Huang return day after removal: NYT",
-          "url": "https://finance.yahoo.com/video/nvidia-board-talked-to-administration-on-huang-return-day-after-removal-nyt-213710445.html"
+          "title": "Tech’s perfect storm isn’t over: Why Yorkville is still betting on AI",
+          "url": "https://finance.yahoo.com/technology/ai/articles/tech-perfect-storm-isn-t-002500736.html"
         },
         {
-          "title": "Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues",
-          "url": "https://finance.yahoo.com/video/wall-street-isnt-buying-microns-earnings-anthropic-setting-pace-for-ai-model-revenues-183832070.html"
-        }
-      ],
-      "rank": 1
-    },
-    {
-      "symbol": "TSLA",
-      "score": 2.5,
-      "score_breakdown": {
-        "severity": 1.0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [
-        {
-          "symbol": "TSLA",
-          "severity": "yellow",
-          "type": "valuation_band",
-          "message": "PER 437.0배 — 자체 밴드 상단 이탈 (평균 363.6배)"
-        }
-      ],
-      "news": [
-        {
-          "title": "Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-no-longer-trillionaire-233008016.html"
-        },
-        {
-          "title": "TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
-          "url": "https://stocktwits.com/news-articles/markets/equity/tsla-recovers-bulk-of-losses-from-space-x-merger-talk-collapse-this-week-seaport-still-sees-near-23-upside/cNd3RroRa5s"
-        },
-        {
-          "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
-          "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo"
+          "title": "Fluence Energy (FLNC) Rockets 31% Higher In Just 5 Days. Here’s What Happened",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/fluence-energy-flnc-rockets-31-000938190.html"
         }
       ],
       "rank": 2
@@ -90,21 +96,21 @@
           "symbol": "AAPL",
           "severity": "yellow",
           "type": "volume_spike",
-          "message": "거래량 20일 평균 대비 3.29배"
+          "message": "거래량 20일 평균 대비 3.31배"
         }
       ],
       "news": [
         {
-          "title": "Tim Cook Calls It ‘A Proud Milestone’ as Apple Starts Assembling Mac Minis in Houston Under Its $600 Billion U.S. Commitment",
-          "url": "https://247wallst.com/investing/2026/12/18/tim-cook-calls-it-a-proud-milestone-as-apple-starts-assembling-mac-minis-in-houston-under-its-600-billion-u-s-commitment/"
+          "title": "Apple Is in the Magnificent Seven and Michael Hartnett's \"Cloud 9.\" Which One Is It Really?",
+          "url": "https://www.fool.com/investing/2026/12/19/apple-is-in-the-magnificent-seven-and-michael-hartnetts-cloud-9-which-one-is-it-really/"
         },
         {
-          "title": "Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027?",
-          "url": "https://www.fool.com/investing/2026/12/18/apples-newest-iphone-could-kick-off-a-big-upgrade-cycle-is-the-stock-a-buy-before-2027/"
+          "title": "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk",
+          "url": "https://247wallst.com/investing/2026/12/19/trump-says-hed-like-to-fire-lisa-cook-the-feds-rate-hike-hawk/"
         },
         {
-          "title": "Apple and 4 More Stocks Get Analyst Attention",
-          "url": "https://www.barrons.com/articles/apple-and-4-more-stocks-get-analyst-attention-c47b1426?siteid=yhoof2&yptr=yahoo"
+          "title": "Apple Is “Doing Nothing in AI” and Still Led Big Tech This Year. Microsoft’s Capex Has Some Explaining to Do",
+          "url": "https://www.tikr.com/blog/apple-is-doing-nothing-in-ai-and-still-led-big-tech-this-year-microsofts-capex-has-some-explaining-to-do?ref=yahoofinance&tlnk=yf-261219-8rfjrhcq"
         }
       ],
       "rank": 3
@@ -120,16 +126,16 @@
       "signals": [],
       "news": [
         {
-          "title": "Not Good: China’s Cloud Giants Reportedly Want to Cut Memory Orders. SK Hynix’s Long-Term Deals Face Their First Test",
-          "url": "https://www.tikr.com/blog/not-good-chinas-cloud-giants-reportedly-want-to-cut-memory-orders-sk-hynixs-long-term-deals-face-their-first-test?ref=yahoofinance&tlnk=yf-261218-8h6v2jvw"
+          "title": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead",
+          "url": "https://www.tikr.com/blog/microns-china-sales-are-down-to-the-single-digit-range-says-its-ceo-chinas-order-cuts-target-sk-hynix-instead?ref=yahoofinance&tlnk=yf-261219-c7ghvq2g"
         },
         {
-          "title": "Micron Investors Take Profits After Fiscal Q1 Beat, Raise",
-          "url": "https://www.investors.com/news/technology/micron-stock-mu-investors-take-profits-fiscal-q1-2027-report/?src=A00220&yptr=yahoo"
+          "title": "“About Half of Our Volume” for Fiscal 2028 Is Already Contracted, Says Micron’s CEO. The 2028 Bears Have Less Room",
+          "url": "https://www.tikr.com/blog/about-half-of-our-volume-for-fiscal-2028-is-already-contracted-says-microns-ceo-the-2028-bears-have-less-room?ref=yahoofinance&tlnk=yf-261219-mg795j4q"
         },
         {
-          "title": "Opinion: Memory Has Gotten “Pretty Cheap,” per BlackRock’s Rick Rieder. Is Micron’s Post-Earnings Drop the Opening?",
-          "url": "https://www.tikr.com/blog/opinion-memory-has-gotten-pretty-cheap-per-blackrocks-rick-rieder-is-microns-post-earnings-drop-the-opening?ref=yahoofinance&tlnk=yf-261218-6g23fjh4"
+          "title": "HBM Will “Triple Year-Over-Year” in 2027, Says Micron’s CEO. Sold Out, Micron Leaves the Overflow to SK Hynix",
+          "url": "https://www.tikr.com/blog/hbm-will-triple-year-over-year-in-2027-says-microns-ceo-sold-out-micron-leaves-the-overflow-to-sk-hynix?ref=yahoofinance&tlnk=yf-261219-pvrq66fp"
         }
       ],
       "rank": 4
@@ -145,16 +151,16 @@
       "signals": [],
       "news": [
         {
-          "title": "Not Good: China’s Cloud Giants Reportedly Want to Cut Memory Orders. SK Hynix’s Long-Term Deals Face Their First Test",
-          "url": "https://www.tikr.com/blog/not-good-chinas-cloud-giants-reportedly-want-to-cut-memory-orders-sk-hynixs-long-term-deals-face-their-first-test?ref=yahoofinance&tlnk=yf-261218-8h6v2jvw"
+          "title": "3 AI Infrastructure Stocks Retail Investors Are Watching Beyond Higher Rates",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-retail-001238488.html"
         },
         {
-          "title": "Sam Altman Says AI Could Make “Lots of Cheap RAM.” Micron Owners Should Hope He’s Not Early",
-          "url": "https://www.tikr.com/blog/sam-altman-says-ai-could-make-lots-of-cheap-ram-micron-owners-should-hope-hes-not-early?ref=yahoofinance&tlnk=yf-261218-hcx4fx58"
+          "title": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead",
+          "url": "https://www.tikr.com/blog/microns-china-sales-are-down-to-the-single-digit-range-says-its-ceo-chinas-order-cuts-target-sk-hynix-instead?ref=yahoofinance&tlnk=yf-261219-c7ghvq2g"
         },
         {
-          "title": "Samsung Will Spend Up to $133 Billion on US Chip Plants. That’s Great News for Applied Materials and Lam Research",
-          "url": "https://www.tikr.com/blog/samsung-will-spend-up-to-133-billion-on-us-chip-plants-thats-great-news-for-applied-materials-and-lam-research?ref=yahoofinance&tlnk=yf-261218-cv3fc8rw"
+          "title": "HBM Will “Triple Year-Over-Year” in 2027, Says Micron’s CEO. Sold Out, Micron Leaves the Overflow to SK Hynix",
+          "url": "https://www.tikr.com/blog/hbm-will-triple-year-over-year-in-2027-says-microns-ceo-sold-out-micron-leaves-the-overflow-to-sk-hynix?ref=yahoofinance&tlnk=yf-261219-pvrq66fp"
         }
       ],
       "rank": 5
@@ -165,61 +171,61 @@
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
       "profile": "watching",
-      "trailing_pe": 15.168635,
+      "trailing_pe": 14.802936,
       "next_earnings_date": "2027-02-24",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": NaN,
-      "change_pct": NaN,
-      "week52_pct": NaN,
-      "pct_vs_ma200": NaN,
-      "drawdown_from_high_pct": NaN,
-      "return_3m_pct": NaN,
-      "return_6m_pct": NaN,
-      "return_12m_pct": NaN,
-      "relative_strength_6m_pct": NaN
+      "last_close": 141.22,
+      "change_pct": 2.5,
+      "week52_pct": 18.4,
+      "pct_vs_ma200": -28.82,
+      "drawdown_from_high_pct": -40.88,
+      "return_3m_pct": -37.79,
+      "return_6m_pct": -32.13,
+      "return_12m_pct": -17.06,
+      "relative_strength_6m_pct": -29.84
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
       "profile": "watching",
-      "trailing_pe": 37.612476,
+      "trailing_pe": 36.59372,
       "next_earnings_date": "2027-01-28",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": NaN,
-      "change_pct": NaN,
-      "week52_pct": NaN,
-      "pct_vs_ma200": NaN,
-      "drawdown_from_high_pct": NaN,
-      "return_3m_pct": NaN,
-      "return_6m_pct": NaN,
-      "return_12m_pct": NaN,
-      "relative_strength_6m_pct": NaN
+      "last_close": 337.76,
+      "change_pct": 2.75,
+      "week52_pct": 81.6,
+      "pct_vs_ma200": 8.86,
+      "drawdown_from_high_pct": -5.8,
+      "return_3m_pct": -0.28,
+      "return_6m_pct": 13.9,
+      "return_12m_pct": 24.68,
+      "relative_strength_6m_pct": 16.19
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
       "profile": "watching",
-      "trailing_pe": 437.03333,
+      "trailing_pe": 414.03156,
       "next_earnings_date": "2027-01-27",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": NaN,
-      "change_pct": NaN,
-      "week52_pct": NaN,
-      "pct_vs_ma200": NaN,
-      "drawdown_from_high_pct": NaN,
-      "return_3m_pct": NaN,
-      "return_6m_pct": NaN,
-      "return_12m_pct": NaN,
-      "relative_strength_6m_pct": NaN
+      "last_close": 393.33,
+      "change_pct": 4.6,
+      "week52_pct": 49.9,
+      "pct_vs_ma200": 3.76,
+      "drawdown_from_high_pct": -19.52,
+      "return_3m_pct": 4.8,
+      "return_6m_pct": -2.89,
+      "return_12m_pct": -15.82,
+      "relative_strength_6m_pct": -0.6
     },
     {
       "symbol": "005930.KS",
@@ -239,7 +245,7 @@
       "return_3m_pct": -28.53,
       "return_6m_pct": -47.65,
       "return_12m_pct": 66.8,
-      "relative_strength_6m_pct": NaN
+      "relative_strength_6m_pct": -5.75
     },
     {
       "symbol": "000660.KS",
@@ -259,64 +265,9 @@
       "return_3m_pct": -29.01,
       "return_6m_pct": -50.46,
       "return_12m_pct": 116.9,
-      "relative_strength_6m_pct": NaN
+      "relative_strength_6m_pct": -8.56
     }
   ],
-  "discovery": [
-    {
-      "symbol": "MU",
-      "name": "Micron Technology, Inc.",
-      "why": "당일 기사 2건 언급",
-      "headlines": [
-        {
-          "title": "Nvidia reportedly upping chip compliance controls amid smuggling scandal"
-        },
-        {
-          "title": "Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined"
-        }
-      ],
-      "basic": {
-        "trailing_pe": 7.2737684,
-        "week52_pct": NaN,
-        "market_cap_usd": 915176947712
-      }
-    },
-    {
-      "symbol": "CRWD",
-      "name": "CrowdStrike Holdings, Inc.",
-      "why": "당일 기사 2건 언급",
-      "headlines": [
-        {
-          "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market"
-        },
-        {
-          "title": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys"
-        }
-      ],
-      "basic": {
-        "trailing_pe": 2126.1667,
-        "week52_pct": NaN,
-        "market_cap_usd": 262946406400
-      }
-    },
-    {
-      "symbol": "NAVN",
-      "name": "Navan, Inc.",
-      "why": "당일 기사 2건 언급",
-      "headlines": [
-        {
-          "title": "Lightspeed 계열 펀드, Navan 주식 1,180만 달러어치 매각"
-        },
-        {
-          "title": "Lightspeed, Navan 주식 1,180만 달러어치 매각"
-        }
-      ],
-      "basic": {
-        "trailing_pe": null,
-        "week52_pct": NaN,
-        "market_cap_usd": 8992459776
-      }
-    }
-  ],
+  "discovery": [],
   "calendar": []
 }
