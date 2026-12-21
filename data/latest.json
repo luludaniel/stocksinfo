@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T01:16:20+00:00",
-  "market_date": "2026-12-20",
+  "generated_at": "2026-12-21T01:26:49+00:00",
+  "market_date": "2026-12-21",
   "trigger": "schedule",
   "status": {
     "ok": true,
@@ -9,7 +9,7 @@
     "collector_errors": []
   },
   "history_status": {
-    "days_collected": 116,
+    "days_collected": 117,
     "per_band_ready_in_days": 0
   },
   "focus": [
@@ -32,56 +32,24 @@
           "symbol": "TSLA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 414.0배 — 자체 밴드 상단 이탈 (평균 364.0배)"
+          "message": "PER 414.0배 — 자체 밴드 상단 이탈 (평균 364.4배)"
         }
       ],
       "news": [
         {
-          "title": "Micron Says One Humanoid Could Need Over 100GB of DRAM. Robot Fleets Would Compete With AI Servers for Its Wafers",
-          "url": "https://www.tikr.com/blog/micron-says-one-humanoid-could-need-over-100gb-of-dram-robot-fleets-would-compete-with-ai-servers-for-its-wafers?ref=yahoofinance&tlnk=yf-261219-mvjxj69c"
+          "title": "Tesla's Year-End Delivery Report Is Expected in About 2 Weeks. History Says What Happened to the Stock After the Last 5.",
+          "url": "https://www.fool.com/investing/2026/12/20/tesla-s-year-end-delivery-report-is-expected-in-about-2-weeks-history-says-what-happened-to-the-stock-after-the-last-5/"
         },
         {
-          "title": "Bought Tesla Stock for the SpaceX Merger? Here Are Your 3 Options Now.",
-          "url": "https://www.fool.com/investing/2026/12/19/bought-tesla-stock-for-the-spacex-merger-here-are-your-3-options-now/"
+          "title": "Musk: “Tesla Self-Driving Is Incredible.” Joe Rogan Just Gave FSD the Ad Campaign Tesla Never Paid For",
+          "url": "https://www.tikr.com/blog/musk-tesla-self-driving-is-incredible-joe-rogan-just-gave-fsd-the-ad-campaign-tesla-never-paid-for?ref=yahoofinance&tlnk=yf-261220-whx5rqcg"
         },
         {
-          "title": "Tesla (TSLA) Stock Looks Fully Priced Despite Big Sales Ambitions",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-looks-fully-230708888.html"
+          "title": "Opinion: The Market Is Pricing In “an AV Apocalypse” for Uber That Isn’t Coming, per Scott Galloway",
+          "url": "https://www.tikr.com/blog/opinion-the-market-is-pricing-in-an-av-apocalypse-for-uber-that-isnt-coming-per-scott-galloway?ref=yahoofinance&tlnk=yf-261220-rqvrv74j"
         }
       ],
       "rank": 1
-    },
-    {
-      "symbol": "NVDA",
-      "score": 2.5,
-      "score_breakdown": {
-        "severity": 1.0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [
-        {
-          "symbol": "NVDA",
-          "severity": "yellow",
-          "type": "valuation_band",
-          "message": "PER 14.8배 — 자체 밴드 하단 이탈 (평균 25.0배)"
-        }
-      ],
-      "news": [
-        {
-          "title": "QQQ Is the Growth Fund Everyone Knows. Fidelity’s Blue Chip Growth ETF Has Averaged About 17.4% a Year Since 2020",
-          "url": "https://247wallst.com/investing/etf/2026/12/19/qqq-is-the-growth-fund-everyone-knows-fidelitys-blue-chip-growth-etf-has-averaged-about-17-4-a-year-since-2020/"
-        },
-        {
-          "title": "Tech’s perfect storm isn’t over: Why Yorkville is still betting on AI",
-          "url": "https://finance.yahoo.com/technology/ai/articles/tech-perfect-storm-isn-t-002500736.html"
-        },
-        {
-          "title": "Fluence Energy (FLNC) Rockets 31% Higher In Just 5 Days. Here’s What Happened",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/fluence-energy-flnc-rockets-31-000938190.html"
-        }
-      ],
-      "rank": 2
     },
     {
       "symbol": "AAPL",
@@ -101,16 +69,48 @@
       ],
       "news": [
         {
-          "title": "Apple Is in the Magnificent Seven and Michael Hartnett's \"Cloud 9.\" Which One Is It Really?",
-          "url": "https://www.fool.com/investing/2026/12/19/apple-is-in-the-magnificent-seven-and-michael-hartnetts-cloud-9-which-one-is-it-really/"
+          "title": "We Decoded Robert Kiyosaki’s Cryptic Post After His Crypto Exit",
+          "url": "https://beincrypto.com/robert-kiyosaki-cryptic-x-post-decoded-crypto-exit/?utm_source=yahoo&utm_medium=syndication"
         },
         {
-          "title": "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk",
-          "url": "https://247wallst.com/investing/2026/12/19/trump-says-hed-like-to-fire-lisa-cook-the-feds-rate-hike-hawk/"
+          "title": "Apple Has Given Micron an $8.5 Billion Opportunity. 3 Missing Details Matter for MU Stock.",
+          "url": "https://www.barchart.com/story/news/9372424/apple-has-given-micron-an-8-5-billion-opportunity-3-missing-details-matter-for-mu-stock"
         },
         {
-          "title": "Apple Is “Doing Nothing in AI” and Still Led Big Tech This Year. Microsoft’s Capex Has Some Explaining to Do",
-          "url": "https://www.tikr.com/blog/apple-is-doing-nothing-in-ai-and-still-led-big-tech-this-year-microsofts-capex-has-some-explaining-to-do?ref=yahoofinance&tlnk=yf-261219-8rfjrhcq"
+          "title": "Steve Liesman Says Americans Feel Better Than Any Time Since February. Retirees With $1 Million Should Watch One Number Instead",
+          "url": "https://247wallst.com/investing/2026/12/20/steve-liesman-says-americans-feel-better-than-any-time-since-february-retirees-with-1-million-should-watch-one-number-instead/"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "symbol": "NVDA",
+      "score": 2.5,
+      "score_breakdown": {
+        "severity": 1.0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [
+        {
+          "symbol": "NVDA",
+          "severity": "yellow",
+          "type": "valuation_band",
+          "message": "PER 14.8배 — 자체 밴드 하단 이탈 (평균 24.9배)"
+        }
+      ],
+      "news": [
+        {
+          "title": "Senate passes chip export control legislation, sends package to House",
+          "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html"
+        },
+        {
+          "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+          "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html"
+        },
+        {
+          "title": "Export controls are the new hottest issue in AI: What to watch this week",
+          "url": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html"
         }
       ],
       "rank": 3
@@ -126,16 +126,16 @@
       "signals": [],
       "news": [
         {
+          "title": "Trump-Xi Chip Talk Likely Means “Memory Chips for Washing Machines,” per Nicholas Burns. AI-Grade Memory Still Needs a US License",
+          "url": "https://www.tikr.com/blog/trump-xi-chip-talk-likely-means-memory-chips-for-washing-machines-per-nicholas-burns-ai-grade-memory-still-needs-a-us-license?ref=yahoofinance&tlnk=yf-261220-pg2hpc3q"
+        },
+        {
           "title": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead",
           "url": "https://www.tikr.com/blog/microns-china-sales-are-down-to-the-single-digit-range-says-its-ceo-chinas-order-cuts-target-sk-hynix-instead?ref=yahoofinance&tlnk=yf-261219-c7ghvq2g"
         },
         {
           "title": "“About Half of Our Volume” for Fiscal 2028 Is Already Contracted, Says Micron’s CEO. The 2028 Bears Have Less Room",
           "url": "https://www.tikr.com/blog/about-half-of-our-volume-for-fiscal-2028-is-already-contracted-says-microns-ceo-the-2028-bears-have-less-room?ref=yahoofinance&tlnk=yf-261219-mg795j4q"
-        },
-        {
-          "title": "HBM Will “Triple Year-Over-Year” in 2027, Says Micron’s CEO. Sold Out, Micron Leaves the Overflow to SK Hynix",
-          "url": "https://www.tikr.com/blog/hbm-will-triple-year-over-year-in-2027-says-microns-ceo-sold-out-micron-leaves-the-overflow-to-sk-hynix?ref=yahoofinance&tlnk=yf-261219-pvrq66fp"
         }
       ],
       "rank": 4
@@ -151,16 +151,16 @@
       "signals": [],
       "news": [
         {
+          "title": "Samsung Electronics (KOSE:A005930) Stock Still Looks Undervalued Despite Its 151% Run",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-kose-a005930-stock-170721124.html"
+        },
+        {
           "title": "3 AI Infrastructure Stocks Retail Investors Are Watching Beyond Higher Rates",
           "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-retail-001238488.html"
         },
         {
           "title": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead",
           "url": "https://www.tikr.com/blog/microns-china-sales-are-down-to-the-single-digit-range-says-its-ceo-chinas-order-cuts-target-sk-hynix-instead?ref=yahoofinance&tlnk=yf-261219-c7ghvq2g"
-        },
-        {
-          "title": "HBM Will “Triple Year-Over-Year” in 2027, Says Micron’s CEO. Sold Out, Micron Leaves the Overflow to SK Hynix",
-          "url": "https://www.tikr.com/blog/hbm-will-triple-year-over-year-in-2027-says-microns-ceo-sold-out-micron-leaves-the-overflow-to-sk-hynix?ref=yahoofinance&tlnk=yf-261219-pvrq66fp"
         }
       ],
       "rank": 5
@@ -237,15 +237,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 178100.0,
-      "change_pct": -0.5,
-      "week52_pct": 30.5,
-      "pct_vs_ma200": -25.52,
-      "drawdown_from_high_pct": -49.96,
-      "return_3m_pct": -28.53,
-      "return_6m_pct": -47.65,
-      "return_12m_pct": 66.8,
-      "relative_strength_6m_pct": -5.75
+      "last_close": 177600.0,
+      "change_pct": -0.28,
+      "week52_pct": 30.3,
+      "pct_vs_ma200": -25.67,
+      "drawdown_from_high_pct": -50.1,
+      "return_3m_pct": -28.44,
+      "return_6m_pct": -50.1,
+      "return_12m_pct": 68.02,
+      "relative_strength_6m_pct": -7.04
     },
     {
       "symbol": "000660.KS",
@@ -257,17 +257,39 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 1225000.0,
-      "change_pct": 0.08,
-      "week52_pct": 30.1,
-      "pct_vs_ma200": -19.96,
-      "drawdown_from_high_pct": -57.21,
-      "return_3m_pct": -29.01,
-      "return_6m_pct": -50.46,
-      "return_12m_pct": 116.9,
-      "relative_strength_6m_pct": -8.56
+      "last_close": 1206000.0,
+      "change_pct": -1.55,
+      "week52_pct": 29.3,
+      "pct_vs_ma200": -21.25,
+      "drawdown_from_high_pct": -57.88,
+      "return_3m_pct": -29.55,
+      "return_6m_pct": -54.2,
+      "return_12m_pct": 117.68,
+      "relative_strength_6m_pct": -11.14
     }
   ],
-  "discovery": [],
+  "discovery": [
+    {
+      "symbol": "MU",
+      "name": "Micron Technology, Inc.",
+      "why": "당일 기사 2건 언급",
+      "headlines": [
+        {
+          "title": "Apple Has Given Micron an $8.5 Billion Opportunity. 3 Missing Details Matter for MU Stock."
+        },
+        {
+          "title": "Musk: “Tesla Self-Driving Is Incredible.” Joe Rogan Just Gave FSD the Ad Campaign Tesla Never Paid For"
+        },
+        {
+          "title": "Forget Robotaxis: Rivian's AI Ambitions Are Much Bigger Than You Think"
+        }
+      ],
+      "basic": {
+        "trailing_pe": 7.755795,
+        "week52_pct": 57.8,
+        "market_cap_usd": 911726346240
+      }
+    }
+  ],
   "calendar": []
 }
