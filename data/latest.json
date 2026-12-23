@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T03:26:44+00:00",
-  "market_date": "2026-12-22",
+  "generated_at": "2026-12-23T02:42:21+00:00",
+  "market_date": "2026-12-23",
   "trigger": "schedule",
   "status": {
     "ok": true,
@@ -9,42 +9,10 @@
     "collector_errors": []
   },
   "history_status": {
-    "days_collected": 118,
+    "days_collected": 119,
     "per_band_ready_in_days": 0
   },
   "focus": [
-    {
-      "symbol": "TSLA",
-      "score": 2.5,
-      "score_breakdown": {
-        "severity": 1.0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [
-        {
-          "symbol": "TSLA",
-          "severity": "yellow",
-          "type": "valuation_band",
-          "message": "PER 435.0배 — 자체 밴드 상단 이탈 (평균 365.0배)"
-        }
-      ],
-      "news": [
-        {
-          "title": "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
-          "url": "https://www.fool.com/investing/2026/12/21/could-archer-aviation-near-usd3-turn-usd1-000-into-usd100-000-by-2036/"
-        },
-        {
-          "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
-          "url": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/"
-        },
-        {
-          "title": "See The Metropolitan, the redevelopment of Metrocenter",
-          "url": "https://www.azcentral.com/videos/money/real-estate/2026/12/21/see-the-metropolitan-the-redevelopment-of-metrocenter/93338726007/"
-        }
-      ],
-      "rank": 1
-    },
     {
       "symbol": "NVDA",
       "score": 2.5,
@@ -58,21 +26,53 @@
           "symbol": "NVDA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 14.8배 — 자체 밴드 하단 이탈 (평균 24.8배)"
+          "message": "PER 14.5배 — 자체 밴드 하단 이탈 (평균 24.7배)"
         }
       ],
       "news": [
         {
-          "title": "Stocks close higher to start the holiday week",
-          "url": "https://finance.yahoo.com/video/stocks-close-higher-to-start-the-holiday-week-210943117.html"
+          "title": "Wall Street weighs the fallout from new AI chip restrictions",
+          "url": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html"
         },
         {
-          "title": "Nvidia CEO Jensen Huang apologizes again, says he's 'all in' with year-end message to employees",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-apologizes-again-says-hes-all-in-with-year-end-message-to-employees-200618536.html"
+          "title": "2026 laid bare the race between the US and China for AI dominance",
+          "url": "https://finance.yahoo.com/markets/article/2026-laid-bare-the-race-between-the-us-and-china-for-ai-dominance-193731617.html"
         },
         {
-          "title": "Nvidia stock faces 'a lot of headwinds' heading into 2027, tech investor Dan Niles says",
-          "url": "https://finance.yahoo.com/technology/article/nvidia-stock-faces-a-lot-of-headwinds-heading-into-2027-tech-investor-dan-niles-says-165508348.html"
+          "title": "Market sell-off, US Chip export controls spark backlash, AI build-out peaks and valleys",
+          "url": "https://finance.yahoo.com/video/market-sell-off-us-chip-export-controls-spark-backlash-ai-build-out-peaks-and-valleys-184017539.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "symbol": "TSLA",
+      "score": 2.5,
+      "score_breakdown": {
+        "severity": 1.0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [
+        {
+          "symbol": "TSLA",
+          "severity": "yellow",
+          "type": "valuation_band",
+          "message": "PER 412.8배 — 자체 밴드 상단 이탈 (평균 365.4배)"
+        }
+      ],
+      "news": [
+        {
+          "title": "The 3 events that shaped Tesla in 2026",
+          "url": "https://finance.yahoo.com/video/the-3-events-that-shaped-tesla-in-2026-135930499.html"
+        },
+        {
+          "title": "Tesla: 3 wild events that defined an eventful 2026",
+          "url": "https://finance.yahoo.com/technology/article/tesla-3-wild-events-that-defined-an-eventful-2026-110000016.html"
+        },
+        {
+          "title": "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges",
+          "url": "https://finance.yahoo.com/technology/ai/articles/illinois-doctor-44-decapitated-tesla-003000568.html"
         }
       ],
       "rank": 2
@@ -88,16 +88,16 @@
       "signals": [],
       "news": [
         {
-          "title": "Opinion: Memory Stocks Are “Starting to Look Interesting” After Their Derating. Micron Is Where That Starts",
-          "url": "https://www.tikr.com/blog/opinion-memory-stocks-are-starting-to-look-interesting-after-their-derating-micron-is-where-that-starts?ref=yahoofinance&tlnk=yf-261221-8pxp6937"
+          "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
         },
         {
-          "title": "No “Supply Agreements With Customers in China,” Says Micron’s CEO. China’s Order Cuts Can’t Touch Its Backlog",
-          "url": "https://www.tikr.com/blog/no-supply-agreements-with-customers-in-china-says-microns-ceo-chinas-order-cuts-cant-touch-its-backlog?ref=yahoofinance&tlnk=yf-261221-8979g4gv"
+          "title": "SK hynix Finishes a 20 Trillion Won Stock Buyback Six Weeks Early",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-finishes-20-trillion-201232171.html"
         },
         {
-          "title": "SK hynix Stock Rises 1.8% With DRAM and HBM Booked Through 2029",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stock-rises-1-192556886.html"
+          "title": "SK hynix Sinks 6% on 331-0 China Chip Bill: “China Can’t Buy the Best Chips”",
+          "url": "https://www.tikr.com/blog/sk-hynix-sinks-6-on-331-0-china-chip-bill-china-cant-buy-the-best-chips?ref=yahoofinance&tlnk=yf-261222-6j77r44j"
         }
       ],
       "rank": 3
@@ -113,16 +113,16 @@
       "signals": [],
       "news": [
         {
-          "title": "Buffett Named Vanguard for His 90/10 Plan. 2 iShares ETFs Do It for $180 a Year on $500,000",
-          "url": "https://247wallst.com/investing/etf/2026/12/21/buffett-named-vanguard-for-his-90-10-plan-2-ishares-etfs-do-it-for-180-a-year-on-500000/"
+          "title": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
+          "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-5-stocks-to-gift-kids-spacex-ant-aapl-lly-amzn/cNdKdoARaIK"
         },
         {
-          "title": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?",
-          "url": "https://www.fool.com/investing/2026/12/21/with-services-growth-slowing-apple-is-capping-free-siri-ai-usage-to-push-icloud-upgrades-will-it-pay-off/"
+          "title": "Apple Is on Track to Be the Best \"Magnificent Seven\" Stock of 2026. History Says What the Year's Leader Usually Does Next.",
+          "url": "https://www.fool.com/investing/2026/12/22/apple-is-on-track-to-be-the-best-magnificent-seven-stock-of-2026-history-says-what-the-year-s-leader-usually-does-next/"
         },
         {
-          "title": "From $1,000 to More Than $12,000 in a Decade: Apple’s Run Continues, With Shares Up More Than 20% in 2026",
-          "url": "https://247wallst.com/investing/2026/12/21/from-1000-to-more-than-12000-in-a-decade-apples-run-continues-with-shares-up-more-than-20-in-2026/"
+          "title": "Apple vs. Broadcom: Which Stock Is a Better Buy for 2027?",
+          "url": "https://www.fool.com/coverage/better-buy/2026/12/22/apple-vs-broadcom-which-stock-is-a-better-buy-for-2027/"
         }
       ],
       "rank": 4
@@ -138,16 +138,16 @@
       "signals": [],
       "news": [
         {
-          "title": "Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock",
-          "url": "https://www.fool.com/investing/2026/12/21/samsung-and-tsmc-just-shared-great-news-for-this-top-semiconductor-stock/"
+          "title": "3 ETFs For Owning Samsung As Chip Rules Reshape Risk",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-owning-samsung-chip-190952455.html"
         },
         {
-          "title": "Stock markets rise on AI bounceback as US mulls export controls",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html"
+          "title": "“From Every HBM Customer, We Are Getting Upside Requests,” Says Micron’s CEO. Next Year’s HBM Contracts Should Price Higher",
+          "url": "https://www.tikr.com/blog/from-every-hbm-customer-we-are-getting-upside-requests-says-microns-ceo-next-years-hbm-contracts-should-price-higher?ref=yahoofinance&tlnk=yf-261222-82j46822"
         },
         {
-          "title": "No “Supply Agreements With Customers in China,” Says Micron’s CEO. China’s Order Cuts Can’t Touch Its Backlog",
-          "url": "https://www.tikr.com/blog/no-supply-agreements-with-customers-in-china-says-microns-ceo-chinas-order-cuts-cant-touch-its-backlog?ref=yahoofinance&tlnk=yf-261221-8979g4gv"
+          "title": "Netlist Stock Is Up 510% in 2026. Here’s How You Should Play the Winning Tech Name in 2027.",
+          "url": "https://www.barchart.com/story/news/9396157/netlist-stock-is-up-510-in-2026-heres-how-you-should-play-the-winning-tech-name-in-2027"
         }
       ],
       "rank": 5
@@ -158,61 +158,61 @@
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
       "profile": "watching",
-      "trailing_pe": 14.825996,
+      "trailing_pe": 14.493017,
       "next_earnings_date": "2027-02-24",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 141.44,
-      "change_pct": 0.16,
-      "week52_pct": 18.6,
-      "pct_vs_ma200": -28.65,
-      "drawdown_from_high_pct": -40.78,
-      "return_3m_pct": -38.1,
-      "return_6m_pct": -29.1,
-      "return_12m_pct": -18.46,
-      "relative_strength_6m_pct": -28.88
+      "last_close": NaN,
+      "change_pct": NaN,
+      "week52_pct": NaN,
+      "pct_vs_ma200": NaN,
+      "drawdown_from_high_pct": NaN,
+      "return_3m_pct": NaN,
+      "return_6m_pct": NaN,
+      "return_12m_pct": NaN,
+      "relative_strength_6m_pct": NaN
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
       "profile": "watching",
-      "trailing_pe": 37.054173,
+      "trailing_pe": 38.03341,
       "next_earnings_date": "2027-01-28",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 342.01,
-      "change_pct": 1.26,
-      "week52_pct": 85.3,
-      "pct_vs_ma200": 10.08,
-      "drawdown_from_high_pct": -4.61,
-      "return_3m_pct": 0.74,
-      "return_6m_pct": 16.4,
-      "return_12m_pct": 26.09,
-      "relative_strength_6m_pct": 16.62
+      "last_close": NaN,
+      "change_pct": NaN,
+      "week52_pct": NaN,
+      "pct_vs_ma200": NaN,
+      "drawdown_from_high_pct": NaN,
+      "return_3m_pct": NaN,
+      "return_6m_pct": NaN,
+      "return_12m_pct": NaN,
+      "relative_strength_6m_pct": NaN
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
       "profile": "watching",
-      "trailing_pe": 435.04446,
+      "trailing_pe": 412.80002,
       "next_earnings_date": "2027-01-27",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 391.54,
-      "change_pct": -0.46,
-      "week52_pct": 49.0,
-      "pct_vs_ma200": 3.3,
-      "drawdown_from_high_pct": -19.89,
-      "return_3m_pct": 3.34,
-      "return_6m_pct": 2.6,
-      "return_12m_pct": -19.0,
-      "relative_strength_6m_pct": 2.82
+      "last_close": NaN,
+      "change_pct": NaN,
+      "week52_pct": NaN,
+      "pct_vs_ma200": NaN,
+      "drawdown_from_high_pct": NaN,
+      "return_3m_pct": NaN,
+      "return_6m_pct": NaN,
+      "return_12m_pct": NaN,
+      "relative_strength_6m_pct": NaN
     },
     {
       "symbol": "005930.KS",
@@ -224,15 +224,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 180300.0,
-      "change_pct": -2.86,
-      "week52_pct": 31.3,
-      "pct_vs_ma200": -24.54,
-      "drawdown_from_high_pct": -49.34,
-      "return_3m_pct": -29.72,
-      "return_6m_pct": -48.13,
-      "return_12m_pct": 71.21,
-      "relative_strength_6m_pct": -5.49
+      "last_close": 179700.0,
+      "change_pct": 0.45,
+      "week52_pct": 31.1,
+      "pct_vs_ma200": -24.81,
+      "drawdown_from_high_pct": -49.51,
+      "return_3m_pct": -33.28,
+      "return_6m_pct": -48.23,
+      "return_12m_pct": 71.75,
+      "relative_strength_6m_pct": -5.62
     },
     {
       "symbol": "000660.KS",
@@ -244,15 +244,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 1190000.0,
-      "change_pct": -4.57,
-      "week52_pct": 28.6,
-      "pct_vs_ma200": -22.37,
-      "drawdown_from_high_pct": -58.43,
-      "return_3m_pct": -34.68,
-      "return_6m_pct": -56.1,
-      "return_12m_pct": 107.11,
-      "relative_strength_6m_pct": -13.46
+      "last_close": 1181000.0,
+      "change_pct": -0.08,
+      "week52_pct": 28.2,
+      "pct_vs_ma200": -23.04,
+      "drawdown_from_high_pct": -58.75,
+      "return_3m_pct": -35.55,
+      "return_6m_pct": -58.75,
+      "return_12m_pct": 113.55,
+      "relative_strength_6m_pct": -16.14
     }
   ],
   "discovery": [],
