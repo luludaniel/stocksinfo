@@ -1,50 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T02:51:45+00:00",
-  "market_date": "2026-12-24",
+  "generated_at": "2026-12-25T02:43:01+00:00",
+  "market_date": "2026-12-25",
   "trigger": "schedule",
   "status": {
-    "ok": true,
+    "ok": false,
     "failed_symbols": [],
-    "collector_errors": []
+    "collector_errors": [
+      "Google News - KR 증시: <unknown>:2:252: not well-formed (invalid token)"
+    ]
   },
   "history_status": {
-    "days_collected": 120,
+    "days_collected": 121,
     "per_band_ready_in_days": 0
   },
   "focus": [
-    {
-      "symbol": "TSLA",
-      "score": 2.5,
-      "score_breakdown": {
-        "severity": 1.0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [
-        {
-          "symbol": "TSLA",
-          "severity": "yellow",
-          "type": "valuation_band",
-          "message": "PER 437.8배 — 자체 밴드 상단 이탈 (평균 366.0배)"
-        }
-      ],
-      "news": [
-        {
-          "title": "Tesla delivers its first Cybercab to a private owner",
-          "url": "https://finance.yahoo.com/video/tesla-delivers-its-first-cybercab-to-a-private-owner-214717308.html"
-        },
-        {
-          "title": "Tesla delivers first Cybercab to private individual",
-          "url": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html"
-        },
-        {
-          "title": "ARK Sees Tesla Robotaxis Boosting Demand For Musk’s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
-          "url": "https://stocktwits.com/news-articles/markets/equity/ark-sees-tesla-robotaxis-boosting-demand-for-musk-s-boring-company-tunnels-says-traffic-will-worsen-before-improving/cNd1c70Ra7P"
-        }
-      ],
-      "rank": 1
-    },
     {
       "symbol": "NVDA",
       "score": 2.5,
@@ -58,21 +28,53 @@
           "symbol": "NVDA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 15.9배 — 자체 밴드 하단 이탈 (평균 24.7배)"
+          "message": "PER 15.2배 — 자체 밴드 하단 이탈 (평균 24.6배)"
         }
       ],
       "news": [
         {
-          "title": "First quarter red flags, cheap stocks winning out, Jensen Huang apology tour",
-          "url": "https://finance.yahoo.com/video/first-quarter-red-flags-cheap-stocks-winning-out-jensen-huang-apology-tour-184429340.html"
+          "title": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
+          "url": "https://finance.yahoo.com/video/investors-shouldnt-obsess-over-ceos-look-at-nvidia-and-american-express-183727717.html"
         },
         {
-          "title": "Which cheap chip stocks are winning out",
-          "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html"
+          "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+          "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html"
         },
         {
-          "title": "Why Jensen Huang's apology tour doesn't matter",
-          "url": "https://finance.yahoo.com/video/why-jensen-huangs-apology-tour-doesnt-matter-175703591.html"
+          "title": "Trump says he'll sign sweeping AI chips export bill: Report",
+          "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "symbol": "TSLA",
+      "score": 2.5,
+      "score_breakdown": {
+        "severity": 1.0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [
+        {
+          "symbol": "TSLA",
+          "severity": "yellow",
+          "type": "valuation_band",
+          "message": "PER 432.4배 — 자체 밴드 상단 이탈 (평균 366.6배)"
+        }
+      ],
+      "news": [
+        {
+          "title": "Tesla's first Cybercab private owner takes a 'thrilling' inaugural drive",
+          "url": "https://finance.yahoo.com/video/teslas-first-cybercab-private-owner-takes-a-thrilling-inaugural-drive-160703294.html"
+        },
+        {
+          "title": "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors",
+          "url": "https://finance.yahoo.com/markets/stocks/article/elon-musks-29990-tesla-cybercab-could-be-a-wake-up-call-for-investors-150000284.html"
+        },
+        {
+          "title": "Tesla's Cybercab turns a $29,990 car into recurring revenue",
+          "url": "https://finance.yahoo.com/video/teslas-cybercab-turns-a-29990-car-into-recurring-revenue-151357054.html"
         }
       ],
       "rank": 2
@@ -88,16 +90,16 @@
       "signals": [],
       "news": [
         {
-          "title": "Jim Cramer’s 5 Stocks to Gift a Child for the Next 10 to 20 Years",
-          "url": "https://247wallst.com/investing/2026/12/23/jim-cramers-5-stocks-to-gift-a-child-for-the-next-10-to-20-years/"
+          "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+          "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html"
         },
         {
-          "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html"
+          "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St.",
+          "url": "https://finance.yahoo.com/video/dow-back-above-50k-huang-returns-to-the-public-eye-bridging-the-gap-between-ai-and-main-st-150721877.html"
         },
         {
-          "title": "AAPL Stock: Veteran Bank Sees Apple Selling 10 Million iPhone Duos",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-veteran-bank-sees-205515286.html"
+          "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
+          "url": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html"
         }
       ],
       "rank": 3
@@ -113,16 +115,16 @@
       "signals": [],
       "news": [
         {
-          "title": "Sector Update: Healthcare Stocks Higher Late Afternoon",
-          "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-higher-afternoon-205725919.html"
+          "title": "Samsung Earns 99% of Its Profit From Chips as Stock Rises 1.6%",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-earns-99-profit-chips-191751497.html"
         },
         {
-          "title": "Samsung Stock Trades Near 5.7 Times Earnings After a 107 Trillion Won Quarter",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-stock-trades-near-5-200022289.html"
+          "title": "SK Hynix Put $10 Billion Into AI the Same Day the SK Chairman’s $706 Million Divorce Bill Became Final",
+          "url": "https://247wallst.com/investing/2026/12/24/sk-hynix-put-10-billion-into-ai-the-same-day-the-sk-chairmans-706-million-divorce-bill-became-final/"
         },
         {
-          "title": "Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-biogen-novartis-170447558.html"
+          "title": "Memory Buyers Are Reportedly Signing 7-Year Deals, and Micron Stock Is Still 36% Off Its High",
+          "url": "https://247wallst.com/investing/2026/12/24/memory-buyers-are-reportedly-signing-7-year-deals-and-micron-stock-is-still-36-off-its-high/"
         }
       ],
       "rank": 4
@@ -138,16 +140,16 @@
       "signals": [],
       "news": [
         {
-          "title": "South Korea's top court orders SK chief Chey to pay $706 mn in divorce settlement",
-          "url": "https://finance.yahoo.com/technology/articles/south-koreas-top-court-orders-021256414.html"
+          "title": "SK Hynix Puts $10 Billion Into an AI Fund, About Two Weeks' Profit",
+          "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-puts-10-billion-191754637.html"
         },
         {
-          "title": "SK Hynix Lines Up $10B For AI And Chips Push, Completes $15B Buyback Ahead Of Deadline",
-          "url": "https://stocktwits.com/news-articles/markets/equity/sk-hynix-lines-up-10b-for-ai-and-chips-push/cNdkXw3Ra74"
+          "title": "Record IPO Year: Anthropic and SpaceX Are Winning, Cerebras and SK Hynix Are Losing",
+          "url": "https://247wallst.com/investing/2026/12/24/record-ipo-year-anthropic-and-spacex-are-winning-cerebras-and-sk-hynix-are-losing/"
         },
         {
-          "title": "SK Hynix to invest $10 billion in AI, semiconductor fund",
-          "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-invest-10-billion-002820602.html"
+          "title": "SK Hynix Bets $10 Billion on AI Beyond Memory Chips",
+          "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-bets-10-billion-173837817.html"
         }
       ],
       "rank": 5
@@ -158,61 +160,61 @@
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
       "profile": "watching",
-      "trailing_pe": 15.856981,
+      "trailing_pe": 15.234157,
       "next_earnings_date": "2027-02-24",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 140.81,
-      "change_pct": 4.36,
-      "week52_pct": 18.0,
-      "pct_vs_ma200": -28.8,
-      "drawdown_from_high_pct": -41.05,
-      "return_3m_pct": -37.2,
-      "return_6m_pct": -27.87,
-      "return_12m_pct": -23.04,
-      "relative_strength_6m_pct": -28.15
+      "last_close": 141.83,
+      "change_pct": 0.72,
+      "week52_pct": 18.9,
+      "pct_vs_ma200": -28.21,
+      "drawdown_from_high_pct": -40.62,
+      "return_3m_pct": -36.88,
+      "return_6m_pct": -26.13,
+      "return_12m_pct": -24.75,
+      "relative_strength_6m_pct": -27.18
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
       "profile": "watching",
-      "trailing_pe": 38.175026,
+      "trailing_pe": 38.49332,
       "next_earnings_date": "2027-01-28",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 342.43,
-      "change_pct": 0.26,
-      "week52_pct": 85.7,
-      "pct_vs_ma200": 9.93,
-      "drawdown_from_high_pct": -4.49,
-      "return_3m_pct": 2.02,
-      "return_6m_pct": 24.65,
-      "return_12m_pct": 26.81,
-      "relative_strength_6m_pct": 24.37
+      "last_close": 345.67,
+      "change_pct": 0.95,
+      "week52_pct": 88.6,
+      "pct_vs_ma200": 10.81,
+      "drawdown_from_high_pct": -3.59,
+      "return_3m_pct": 1.43,
+      "return_6m_pct": 22.01,
+      "return_12m_pct": 27.36,
+      "relative_strength_6m_pct": 20.96
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
       "profile": "watching",
-      "trailing_pe": 437.8,
+      "trailing_pe": 432.43954,
       "next_earnings_date": "2027-01-27",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 394.02,
-      "change_pct": 0.47,
-      "week52_pct": 51.1,
-      "pct_vs_ma200": 3.97,
-      "drawdown_from_high_pct": -18.85,
-      "return_3m_pct": 4.25,
-      "return_6m_pct": 5.04,
-      "return_12m_pct": -19.38,
-      "relative_strength_6m_pct": 4.76
+      "last_close": 393.52,
+      "change_pct": -0.13,
+      "week52_pct": 50.9,
+      "pct_vs_ma200": 3.85,
+      "drawdown_from_high_pct": -18.93,
+      "return_3m_pct": 5.75,
+      "return_6m_pct": 3.64,
+      "return_12m_pct": -18.96,
+      "relative_strength_6m_pct": 2.59
     },
     {
       "symbol": "005930.KS",
@@ -224,15 +226,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 183400.0,
-      "change_pct": 1.44,
-      "week52_pct": 32.5,
-      "pct_vs_ma200": -23.25,
-      "drawdown_from_high_pct": -48.47,
-      "return_3m_pct": -32.52,
-      "return_6m_pct": -39.75,
-      "return_12m_pct": 72.71,
-      "relative_strength_6m_pct": -3.82
+      "last_close": 183700.0,
+      "change_pct": 1.6,
+      "week52_pct": 32.6,
+      "pct_vs_ma200": -23.13,
+      "drawdown_from_high_pct": -48.39,
+      "return_3m_pct": -32.41,
+      "return_6m_pct": -39.65,
+      "return_12m_pct": 72.99,
+      "relative_strength_6m_pct": -3.6
     },
     {
       "symbol": "000660.KS",
@@ -244,15 +246,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 1179000.0,
-      "change_pct": 0.17,
-      "week52_pct": 28.2,
-      "pct_vs_ma200": -23.24,
-      "drawdown_from_high_pct": -58.82,
-      "return_3m_pct": -34.68,
-      "return_6m_pct": -52.95,
-      "return_12m_pct": 110.95,
-      "relative_strength_6m_pct": -17.02
+      "last_close": 1178000.0,
+      "change_pct": 0.08,
+      "week52_pct": 28.1,
+      "pct_vs_ma200": -23.3,
+      "drawdown_from_high_pct": -58.85,
+      "return_3m_pct": -34.74,
+      "return_6m_pct": -52.99,
+      "return_12m_pct": 110.77,
+      "relative_strength_6m_pct": -16.94
     }
   ],
   "discovery": [],
