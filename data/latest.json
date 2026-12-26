@@ -1,52 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T02:43:01+00:00",
-  "market_date": "2026-12-25",
+  "generated_at": "2026-12-26T02:30:02+00:00",
+  "market_date": "2026-12-26",
   "trigger": "schedule",
   "status": {
-    "ok": false,
+    "ok": true,
     "failed_symbols": [],
-    "collector_errors": [
-      "Google News - KR 증시: <unknown>:2:252: not well-formed (invalid token)"
-    ]
+    "collector_errors": []
   },
   "history_status": {
-    "days_collected": 121,
+    "days_collected": 122,
     "per_band_ready_in_days": 0
   },
   "focus": [
-    {
-      "symbol": "NVDA",
-      "score": 2.5,
-      "score_breakdown": {
-        "severity": 1.0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [
-        {
-          "symbol": "NVDA",
-          "severity": "yellow",
-          "type": "valuation_band",
-          "message": "PER 15.2배 — 자체 밴드 하단 이탈 (평균 24.6배)"
-        }
-      ],
-      "news": [
-        {
-          "title": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
-          "url": "https://finance.yahoo.com/video/investors-shouldnt-obsess-over-ceos-look-at-nvidia-and-american-express-183727717.html"
-        },
-        {
-          "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
-          "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html"
-        },
-        {
-          "title": "Trump says he'll sign sweeping AI chips export bill: Report",
-          "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html"
-        }
-      ],
-      "rank": 1
-    },
     {
       "symbol": "TSLA",
       "score": 2.5,
@@ -60,24 +26,81 @@
           "symbol": "TSLA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 432.4배 — 자체 밴드 상단 이탈 (평균 366.6배)"
+          "message": "PER 432.4배 — 자체 밴드 상단 이탈 (평균 367.1배)"
         }
       ],
       "news": [
         {
-          "title": "Tesla's first Cybercab private owner takes a 'thrilling' inaugural drive",
-          "url": "https://finance.yahoo.com/video/teslas-first-cybercab-private-owner-takes-a-thrilling-inaugural-drive-160703294.html"
+          "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
+          "url": "https://www.fool.com/investing/2026/12/25/vanguard-s-tech-etf-leaves-out-4-magnificent-seven-stocks-here-s-the-fund-i-d-pair-with-it-in-2027/"
         },
         {
-          "title": "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors",
-          "url": "https://finance.yahoo.com/markets/stocks/article/elon-musks-29990-tesla-cybercab-could-be-a-wake-up-call-for-investors-150000284.html"
+          "title": "Tesla's new $29,990 car comes with an expensive catch",
+          "url": "https://www.thestreet.com/automotive/tesla-29990-cybercab-monthly-subscription-cost-geographic-restrictions"
         },
         {
-          "title": "Tesla's Cybercab turns a $29,990 car into recurring revenue",
-          "url": "https://finance.yahoo.com/video/teslas-cybercab-turns-a-29990-car-into-recurring-revenue-151357054.html"
+          "title": "‘Tesla FSD Is Mindblowing,’ Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
+          "url": "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "symbol": "NVDA",
+      "score": 2.5,
+      "score_breakdown": {
+        "severity": 1.0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [
+        {
+          "symbol": "NVDA",
+          "severity": "yellow",
+          "type": "valuation_band",
+          "message": "PER 15.2배 — 자체 밴드 하단 이탈 (평균 24.5배)"
+        }
+      ],
+      "news": [
+        {
+          "title": "My Christmas message to investors: Jensen Huang isn't your investment strategy",
+          "url": "https://finance.yahoo.com/markets/stocks/article/my-christmas-message-to-investors-jensen-huang-isnt-your-investment-strategy-140000647.html"
+        },
+        {
+          "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
+          "url": "https://www.fool.com/investing/2026/12/25/vanguard-s-tech-etf-leaves-out-4-magnificent-seven-stocks-here-s-the-fund-i-d-pair-with-it-in-2027/"
+        },
+        {
+          "title": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+          "url": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/"
         }
       ],
       "rank": 2
+    },
+    {
+      "symbol": "000660.KS",
+      "score": 1.5,
+      "score_breakdown": {
+        "severity": 0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [],
+      "news": [
+        {
+          "title": "SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027?",
+          "url": "https://247wallst.com/investing/2026/12/25/sandisk-is-down-9-in-a-week-even-after-a-195-run-this-year-as-wall-street-splits-on-memory-can-sndk-stock-hit-100-in-2027/"
+        },
+        {
+          "title": "Opinion: Buy “the Best Memory,” Not the Whole AI Basket, per Stuart Kaiser. So Which Memory Stock Makes the Cut?",
+          "url": "https://www.tikr.com/blog/opinion-buy-the-best-memory-not-the-whole-ai-basket-per-stuart-kaiser-so-which-memory-stock-makes-the-cut?ref=yahoofinance&tlnk=yf-261225-wpx68qhr"
+        },
+        {
+          "title": "SK Hynix’s Buyback Is Done. Next: $10 Billion for an AI Fund With No Named Targets. Bad Sign for Holders?",
+          "url": "https://www.tikr.com/blog/sk-hynixs-buyback-is-done-next-10-billion-for-an-ai-fund-with-no-named-targets-bad-sign-for-holders?ref=yahoofinance&tlnk=yf-261225-h888j96q"
+        }
+      ],
+      "rank": 3
     },
     {
       "symbol": "AAPL",
@@ -90,19 +113,19 @@
       "signals": [],
       "news": [
         {
-          "title": "Apple reclaims title as most valuable company, re-approaches $5T",
-          "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html"
+          "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
+          "url": "https://www.fool.com/investing/2026/12/25/vanguard-s-tech-etf-leaves-out-4-magnificent-seven-stocks-here-s-the-fund-i-d-pair-with-it-in-2027/"
         },
         {
-          "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St.",
-          "url": "https://finance.yahoo.com/video/dow-back-above-50k-huang-returns-to-the-public-eye-bridging-the-gap-between-ai-and-main-st-150721877.html"
+          "title": "Billionaire George Soros’ Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+          "url": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/"
         },
         {
-          "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
-          "url": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html"
+          "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
+          "url": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/"
         }
       ],
-      "rank": 3
+      "rank": 4
     },
     {
       "symbol": "005930.KS",
@@ -119,37 +142,12 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-earns-99-profit-chips-191751497.html"
         },
         {
+          "title": "Samsung Austin Chip Campus Lands $330M Upgrade, State Grant",
+          "url": "https://www.credaily.com/briefs/samsung-austin-chip-campus-lands-330m-upgrade-state-grant/"
+        },
+        {
           "title": "SK Hynix Put $10 Billion Into AI the Same Day the SK Chairman’s $706 Million Divorce Bill Became Final",
           "url": "https://247wallst.com/investing/2026/12/24/sk-hynix-put-10-billion-into-ai-the-same-day-the-sk-chairmans-706-million-divorce-bill-became-final/"
-        },
-        {
-          "title": "Memory Buyers Are Reportedly Signing 7-Year Deals, and Micron Stock Is Still 36% Off Its High",
-          "url": "https://247wallst.com/investing/2026/12/24/memory-buyers-are-reportedly-signing-7-year-deals-and-micron-stock-is-still-36-off-its-high/"
-        }
-      ],
-      "rank": 4
-    },
-    {
-      "symbol": "000660.KS",
-      "score": 1.5,
-      "score_breakdown": {
-        "severity": 0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [],
-      "news": [
-        {
-          "title": "SK Hynix Puts $10 Billion Into an AI Fund, About Two Weeks' Profit",
-          "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-puts-10-billion-191754637.html"
-        },
-        {
-          "title": "Record IPO Year: Anthropic and SpaceX Are Winning, Cerebras and SK Hynix Are Losing",
-          "url": "https://247wallst.com/investing/2026/12/24/record-ipo-year-anthropic-and-spacex-are-winning-cerebras-and-sk-hynix-are-losing/"
-        },
-        {
-          "title": "SK Hynix Bets $10 Billion on AI Beyond Memory Chips",
-          "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-bets-10-billion-173837817.html"
         }
       ],
       "rank": 5
