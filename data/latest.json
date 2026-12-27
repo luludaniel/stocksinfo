@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T02:30:02+00:00",
-  "market_date": "2026-12-26",
+  "generated_at": "2026-12-27T01:46:26+00:00",
+  "market_date": "2026-12-27",
   "trigger": "schedule",
   "status": {
     "ok": true,
@@ -9,7 +9,7 @@
     "collector_errors": []
   },
   "history_status": {
-    "days_collected": 122,
+    "days_collected": 123,
     "per_band_ready_in_days": 0
   },
   "focus": [
@@ -26,21 +26,21 @@
           "symbol": "TSLA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 432.4배 — 자체 밴드 상단 이탈 (평균 367.1배)"
+          "message": "PER 437.2배 — 자체 밴드 상단 이탈 (평균 367.7배)"
         }
       ],
       "news": [
         {
-          "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
-          "url": "https://www.fool.com/investing/2026/12/25/vanguard-s-tech-etf-leaves-out-4-magnificent-seven-stocks-here-s-the-fund-i-d-pair-with-it-in-2027/"
+          "title": "America Got Left Behind on EV Tech",
+          "url": "https://thehustle.videonest.co/videos/1786838/america-got-left-behind-on-ev-tech-EUo7UiIXHr"
         },
         {
-          "title": "Tesla's new $29,990 car comes with an expensive catch",
-          "url": "https://www.thestreet.com/automotive/tesla-29990-cybercab-monthly-subscription-cost-geographic-restrictions"
+          "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
+          "url": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/"
         },
         {
-          "title": "‘Tesla FSD Is Mindblowing,’ Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
-          "url": "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/"
+          "title": "Warren Buffett Said Elon Musk Was Dedicated to ‘Solving the Impossible’ but Never Bought Tesla Stock and Wound Up with a Sliver of SpaceX Anyway",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-said-elon-musk-213005706.html"
         }
       ],
       "rank": 1
@@ -58,21 +58,21 @@
           "symbol": "NVDA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 15.2배 — 자체 밴드 하단 이탈 (평균 24.5배)"
+          "message": "PER 15.2배 — 자체 밴드 하단 이탈 (평균 24.4배)"
         }
       ],
       "news": [
         {
-          "title": "My Christmas message to investors: Jensen Huang isn't your investment strategy",
-          "url": "https://finance.yahoo.com/markets/stocks/article/my-christmas-message-to-investors-jensen-huang-isnt-your-investment-strategy-140000647.html"
+          "title": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions",
+          "url": "https://www.fool.com/investing/2026/12/26/prediction-nvidia-could-be-the-safest-semiconductor-investment-for-2027-despite-export-restrictions/"
         },
         {
-          "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
-          "url": "https://www.fool.com/investing/2026/12/25/vanguard-s-tech-etf-leaves-out-4-magnificent-seven-stocks-here-s-the-fund-i-d-pair-with-it-in-2027/"
+          "title": "A 3% Position in Palantir Stock 4 Years Ago Could Be a Third of a Portfolio Today. Here's How Much I'd Keep.",
+          "url": "https://www.fool.com/investing/2026/12/26/a-3-position-in-palantir-stock-4-years-ago-could-be-a-third-of-a-portfolio-today-here-s-how-much-i-d-keep/"
         },
         {
-          "title": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
-          "url": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/"
+          "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
+          "url": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/"
         }
       ],
       "rank": 2
@@ -88,16 +88,16 @@
       "signals": [],
       "news": [
         {
-          "title": "SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027?",
-          "url": "https://247wallst.com/investing/2026/12/25/sandisk-is-down-9-in-a-week-even-after-a-195-run-this-year-as-wall-street-splits-on-memory-can-sndk-stock-hit-100-in-2027/"
+          "title": "Korea’s Chipmakers Are Turning Big Tech Customers Into Lenders. Buyers Paying Upfront Doesn’t Look Like a Peak",
+          "url": "https://www.tikr.com/blog/koreas-chipmakers-are-turning-big-tech-customers-into-lenders-buyers-paying-upfront-doesnt-look-like-a-peak?ref=yahoofinance&tlnk=yf-261226-fqr3qgqp"
         },
         {
-          "title": "Opinion: Buy “the Best Memory,” Not the Whole AI Basket, per Stuart Kaiser. So Which Memory Stock Makes the Cut?",
-          "url": "https://www.tikr.com/blog/opinion-buy-the-best-memory-not-the-whole-ai-basket-per-stuart-kaiser-so-which-memory-stock-makes-the-cut?ref=yahoofinance&tlnk=yf-261225-wpx68qhr"
+          "title": "Trump Reportedly Rules Out a Veto on the China Chip Bill. SK Hynix’s China Fabs Just Lost Their Way Out",
+          "url": "https://www.tikr.com/blog/trump-reportedly-rules-out-a-veto-on-the-china-chip-bill-sk-hynixs-china-fabs-just-lost-their-way-out?ref=yahoofinance&tlnk=yf-261226-q5mpgcv8"
         },
         {
-          "title": "SK Hynix’s Buyback Is Done. Next: $10 Billion for an AI Fund With No Named Targets. Bad Sign for Holders?",
-          "url": "https://www.tikr.com/blog/sk-hynixs-buyback-is-done-next-10-billion-for-an-ai-fund-with-no-named-targets-bad-sign-for-holders?ref=yahoofinance&tlnk=yf-261225-h888j96q"
+          "title": "Opinion: Micron Is 2026’s Most Beaten-Down Top-Quality High-Growth Name, Investor Says. The $1,600 Math Only Needs Earnings to Hold",
+          "url": "https://www.tikr.com/blog/opinion-micron-is-2026s-most-beaten-down-top-quality-high-growth-name-investor-says-the-1600-math-only-needs-earnings-to-hold?ref=yahoofinance&tlnk=yf-261226-68hc2gvm"
         }
       ],
       "rank": 3
@@ -113,16 +113,16 @@
       "signals": [],
       "news": [
         {
-          "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
-          "url": "https://www.fool.com/investing/2026/12/25/vanguard-s-tech-etf-leaves-out-4-magnificent-seven-stocks-here-s-the-fund-i-d-pair-with-it-in-2027/"
+          "title": "Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day",
+          "url": "https://finance.yahoo.com/markets/article/apple-and-warren-buffetts-berkshire-hathaway-were-the-ai-trades-best-hedges-in-2026-chart-of-the-day-140000019.html"
         },
         {
-          "title": "Billionaire George Soros’ Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
-          "url": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/"
+          "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
+          "url": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/"
         },
         {
-          "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
-          "url": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/"
+          "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
+          "url": "https://www.fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower/"
         }
       ],
       "rank": 4
@@ -138,16 +138,16 @@
       "signals": [],
       "news": [
         {
+          "title": "Korea’s Chipmakers Are Turning Big Tech Customers Into Lenders. Buyers Paying Upfront Doesn’t Look Like a Peak",
+          "url": "https://www.tikr.com/blog/koreas-chipmakers-are-turning-big-tech-customers-into-lenders-buyers-paying-upfront-doesnt-look-like-a-peak?ref=yahoofinance&tlnk=yf-261226-fqr3qgqp"
+        },
+        {
+          "title": "South Korea's chipmakers turn their Big Tech customers into lenders - IntelliNews Lambda",
+          "url": "http://www.intellinews.com/south-koreas-chipmakers-turn-their-big-tech-customers-into-lenders-intellinews-lambda/"
+        },
+        {
           "title": "Samsung Earns 99% of Its Profit From Chips as Stock Rises 1.6%",
           "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-earns-99-profit-chips-191751497.html"
-        },
-        {
-          "title": "Samsung Austin Chip Campus Lands $330M Upgrade, State Grant",
-          "url": "https://www.credaily.com/briefs/samsung-austin-chip-campus-lands-330m-upgrade-state-grant/"
-        },
-        {
-          "title": "SK Hynix Put $10 Billion Into AI the Same Day the SK Chairman’s $706 Million Divorce Bill Became Final",
-          "url": "https://247wallst.com/investing/2026/12/24/sk-hynix-put-10-billion-into-ai-the-same-day-the-sk-chairmans-706-million-divorce-bill-became-final/"
         }
       ],
       "rank": 5
@@ -198,7 +198,7 @@
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
       "profile": "watching",
-      "trailing_pe": 432.43954,
+      "trailing_pe": 437.24445,
       "next_earnings_date": "2027-01-27",
       "shares": null,
       "avg_price": null,
