@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T01:46:26+00:00",
-  "market_date": "2026-12-27",
+  "generated_at": "2026-12-28T02:16:36+00:00",
+  "market_date": "2026-12-28",
   "trigger": "schedule",
   "status": {
     "ok": true,
@@ -9,7 +9,7 @@
     "collector_errors": []
   },
   "history_status": {
-    "days_collected": 123,
+    "days_collected": 124,
     "per_band_ready_in_days": 0
   },
   "focus": [
@@ -26,21 +26,21 @@
           "symbol": "TSLA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 437.2배 — 자체 밴드 상단 이탈 (평균 367.7배)"
+          "message": "PER 432.4배 — 자체 밴드 상단 이탈 (평균 368.2배)"
         }
       ],
       "news": [
         {
-          "title": "America Got Left Behind on EV Tech",
-          "url": "https://thehustle.videonest.co/videos/1786838/america-got-left-behind-on-ev-tech-EUo7UiIXHr"
+          "title": "Cathie Wood trims top bet after $1.1 billion Musk surge",
+          "url": "https://www.thestreet.com/investing/stocks/cathie-wood-trims-top-bet-musk-surge-arkk"
         },
         {
-          "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
-          "url": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/"
+          "title": "Elon Musk's one big wish has SpaceX stock investors watching",
+          "url": "https://www.thestreet.com/investing/stocks/elon-musks-one-big-wish-has-spacex-stock-investors-watching"
         },
         {
-          "title": "Warren Buffett Said Elon Musk Was Dedicated to ‘Solving the Impossible’ but Never Bought Tesla Stock and Wound Up with a Sliver of SpaceX Anyway",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-said-elon-musk-213005706.html"
+          "title": "Tesla Stock Has Started 3 Years in a Row With a Double-Digit Drop. History Says How the Year Usually Ends.",
+          "url": "https://www.fool.com/investing/2026/12/27/tesla-stock-has-started-3-years-in-a-row-with-a-double-digit-drop-history-says-how-the-year-usually-ends/"
         }
       ],
       "rank": 1
@@ -63,22 +63,22 @@
       ],
       "news": [
         {
-          "title": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions",
-          "url": "https://www.fool.com/investing/2026/12/26/prediction-nvidia-could-be-the-safest-semiconductor-investment-for-2027-despite-export-restrictions/"
+          "title": "Trump Says China Chip Bill Is ‘Bad And Dangerous’ But Will Let It Pass – NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain",
+          "url": "https://stocktwits.com/news-articles/markets/equity/trump-wont-sign-china-chip-export-bill-usar-mp-uuuu-nvda-intc-amd-stocks/cNdMdcIRaBM"
         },
         {
-          "title": "A 3% Position in Palantir Stock 4 Years Ago Could Be a Third of a Portfolio Today. Here's How Much I'd Keep.",
-          "url": "https://www.fool.com/investing/2026/12/26/a-3-position-in-palantir-stock-4-years-ago-could-be-a-third-of-a-portfolio-today-here-s-how-much-i-d-keep/"
+          "title": "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-chip-stocks-tied-non-010526936.html"
         },
         {
-          "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
-          "url": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/"
+          "title": "Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-12-93-billion-001727836.html"
         }
       ],
       "rank": 2
     },
     {
-      "symbol": "000660.KS",
+      "symbol": "005930.KS",
       "score": 1.5,
       "score_breakdown": {
         "severity": 0,
@@ -88,16 +88,16 @@
       "signals": [],
       "news": [
         {
-          "title": "Korea’s Chipmakers Are Turning Big Tech Customers Into Lenders. Buyers Paying Upfront Doesn’t Look Like a Peak",
-          "url": "https://www.tikr.com/blog/koreas-chipmakers-are-turning-big-tech-customers-into-lenders-buyers-paying-upfront-doesnt-look-like-a-peak?ref=yahoofinance&tlnk=yf-261226-fqr3qgqp"
+          "title": "SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule",
+          "url": "https://stocktwits.com/news-articles/markets/equity/skhy-stock-in-focus-south-korean-giant-starts-mass-production-of-new-memory-chip-ahead-of-schedule/cNdM3iSRaBu"
         },
         {
-          "title": "Trump Reportedly Rules Out a Veto on the China Chip Bill. SK Hynix’s China Fabs Just Lost Their Way Out",
-          "url": "https://www.tikr.com/blog/trump-reportedly-rules-out-a-veto-on-the-china-chip-bill-sk-hynixs-china-fabs-just-lost-their-way-out?ref=yahoofinance&tlnk=yf-261226-q5mpgcv8"
+          "title": "SK Hynix Has Begun Mass Production of HBM4E, Before Samsung’s Reported March Start. So Where Does That Leave Micron?",
+          "url": "https://www.tikr.com/blog/sk-hynix-has-begun-mass-production-of-hbm4e-before-samsungs-reported-march-start-so-where-does-that-leave-micron?ref=yahoofinance&tlnk=yf-261227-746q6px5"
         },
         {
-          "title": "Opinion: Micron Is 2026’s Most Beaten-Down Top-Quality High-Growth Name, Investor Says. The $1,600 Math Only Needs Earnings to Hold",
-          "url": "https://www.tikr.com/blog/opinion-micron-is-2026s-most-beaten-down-top-quality-high-growth-name-investor-says-the-1600-math-only-needs-earnings-to-hold?ref=yahoofinance&tlnk=yf-261226-68hc2gvm"
+          "title": "SK hynix Just Strengthened Its Lead in AI Memory. Is the Stock a Buy?",
+          "url": "https://beincrypto.com/sk-hynix-stock-ai-memory-lead/?utm_source=yahoo&utm_medium=syndication"
         }
       ],
       "rank": 3
@@ -113,22 +113,22 @@
       "signals": [],
       "news": [
         {
-          "title": "Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day",
-          "url": "https://finance.yahoo.com/markets/article/apple-and-warren-buffetts-berkshire-hathaway-were-the-ai-trades-best-hedges-in-2026-chart-of-the-day-140000019.html"
+          "title": "How a Chinese Attack on Taiwan Could Hit US Stocks as White House Sounds Alarm",
+          "url": "https://beincrypto.com/chinese-attack-taiwan-us-stocks/?utm_source=yahoo&utm_medium=syndication"
         },
         {
-          "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
-          "url": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/"
+          "title": "3 Stocks I'd Be Comfortable Holding Forever, Starting With Berkshire Hathaway",
+          "url": "https://www.fool.com/investing/2026/12/27/3-stocks-i-d-be-comfortable-holding-forever-starting-with-berkshire-hathaway/"
         },
         {
-          "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
-          "url": "https://www.fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower/"
+          "title": "Nike Doesn’t Expect Sales to Grow Again Until 2029. What It Means If You’re Holding NKE Stock for a Comeback.",
+          "url": "https://www.barchart.com/story/news/9447727/nike-doesnt-expect-sales-to-grow-again-until-2029-what-it-means-if-youre-holding-nke-stock-for-a-comeback"
         }
       ],
       "rank": 4
     },
     {
-      "symbol": "005930.KS",
+      "symbol": "000660.KS",
       "score": 1.5,
       "score_breakdown": {
         "severity": 0,
@@ -138,16 +138,16 @@
       "signals": [],
       "news": [
         {
-          "title": "Korea’s Chipmakers Are Turning Big Tech Customers Into Lenders. Buyers Paying Upfront Doesn’t Look Like a Peak",
-          "url": "https://www.tikr.com/blog/koreas-chipmakers-are-turning-big-tech-customers-into-lenders-buyers-paying-upfront-doesnt-look-like-a-peak?ref=yahoofinance&tlnk=yf-261226-fqr3qgqp"
+          "title": "SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule",
+          "url": "https://stocktwits.com/news-articles/markets/equity/skhy-stock-in-focus-south-korean-giant-starts-mass-production-of-new-memory-chip-ahead-of-schedule/cNdM3iSRaBu"
         },
         {
-          "title": "South Korea's chipmakers turn their Big Tech customers into lenders - IntelliNews Lambda",
-          "url": "http://www.intellinews.com/south-koreas-chipmakers-turn-their-big-tech-customers-into-lenders-intellinews-lambda/"
+          "title": "One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027",
+          "url": "https://beincrypto.com/nvidia-stock-2027-sk-hynix-memory/?utm_source=yahoo&utm_medium=syndication"
         },
         {
-          "title": "Samsung Earns 99% of Its Profit From Chips as Stock Rises 1.6%",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-earns-99-profit-chips-191751497.html"
+          "title": "SK Hynix Has Begun Mass Production of HBM4E, Before Samsung’s Reported March Start. So Where Does That Leave Micron?",
+          "url": "https://www.tikr.com/blog/sk-hynix-has-begun-mass-production-of-hbm4e-before-samsungs-reported-march-start-so-where-does-that-leave-micron?ref=yahoofinance&tlnk=yf-261227-746q6px5"
         }
       ],
       "rank": 5
@@ -198,7 +198,7 @@
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
       "profile": "watching",
-      "trailing_pe": 437.24445,
+      "trailing_pe": 432.43954,
       "next_earnings_date": "2027-01-27",
       "shares": null,
       "avg_price": null,
@@ -224,15 +224,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 183700.0,
-      "change_pct": 1.6,
-      "week52_pct": 32.6,
-      "pct_vs_ma200": -23.13,
-      "drawdown_from_high_pct": -48.39,
-      "return_3m_pct": -32.41,
-      "return_6m_pct": -39.65,
-      "return_12m_pct": 72.99,
-      "relative_strength_6m_pct": -3.6
+      "last_close": 180500.0,
+      "change_pct": -1.74,
+      "week52_pct": 31.4,
+      "pct_vs_ma200": -24.46,
+      "drawdown_from_high_pct": -49.29,
+      "return_3m_pct": -35.68,
+      "return_6m_pct": -46.01,
+      "return_12m_pct": 76.63,
+      "relative_strength_6m_pct": -7.26
     },
     {
       "symbol": "000660.KS",
@@ -244,15 +244,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 1178000.0,
-      "change_pct": 0.08,
-      "week52_pct": 28.1,
-      "pct_vs_ma200": -23.3,
-      "drawdown_from_high_pct": -58.85,
-      "return_3m_pct": -34.74,
-      "return_6m_pct": -52.99,
-      "return_12m_pct": 110.77,
-      "relative_strength_6m_pct": -16.94
+      "last_close": 1148000.0,
+      "change_pct": -2.55,
+      "week52_pct": 26.8,
+      "pct_vs_ma200": -25.31,
+      "drawdown_from_high_pct": -59.9,
+      "return_3m_pct": -37.15,
+      "return_6m_pct": -55.34,
+      "return_12m_pct": 111.7,
+      "relative_strength_6m_pct": -16.59
     }
   ],
   "discovery": [],
