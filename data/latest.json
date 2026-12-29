@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T02:16:36+00:00",
-  "market_date": "2026-12-28",
+  "generated_at": "2026-12-29T04:19:48+00:00",
+  "market_date": "2026-12-29",
   "trigger": "schedule",
   "status": {
     "ok": true,
@@ -9,42 +9,10 @@
     "collector_errors": []
   },
   "history_status": {
-    "days_collected": 124,
+    "days_collected": 125,
     "per_band_ready_in_days": 0
   },
   "focus": [
-    {
-      "symbol": "TSLA",
-      "score": 2.5,
-      "score_breakdown": {
-        "severity": 1.0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [
-        {
-          "symbol": "TSLA",
-          "severity": "yellow",
-          "type": "valuation_band",
-          "message": "PER 432.4배 — 자체 밴드 상단 이탈 (평균 368.2배)"
-        }
-      ],
-      "news": [
-        {
-          "title": "Cathie Wood trims top bet after $1.1 billion Musk surge",
-          "url": "https://www.thestreet.com/investing/stocks/cathie-wood-trims-top-bet-musk-surge-arkk"
-        },
-        {
-          "title": "Elon Musk's one big wish has SpaceX stock investors watching",
-          "url": "https://www.thestreet.com/investing/stocks/elon-musks-one-big-wish-has-spacex-stock-investors-watching"
-        },
-        {
-          "title": "Tesla Stock Has Started 3 Years in a Row With a Double-Digit Drop. History Says How the Year Usually Ends.",
-          "url": "https://www.fool.com/investing/2026/12/27/tesla-stock-has-started-3-years-in-a-row-with-a-double-digit-drop-history-says-how-the-year-usually-ends/"
-        }
-      ],
-      "rank": 1
-    },
     {
       "symbol": "NVDA",
       "score": 2.5,
@@ -58,27 +26,59 @@
           "symbol": "NVDA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 15.2배 — 자체 밴드 하단 이탈 (평균 24.4배)"
+          "message": "PER 15.2배 — 자체 밴드 하단 이탈 (평균 24.3배)"
         }
       ],
       "news": [
         {
-          "title": "Trump Says China Chip Bill Is ‘Bad And Dangerous’ But Will Let It Pass – NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain",
-          "url": "https://stocktwits.com/news-articles/markets/equity/trump-wont-sign-china-chip-export-bill-usar-mp-uuuu-nvda-intc-amd-stocks/cNdMdcIRaBM"
+          "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
+          "url": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html"
         },
         {
-          "title": "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-chip-stocks-tied-non-010526936.html"
+          "title": "Nvidia, TSMC flat as Taiwan 'just became a riskier bet' for the AI boom",
+          "url": "https://finance.yahoo.com/video/nvidia-tsmc-flat-as-taiwan-just-became-a-riskier-bet-for-the-ai-boom-211619804.html"
         },
         {
-          "title": "Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-12-93-billion-001727836.html"
+          "title": "Semiconductor stocks just had their wildest year since the dot-com bust",
+          "url": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "symbol": "TSLA",
+      "score": 2.5,
+      "score_breakdown": {
+        "severity": 1.0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [
+        {
+          "symbol": "TSLA",
+          "severity": "yellow",
+          "type": "valuation_band",
+          "message": "PER 424.0배 — 자체 밴드 상단 이탈 (평균 368.6배)"
+        }
+      ],
+      "news": [
+        {
+          "title": "Should You Buy Tesla Stock Before Earnings?",
+          "url": "https://www.fool.com/investing/2026/12/28/should-you-buy-tesla-stock-before-earnings/"
+        },
+        {
+          "title": "Alphabet’s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox",
+          "url": "https://stocktwits.com/news-articles/markets/equity/alphabet-s-waymo-robotaxis-get-green-light-in-pennsylvania-ahead-of-tesla-or-zoox/cNdwBv4Raaj"
+        },
+        {
+          "title": "Tesla Built the Cybercab’s Manual Controls “in Collaboration With First Responders.” That Eases One Robotaxi Risk",
+          "url": "https://www.tikr.com/blog/tesla-built-the-cybercabs-manual-controls-in-collaboration-with-first-responders-that-eases-one-robotaxi-risk?ref=yahoofinance&tlnk=yf-261228-23q9ccf8"
         }
       ],
       "rank": 2
     },
     {
-      "symbol": "005930.KS",
+      "symbol": "000660.KS",
       "score": 1.5,
       "score_breakdown": {
         "severity": 0,
@@ -88,16 +88,16 @@
       "signals": [],
       "news": [
         {
-          "title": "SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule",
-          "url": "https://stocktwits.com/news-articles/markets/equity/skhy-stock-in-focus-south-korean-giant-starts-mass-production-of-new-memory-chip-ahead-of-schedule/cNdM3iSRaBu"
+          "title": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rebound-investors-shrug-040339896.html"
         },
         {
-          "title": "SK Hynix Has Begun Mass Production of HBM4E, Before Samsung’s Reported March Start. So Where Does That Leave Micron?",
-          "url": "https://www.tikr.com/blog/sk-hynix-has-begun-mass-production-of-hbm4e-before-samsungs-reported-march-start-so-where-does-that-leave-micron?ref=yahoofinance&tlnk=yf-261227-746q6px5"
+          "title": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
+          "url": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF"
         },
         {
-          "title": "SK hynix Just Strengthened Its Lead in AI Memory. Is the Stock a Buy?",
-          "url": "https://beincrypto.com/sk-hynix-stock-ai-memory-lead/?utm_source=yahoo&utm_medium=syndication"
+          "title": "SK hynix makes surprise chip move as memory shortage drags on",
+          "url": "https://www.thestreet.com/technology/sk-hynix-surprise-chip-move-memory-shortage"
         }
       ],
       "rank": 3
@@ -113,22 +113,22 @@
       "signals": [],
       "news": [
         {
-          "title": "How a Chinese Attack on Taiwan Could Hit US Stocks as White House Sounds Alarm",
-          "url": "https://beincrypto.com/chinese-attack-taiwan-us-stocks/?utm_source=yahoo&utm_medium=syndication"
+          "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
+          "url": "https://www.thestreet.com/investing/stocks/ibm-jim-cramer-tells-investors-buy-on-quantum-computing-cybersecurity-ai"
         },
         {
-          "title": "3 Stocks I'd Be Comfortable Holding Forever, Starting With Berkshire Hathaway",
-          "url": "https://www.fool.com/investing/2026/12/27/3-stocks-i-d-be-comfortable-holding-forever-starting-with-berkshire-hathaway/"
+          "title": "Chinese AI app Tipsy doubles valuation to over $1 billion, Bloomberg reports",
+          "url": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-app-tipsy-doubles-035430748.html"
         },
         {
-          "title": "Nike Doesn’t Expect Sales to Grow Again Until 2029. What It Means If You’re Holding NKE Stock for a Comeback.",
-          "url": "https://www.barchart.com/story/news/9447727/nike-doesnt-expect-sales-to-grow-again-until-2029-what-it-means-if-youre-holding-nke-stock-for-a-comeback"
+          "title": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
+          "url": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF"
         }
       ],
       "rank": 4
     },
     {
-      "symbol": "000660.KS",
+      "symbol": "005930.KS",
       "score": 1.5,
       "score_breakdown": {
         "severity": 0,
@@ -138,16 +138,16 @@
       "signals": [],
       "news": [
         {
-          "title": "SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule",
-          "url": "https://stocktwits.com/news-articles/markets/equity/skhy-stock-in-focus-south-korean-giant-starts-mass-production-of-new-memory-chip-ahead-of-schedule/cNdM3iSRaBu"
+          "title": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
+          "url": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF"
         },
         {
-          "title": "One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027",
-          "url": "https://beincrypto.com/nvidia-stock-2027-sk-hynix-memory/?utm_source=yahoo&utm_medium=syndication"
+          "title": "Opinion: SK Hynix Drops to 37% HBM Share in 2027, Samsung to 40%, per Counterpoint. Its Head Start Isn’t Enough",
+          "url": "https://www.tikr.com/blog/opinion-sk-hynix-drops-to-37-hbm-share-in-2027-samsung-to-40-per-counterpoint-its-head-start-isnt-enough?ref=yahoofinance&tlnk=yf-261228-jhfpf78j"
         },
         {
-          "title": "SK Hynix Has Begun Mass Production of HBM4E, Before Samsung’s Reported March Start. So Where Does That Leave Micron?",
-          "url": "https://www.tikr.com/blog/sk-hynix-has-begun-mass-production-of-hbm4e-before-samsungs-reported-march-start-so-where-does-that-leave-micron?ref=yahoofinance&tlnk=yf-261227-746q6px5"
+          "title": "Why Sandisk Stock Dropped on Monday",
+          "url": "https://www.fool.com/investing/2026/12/28/why-sandisk-stock-dropped-on-monday/"
         }
       ],
       "rank": 5
@@ -158,61 +158,61 @@
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
       "profile": "watching",
-      "trailing_pe": 15.234157,
+      "trailing_pe": 15.236305,
       "next_earnings_date": "2027-02-24",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 141.83,
-      "change_pct": 0.72,
+      "last_close": 141.85,
+      "change_pct": 0.01,
       "week52_pct": 18.9,
-      "pct_vs_ma200": -28.21,
-      "drawdown_from_high_pct": -40.62,
-      "return_3m_pct": -36.88,
-      "return_6m_pct": -26.13,
-      "return_12m_pct": -24.75,
-      "relative_strength_6m_pct": -27.18
+      "pct_vs_ma200": -28.13,
+      "drawdown_from_high_pct": -40.61,
+      "return_3m_pct": -37.92,
+      "return_6m_pct": -27.05,
+      "return_12m_pct": -24.5,
+      "relative_strength_6m_pct": -26.76
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
       "profile": "watching",
-      "trailing_pe": 38.49332,
+      "trailing_pe": 38.28063,
       "next_earnings_date": "2027-01-28",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 345.67,
-      "change_pct": 0.95,
-      "week52_pct": 88.6,
-      "pct_vs_ma200": 10.81,
-      "drawdown_from_high_pct": -3.59,
-      "return_3m_pct": 1.43,
-      "return_6m_pct": 22.01,
-      "return_12m_pct": 27.36,
-      "relative_strength_6m_pct": 20.96
+      "last_close": 343.76,
+      "change_pct": -0.55,
+      "week52_pct": 86.9,
+      "pct_vs_ma200": 10.05,
+      "drawdown_from_high_pct": -4.12,
+      "return_3m_pct": 1.66,
+      "return_6m_pct": 22.21,
+      "return_12m_pct": 25.98,
+      "relative_strength_6m_pct": 22.5
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
       "profile": "watching",
-      "trailing_pe": 432.43954,
+      "trailing_pe": 423.98898,
       "next_earnings_date": "2027-01-27",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 393.52,
-      "change_pct": -0.13,
-      "week52_pct": 50.9,
-      "pct_vs_ma200": 3.85,
-      "drawdown_from_high_pct": -18.93,
-      "return_3m_pct": 5.75,
-      "return_6m_pct": 3.64,
-      "return_12m_pct": -18.96,
-      "relative_strength_6m_pct": 2.59
+      "last_close": 385.83,
+      "change_pct": -1.95,
+      "week52_pct": 49.5,
+      "pct_vs_ma200": 1.84,
+      "drawdown_from_high_pct": -18.81,
+      "return_3m_pct": 7.94,
+      "return_6m_pct": -6.32,
+      "return_12m_pct": -20.51,
+      "relative_strength_6m_pct": -6.03
     },
     {
       "symbol": "005930.KS",
@@ -224,15 +224,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 180500.0,
-      "change_pct": -1.74,
-      "week52_pct": 31.4,
-      "pct_vs_ma200": -24.46,
-      "drawdown_from_high_pct": -49.29,
-      "return_3m_pct": -35.68,
-      "return_6m_pct": -46.01,
-      "return_12m_pct": 76.63,
-      "relative_strength_6m_pct": -7.26
+      "last_close": 180650.0,
+      "change_pct": 1.09,
+      "week52_pct": 30.5,
+      "pct_vs_ma200": -24.41,
+      "drawdown_from_high_pct": -49.25,
+      "return_3m_pct": -31.93,
+      "return_6m_pct": -48.68,
+      "return_12m_pct": 80.22,
+      "relative_strength_6m_pct": -7.14
     },
     {
       "symbol": "000660.KS",
@@ -244,15 +244,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 1148000.0,
-      "change_pct": -2.55,
-      "week52_pct": 26.8,
-      "pct_vs_ma200": -25.31,
-      "drawdown_from_high_pct": -59.9,
-      "return_3m_pct": -37.15,
-      "return_6m_pct": -55.34,
-      "return_12m_pct": 111.7,
-      "relative_strength_6m_pct": -16.59
+      "last_close": 1167000.0,
+      "change_pct": 2.91,
+      "week52_pct": 27.1,
+      "pct_vs_ma200": -24.16,
+      "drawdown_from_high_pct": -59.24,
+      "return_3m_pct": -32.72,
+      "return_6m_pct": -59.21,
+      "return_12m_pct": 124.95,
+      "relative_strength_6m_pct": -17.67
     }
   ],
   "discovery": [],
