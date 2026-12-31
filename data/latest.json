@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T02:53:48+00:00",
-  "market_date": "2026-12-30",
+  "generated_at": "2026-12-31T02:54:26+00:00",
+  "market_date": "2026-12-31",
   "trigger": "schedule",
   "status": {
     "ok": true,
@@ -9,42 +9,10 @@
     "collector_errors": []
   },
   "history_status": {
-    "days_collected": 126,
+    "days_collected": 127,
     "per_band_ready_in_days": 0
   },
   "focus": [
-    {
-      "symbol": "TSLA",
-      "score": 2.5,
-      "score_breakdown": {
-        "severity": 1.0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [
-        {
-          "symbol": "TSLA",
-          "severity": "yellow",
-          "type": "valuation_band",
-          "message": "PER 422.2배 — 자체 밴드 상단 이탈 (평균 369.1배)"
-        }
-      ],
-      "news": [
-        {
-          "title": "Some of the wildest stuff tech CEOs said in 2026",
-          "url": "https://finance.yahoo.com/technology/article/some-of-the-wildest-stuff-tech-ceos-said-in-2026-130000229.html"
-        },
-        {
-          "title": "US dramatically expands Tesla door handle investigation to include all 5 models",
-          "url": "https://finance.yahoo.com/markets/stocks/article/us-dramatically-expands-tesla-door-handle-investigation-to-include-all-5-models-125118836.html"
-        },
-        {
-          "title": "Amazon Ousts Tesla As Tom Lee’s Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
-          "url": "https://stocktwits.com/news-articles/markets/equity/amazon-ousts-tesla-tom-lee-top-mag-7-bet-2027-ron-baron-100k-annual-revenue-per-robotaxi/cNdyl9qRafS"
-        }
-      ],
-      "rank": 1
-    },
     {
       "symbol": "NVDA",
       "score": 2.5,
@@ -58,49 +26,56 @@
           "symbol": "NVDA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 15.0배 — 자체 밴드 하단 이탈 (평균 24.2배)"
+          "message": "PER 14.7배 — 자체 밴드 하단 이탈 (평균 24.1배)"
         }
       ],
       "news": [
         {
-          "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
-          "url": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html"
+          "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
+          "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html"
         },
         {
-          "title": "New Year's investing resolutions, OpenAI revenue problems, and Disney's healthcare cuts",
-          "url": "https://finance.yahoo.com/video/new-years-investing-resolutions-openai-revenue-problems-and-disneys-healthcare-cuts-184446786.html"
+          "title": "OpenAI's chip bet could change its IPO story",
+          "url": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html"
         },
         {
-          "title": "What should your New Year's investing resolutions be?",
-          "url": "https://finance.yahoo.com/video/what-should-your-new-years-investing-resolutions-be-182923186.html"
+          "title": "In a record year for inflows, who were 2026's biggest ETF winners?",
+          "url": "https://finance.yahoo.com/video/in-a-record-year-for-inflows-who-were-2026s-biggest-etf-winners-142053913.html"
         }
       ],
-      "rank": 2
+      "rank": 1
     },
     {
-      "symbol": "AAPL",
-      "score": 1.5,
+      "symbol": "TSLA",
+      "score": 2.5,
       "score_breakdown": {
-        "severity": 0,
+        "severity": 1.0,
         "news": 1.5,
         "event": 0.0
       },
-      "signals": [],
-      "news": [
+      "signals": [
         {
-          "title": "HPQ Owners Should Watch Profit Per Share, Not P/E",
-          "url": "https://www.trefis.com/stock/hpq/articles/639282/hpq-owners-should-watch-profit-per-share-not-p-e/2026-12-29"
-        },
-        {
-          "title": "Tim Cook Was Told He’d Be ‘a Fool’ to Leave Compaq for Apple in 1998. Apple Promised to Buy Back His Stock Options for $3 Million if He Wanted Out. He Cashed Them In Early, and They Would Be Worth $27 Billion Today",
-          "url": "https://247wallst.com/investing/2026/12/29/tim-cook-was-told-hed-be-a-fool-to-leave-compaq-for-apple-in-1998-apple-promised-to-buy-back-his-stock-options-for-3-million-if-he-wanted-out-he-cashed-them-in-early-and-they-would-be-worth/"
-        },
-        {
-          "title": "Trump: “Almost All Chips Are Made in China (Taiwan!).” Here’s the Downside Scenario for TSMC and Nvidia",
-          "url": "https://www.tikr.com/blog/trump-almost-all-chips-are-made-in-china-taiwan-heres-the-downside-scenario-for-tsmc-and-nvidia?ref=yahoofinance&tlnk=yf-261229-ffpm33m9"
+          "symbol": "TSLA",
+          "severity": "yellow",
+          "type": "valuation_band",
+          "message": "PER 425.9배 — 자체 밴드 상단 이탈 (평균 369.5배)"
         }
       ],
-      "rank": 3
+      "news": [
+        {
+          "title": "Tesla is headed for its biggest annual stock decline since 2022",
+          "url": "https://finance.yahoo.com/technology/article/tesla-is-headed-for-its-biggest-annual-stock-decline-since-2022-153234891.html"
+        },
+        {
+          "title": "Elon Musk's golden rule that he wants SpaceX, Tesla employees to follow",
+          "url": "https://finance.yahoo.com/video/elon-musks-golden-rule-that-he-wants-spacex-tesla-employees-to-follow-150806293.html"
+        },
+        {
+          "title": "Elon Musk just revealed what makes Tesla and SpaceX different from other companies",
+          "url": "https://finance.yahoo.com/markets/article/elon-musk-just-revealed-what-makes-tesla-and-spacex-different-from-other-companies-134051367.html"
+        }
+      ],
+      "rank": 2
     },
     {
       "symbol": "005930.KS",
@@ -113,16 +88,41 @@
       "signals": [],
       "news": [
         {
-          "title": "South Korea's KOSPI gains as investors ignore US strikes on Cuba",
-          "url": "http://www.intellinews.com/south-koreas-kospi-gains-as-investors-ignore-us-strikes-on-cuba/"
+          "title": "Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearly $600B",
+          "url": "https://stocktwits.com/news-articles/markets/equity/chamath-palihapitiya-micron-samsung-sk-hynix-2026-winners-mu-ceo-investors-600b/cN3GAWxRaXI"
         },
         {
-          "title": "AI chip equipment leaders: fundamentals and valuations across regions",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-chip-equipment-leaders-fundamentals-211644674.html"
+          "title": "Report: Apple Accepts Stunning 30% Samsung Memory Price Hike",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/report-apple-accepts-stunning-30-231131001.html"
         },
         {
-          "title": "CXMT’s five-year market impact on Samsung, SK Hynix and Micron",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cxmt-five-market-impact-samsung-211117710.html"
+          "title": "Your Apple iPhone upgrade may soon get more expensive",
+          "url": "https://www.thestreet.com/investing/stocks/apple-iphone-upgrade-more-expensive-paying-samsung-more-for-mobile-dram-chips"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "symbol": "AAPL",
+      "score": 1.5,
+      "score_breakdown": {
+        "severity": 0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [],
+      "news": [
+        {
+          "title": "Does the AI risk feel 'more existential' for the first time?",
+          "url": "https://finance.yahoo.com/video/does-the-ai-risk-feel-more-existential-for-the-first-time-180845781.html"
+        },
+        {
+          "title": "Apple's memory costs are surging — why that's a warning for Micron and Samsung",
+          "url": "https://finance.yahoo.com/markets/article/apples-memory-costs-are-surging--why-thats-a-warning-for-micron-and-samsung-174907768.html"
+        },
+        {
+          "title": "Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water",
+          "url": "https://finance.yahoo.com/video/wall-streets-year-end-momentum-loss-cyber-risks-afoot-metas-ai-chief-in-hot-water-150510316.html"
         }
       ],
       "rank": 4
@@ -138,16 +138,16 @@
       "signals": [],
       "news": [
         {
-          "title": "South Korea's KOSPI gains as investors ignore US strikes on Cuba",
-          "url": "http://www.intellinews.com/south-koreas-kospi-gains-as-investors-ignore-us-strikes-on-cuba/"
+          "title": "Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearly $600B",
+          "url": "https://stocktwits.com/news-articles/markets/equity/chamath-palihapitiya-micron-samsung-sk-hynix-2026-winners-mu-ceo-investors-600b/cN3GAWxRaXI"
         },
         {
-          "title": "SK hynix Stock: HBM4E Production Starts Early After an 80% Margin Quarter",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stock-hbm4e-production-211955380.html"
+          "title": "Report: Apple Accepts Stunning 30% Samsung Memory Price Hike",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/report-apple-accepts-stunning-30-231131001.html"
         },
         {
-          "title": "Micron Falls 5% on Softer Memory Price Outlook as Pentagon Delists China Rival",
-          "url": "https://www.tikr.com/blog/micron-falls-5-on-softer-memory-price-outlook-as-pentagon-delists-china-rival?ref=yahoofinance&tlnk=yf-261229-7rh7jr52"
+          "title": "Wedbush Flags 2 Stocks as Long-Term Winners in the Memory Boom",
+          "url": "https://finance.yahoo.com/technology/articles/wedbush-flags-2-stocks-long-230855790.html"
         }
       ],
       "rank": 5
@@ -158,61 +158,61 @@
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
       "profile": "watching",
-      "trailing_pe": 15.049409,
+      "trailing_pe": 14.6799135,
       "next_earnings_date": "2027-02-24",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 140.11,
-      "change_pct": -1.23,
-      "week52_pct": 17.5,
-      "pct_vs_ma200": -28.94,
-      "drawdown_from_high_pct": -41.34,
-      "return_3m_pct": -38.24,
-      "return_6m_pct": -29.79,
-      "return_12m_pct": -26.17,
-      "relative_strength_6m_pct": -28.38
+      "last_close": 136.67,
+      "change_pct": -2.46,
+      "week52_pct": 14.6,
+      "pct_vs_ma200": -30.6,
+      "drawdown_from_high_pct": -42.78,
+      "return_3m_pct": -40.06,
+      "return_6m_pct": -30.64,
+      "return_12m_pct": -27.1,
+      "relative_strength_6m_pct": -28.61
     },
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
       "profile": "watching",
-      "trailing_pe": 38.240536,
+      "trailing_pe": 37.85969,
       "next_earnings_date": "2027-01-28",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 343.4,
-      "change_pct": -0.1,
-      "week52_pct": 86.6,
-      "pct_vs_ma200": 9.77,
-      "drawdown_from_high_pct": -4.22,
-      "return_3m_pct": 4.33,
-      "return_6m_pct": 18.87,
-      "return_12m_pct": 26.04,
-      "relative_strength_6m_pct": 20.28
+      "last_close": 339.98,
+      "change_pct": -1.0,
+      "week52_pct": 83.5,
+      "pct_vs_ma200": 8.52,
+      "drawdown_from_high_pct": -5.18,
+      "return_3m_pct": 2.17,
+      "return_6m_pct": 15.68,
+      "return_12m_pct": 24.62,
+      "relative_strength_6m_pct": 17.71
     },
     {
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
       "profile": "watching",
-      "trailing_pe": 422.24173,
+      "trailing_pe": 425.86813,
       "next_earnings_date": "2027-01-27",
       "shares": null,
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 384.24,
-      "change_pct": -0.41,
-      "week52_pct": 53.3,
-      "pct_vs_ma200": 1.43,
-      "drawdown_from_high_pct": -16.4,
-      "return_3m_pct": 8.9,
-      "return_6m_pct": -8.64,
-      "return_12m_pct": -19.14,
-      "relative_strength_6m_pct": -7.23
+      "last_close": 387.54,
+      "change_pct": 0.86,
+      "week52_pct": 57.2,
+      "pct_vs_ma200": 2.31,
+      "drawdown_from_high_pct": -14.72,
+      "return_3m_pct": 9.22,
+      "return_6m_pct": -8.88,
+      "return_12m_pct": -15.69,
+      "relative_strength_6m_pct": -6.85
     },
     {
       "symbol": "005930.KS",
@@ -224,15 +224,15 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 175900.0,
-      "change_pct": -2.87,
-      "week52_pct": 28.6,
-      "pct_vs_ma200": -26.39,
-      "drawdown_from_high_pct": -50.58,
-      "return_3m_pct": -35.45,
-      "return_6m_pct": -47.23,
-      "return_12m_pct": 67.18,
-      "relative_strength_6m_pct": -8.55
+      "last_close": 176100.0,
+      "change_pct": -2.76,
+      "week52_pct": 28.7,
+      "pct_vs_ma200": -26.3,
+      "drawdown_from_high_pct": -50.52,
+      "return_3m_pct": -35.38,
+      "return_6m_pct": -47.17,
+      "return_12m_pct": 67.37,
+      "relative_strength_6m_pct": -8.73
     },
     {
       "symbol": "000660.KS",
@@ -244,17 +244,54 @@
       "avg_price": null,
       "market_value": null,
       "unrealized_return_pct": null,
-      "last_close": 1115000.0,
-      "change_pct": -3.63,
-      "week52_pct": 24.9,
-      "pct_vs_ma200": -27.58,
-      "drawdown_from_high_pct": -61.05,
-      "return_3m_pct": -35.6,
-      "return_6m_pct": -57.47,
-      "return_12m_pct": 106.74,
-      "relative_strength_6m_pct": -18.79
+      "last_close": 1124000.0,
+      "change_pct": -2.85,
+      "week52_pct": 25.3,
+      "pct_vs_ma200": -27.0,
+      "drawdown_from_high_pct": -60.74,
+      "return_3m_pct": -35.08,
+      "return_6m_pct": -57.13,
+      "return_12m_pct": 108.41,
+      "relative_strength_6m_pct": -18.69
     }
   ],
-  "discovery": [],
+  "discovery": [
+    {
+      "symbol": "META",
+      "name": "Meta Platforms, Inc.",
+      "why": "당일 기사 2건 언급",
+      "headlines": [
+        {
+          "title": "Dow Jones Futures Rise, No. 1 Cybersecurity Group Keeps Running; SpaceX, Amazon, Meta Near Buy Points - Investor's Business Daily"
+        },
+        {
+          "title": "Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water"
+        }
+      ],
+      "basic": {
+        "trailing_pe": 24.059708,
+        "week52_pct": 71.6,
+        "market_cap_usd": 1802635706368
+      }
+    },
+    {
+      "symbol": "ORCL",
+      "name": "Oracle Corporation",
+      "why": "당일 기사 2건 언급",
+      "headlines": [
+        {
+          "title": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips"
+        },
+        {
+          "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report"
+        }
+      ],
+      "basic": {
+        "trailing_pe": 19.354948,
+        "week52_pct": 12.3,
+        "market_cap_usd": 356076093440
+      }
+    }
+  ],
   "calendar": []
 }
