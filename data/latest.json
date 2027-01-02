@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T03:00:50+00:00",
-  "market_date": "2027-01-01",
+  "generated_at": "2027-01-02T02:48:26+00:00",
+  "market_date": "2027-01-02",
   "trigger": "schedule",
   "status": {
     "ok": true,
@@ -9,7 +9,7 @@
     "collector_errors": []
   },
   "history_status": {
-    "days_collected": 128,
+    "days_collected": 129,
     "per_band_ready_in_days": 0
   },
   "focus": [
@@ -26,21 +26,21 @@
           "symbol": "NVDA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 14.5배 — 자체 밴드 하단 이탈 (평균 24.1배)"
+          "message": "PER 14.5배 — 자체 밴드 하단 이탈 (평균 24.0배)"
         }
       ],
       "news": [
         {
-          "title": "Growth stocks got punched in the mouth in 2026. Don't count them out.",
-          "url": "https://finance.yahoo.com/markets/article/growth-stocks-got-punched-in-the-mouth-in-2026-dont-count-them-out-131902149.html"
+          "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html"
         },
         {
-          "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html"
+          "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
+          "url": "https://www.thestreet.com/investing/stocks/cathie-wood-dumped-nvidia-stock-1-billion-tech-bet-2026"
         },
         {
-          "title": "Quanta Services' $63.7 Billion Backlog, Explained",
-          "url": "https://www.fool.com/investing/2026/12/31/quanta-services-637-billion-backlog-explained/"
+          "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+          "url": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/"
         }
       ],
       "rank": 1
@@ -58,49 +58,24 @@
           "symbol": "TSLA",
           "severity": "yellow",
           "type": "valuation_band",
-          "message": "PER 433.3배 — 자체 밴드 상단 이탈 (평균 370.0배)"
+          "message": "PER 428.6배 — 자체 밴드 상단 이탈 (평균 370.5배)"
         }
       ],
       "news": [
         {
-          "title": "Tesla stock suffers second-worst annual decline of all time",
-          "url": "https://finance.yahoo.com/technology/article/tesla-stock-suffers-second-worst-annual-decline-of-all-time-210422619.html"
+          "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html"
         },
         {
-          "title": "Tesla debuts Optimus V3 in action",
-          "url": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html"
+          "title": "8 bold AI predictions for 2027",
+          "url": "https://finance.yahoo.com/video/8-bold-ai-predictions-2027-120000017.html"
         },
         {
-          "title": "Watch Telsa’s Optimus Gen 3 robots face off in a soccer match",
-          "url": "https://finance.yahoo.com/video/watch-telsas-optimus-gen-3-robots-face-off-in-a-soccer-match-175813517.html"
+          "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+          "url": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/"
         }
       ],
       "rank": 2
-    },
-    {
-      "symbol": "005930.KS",
-      "score": 1.5,
-      "score_breakdown": {
-        "severity": 0,
-        "news": 1.5,
-        "event": 0.0
-      },
-      "signals": [],
-      "news": [
-        {
-          "title": "SK hynix Just Agreed to Buy $7 Billion of ASML Equipment to Boost AI Chip Output. Why I See This as a Major Sign of Confidence.",
-          "url": "https://www.barchart.com/story/news/9497970/sk-hynix-just-agreed-to-buy-7-billion-of-asml-equipment-to-boost-ai-chip-output-why-i-see-this-as-a-major-sign-of-confidence"
-        },
-        {
-          "title": "Apple Is Paying Up for Memory Chips. Here’s Why Its Services Business Matters More Than Ever.",
-          "url": "https://www.barchart.com/story/news/9497884/apple-is-paying-up-for-memory-chips-heres-why-its-services-business-matters-more-than-ever"
-        },
-        {
-          "title": "94% Upside for SK hynix? Bank of America Thinks So, and Here’s How",
-          "url": "https://www.tikr.com/blog/94-upside-for-sk-hynix-bank-of-america-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261231-qw6jr84g"
-        }
-      ],
-      "rank": 3
     },
     {
       "symbol": "000660.KS",
@@ -113,16 +88,41 @@
       "signals": [],
       "news": [
         {
-          "title": "Gary Gensler on IPO Market Outlook for 2027",
-          "url": "https://finance.yahoo.com/video/gary-gensler-ipo-market-outlook-205319926.html"
+          "title": "SK hynix (KOSE:A000660) Stock Sees Modest Fair Value Cut As Analyst Views Diverge",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-kose-a000660-stock-231329923.html"
         },
         {
-          "title": "SK hynix Just Agreed to Buy $7 Billion of ASML Equipment to Boost AI Chip Output. Why I See This as a Major Sign of Confidence.",
-          "url": "https://www.barchart.com/story/news/9497970/sk-hynix-just-agreed-to-buy-7-billion-of-asml-equipment-to-boost-ai-chip-output-why-i-see-this-as-a-major-sign-of-confidence"
+          "title": "Memory Makers’ Gains “Exceed the Total Market Cap Creation of Anthropic,” per Chamath Palihapitiya. Micron’s Profits Back Him Up",
+          "url": "https://www.tikr.com/blog/memory-makers-gains-exceed-the-total-market-cap-creation-of-anthropic-per-chamath-palihapitiya-microns-profits-back-him-up?ref=yahoofinance&tlnk=yf-270101-fv8r25cv"
         },
         {
-          "title": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder",
-          "url": "https://www.tikr.com/blog/sk-hynix-orders-another-7-billion-of-asml-machines-15-billion-this-year-microns-tight-supply-story-just-got-harder?ref=yahoofinance&tlnk=yf-261231-q498j9hg"
+          "title": "ASML gets $7 billion cushion as Congress targets China sales",
+          "url": "https://www.thestreet.com/technology/asml-sk-hynix-order-congress-china"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "symbol": "005930.KS",
+      "score": 1.5,
+      "score_breakdown": {
+        "severity": 0,
+        "news": 1.5,
+        "event": 0.0
+      },
+      "signals": [],
+      "news": [
+        {
+          "title": "Samsung takes aim at a $2,913 problem facing American families",
+          "url": "https://www.thestreet.com/technology/samsung-ai-enhanced-refrigerator"
+        },
+        {
+          "title": "Memory Makers’ Gains “Exceed the Total Market Cap Creation of Anthropic,” per Chamath Palihapitiya. Micron’s Profits Back Him Up",
+          "url": "https://www.tikr.com/blog/memory-makers-gains-exceed-the-total-market-cap-creation-of-anthropic-per-chamath-palihapitiya-microns-profits-back-him-up?ref=yahoofinance&tlnk=yf-270101-fv8r25cv"
+        },
+        {
+          "title": "Taiwan Semiconductor’s CEO Dismissed Rival Fabs With “There Are No Shortcuts”—Why I Can’t Stop Buying",
+          "url": "https://247wallst.com/investing/2027/01/01/taiwan-semiconductors-ceo-dismissed-rival-fabs-with-there-are-no-shortcuts-why-i-cant-stop-buying/"
         }
       ],
       "rank": 4
@@ -138,16 +138,16 @@
       "signals": [],
       "news": [
         {
-          "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
-          "url": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html"
+          "title": "Corning Will “Triple Production” at Harrodsburg and Grow Its Workforce 50%, Says Its CEO",
+          "url": "https://www.tikr.com/blog/corning-will-triple-production-at-harrodsburg-and-grow-its-workforce-50-says-its-ceo?ref=yahoofinance&tlnk=yf-270101-98m939jh"
         },
         {
-          "title": "What Apple needs to do — and not just say — about AI in 2027",
-          "url": "https://finance.yahoo.com/technology/article/what-apple-needs-to-do--and-not-just-say--about-ai-in-2027-140000496.html"
+          "title": "Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-31-210645981.html"
         },
         {
-          "title": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more",
-          "url": "https://finance.yahoo.com/technology/article/6-predictions-for-2027-volatility-fed-woes-openai-booming-and-more-110000659.html"
+          "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+          "url": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/"
         }
       ],
       "rank": 5
@@ -198,7 +198,7 @@
       "symbol": "TSLA",
       "name": "Tesla, Inc.",
       "profile": "watching",
-      "trailing_pe": 433.32224,
+      "trailing_pe": 428.56042,
       "next_earnings_date": "2027-01-27",
       "shares": null,
       "avg_price": null,
@@ -255,6 +255,22 @@
       "relative_strength_6m_pct": -18.69
     }
   ],
-  "discovery": [],
+  "discovery": [
+    {
+      "symbol": "MU",
+      "name": "Micron Technology, Inc.",
+      "why": "당일 기사 2건 언급",
+      "headlines": [
+        {
+          "title": "How Much Risk is AI Market Concentration Posing?"
+        }
+      ],
+      "basic": {
+        "trailing_pe": 6.1341333,
+        "week52_pct": 42.6,
+        "market_cap_usd": 768879427584
+      }
+    }
+  ],
   "calendar": []
 }
